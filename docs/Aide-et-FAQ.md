@@ -3,7 +3,7 @@
 ## Où trouver une réponse ?
 
 1. **Le jeu** : le livre de quêtes (en haut à gauche de l'inventaire), le PokéNav, la Cobblepedia, JEI pour les recettes.
-2. **Ce wiki** : voir l'[accueil](Home.md).
+2. **Ce wiki** : voir l'[accueil](index.md).
 3. Un joueur plus avancé, ou l'administrateur du serveur.
 
 ## Questions fréquentes

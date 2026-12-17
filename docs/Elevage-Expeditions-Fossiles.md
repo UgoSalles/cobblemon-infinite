@@ -27,4 +27,4 @@ Le mod **Cobbreeding** ajoute l'élevage de Pokémon : des œufs, à faire éclo
 
 ## Le tuteur de capacités
 
-Voir [Objets, CT et boutiques](Objets-CT-Boutiques.md#le-tuteur-de-capacités).
+Voir [Objets, CT et boutiques](Objets-CT-Boutiques.md#le-tuteur-de-capacites).

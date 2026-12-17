@@ -21,7 +21,7 @@ Le pack **Cobblemon Infinite** (édition longue) rassemble environ **190 fichier
 | **Rad Gyms [Cobblemon]**, **Radical Cobblemon Trainers API** | Arènes et dresseurs de type « Radical Red ». |
 | **Cobblemon Trainer Structures** | Camps et tours de dresseurs à explorer. |
 | **Cobblemon Better NPC**, **Cobblemon NPC Extensions**, **KantoNPCs**, **Easy NPC** (+ **Config UI**, **Core**), **EasyNPC x FTB Quests Compat** | Les PNJ du monde (dresseurs, habitants) et leur lien avec les quêtes. |
-| **Cobblemon Move Tutor** | Le **tuteur de capacités**. Voir [Objets](Objets-CT-Boutiques.md#le-tuteur-de-capacités). |
+| **Cobblemon Move Tutor** | Le **tuteur de capacités**. Voir [Objets](Objets-CT-Boutiques.md#le-tuteur-de-capacites). |
 | **Cobblemon MiniGames** | La **salle d'arcade**. Voir [Cartes, arcade](Cartes-Arcade-Cuisine.md). |
 | **Cobblemon Villager Overhaul** | Les villageois proposent des métiers et boutiques en lien avec Cobblemon. |
 

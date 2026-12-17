@@ -16,7 +16,7 @@ Des **géodes** rares existent aussi pour chacun des trois minerais.
 
 **Obtenir des lingots :** le minerai donne du **minerai brut** (avec Toucher de soie, le bloc de minerai). On le fond (four) en lingot ; neuf pépites donnent un lingot, neuf lingots un bloc, et inversement.
 
-> **Astuce :** une fois les minerais repérés, la [récolte rapide](Confort-et-Voyage.md#récolte-rapide) (Ultimine) fait gagner beaucoup de temps sur les veines.
+> **Astuce :** une fois les minerais repérés, la [récolte rapide](Confort-et-Voyage.md#recolte-rapide) (Ultimine) fait gagner beaucoup de temps sur les veines.
 
 ## La chaîne d'armures
 

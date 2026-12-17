@@ -31,10 +31,10 @@ Lu dans la configuration (`difficulty_v2.json`), **non mesuré en jeu** :
 
 1. **Palier 1 et 2** : l'équipement en fer ou en diamant et un sac à dos bien garni suffisent. Emportez de la nourriture et des soins pour les Pokémon aussi.
 2. **Palier 3** : visez au minimum une armure en nétherite enchantée. Les forteresses et monuments sont de vrais défis.
-3. **Nether (palier 4)** : une armure en **Vibranium** change tout. Voir la [chaîne d'armures](Minerais-et-Armures.md#la-chaîne-darmures).
+3. **Nether (palier 4)** : une armure en **Vibranium** change tout. Voir la [chaîne d'armures](Minerais-et-Armures.md#la-chaine-d-armures).
 4. **End (paliers 5 et 6)** : prévoyez le Vulpus ; l'Enderium se mine dans l'End même.
 5. **Les coffres sont personnels** : avec **Lootr**, chaque joueur a son propre contenu dans les coffres de structures. Vous pouvez donc tous piller le même donjon.
-6. Les structures du pack sont plus espacées qu'en jeu normal (Sparse Structures) : attendez-vous à marcher plus longtemps, la **carte** et les **Waystones** aident ([Confort et voyage](Confort-et-Voyage.md)).
+6. Les gros donjons sont rares : attendez-vous à marcher, la **carte** et les **Waystones** aident ([Confort et voyage](Confort-et-Voyage.md)).
 
 ## Et les Pokémon ?
 
