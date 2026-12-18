@@ -5,7 +5,6 @@ Voir [Pokémon : mode d'emploi](Pokemon.md) pour la lecture des tableaux.
 | | N° | Pokémon | Où | Quand et comment | Rareté | Niveaux |
 |---|---:|---|---|---|---|---|
 | ![Brindibou](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/722.png) | 0722 | Brindibou | Forêts, Forêts enneigées, Taïga, Taïga enneigée | — | Ultra-rare | 5-32 |
-|  | 0722 | Brindibou de Hisui (variante) | Forêts enneigées, Taïga enneigée | — | Ultra-rare | 8-29 |
 | ![Efflèche](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/723.png) | 0723 | Efflèche | Forêts, Forêts enneigées, Taïga, Taïga enneigée | — | Ultra-rare | 17-42 |
 | ![Archéduc](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/724.png) | 0724 | Archéduc | Forêts, Taïga | — | Ultra-rare | 34-53 |
 |  | 0724 | Archéduc de Hisui | Forêts enneigées, Taïga enneigée | — | Ultra-rare | 34-53 |
@@ -81,7 +80,6 @@ Voir [Pokémon : mode d'emploi](Pokemon.md) pour la lecture des tableaux.
 |  | 0764 | Guérilande | Partout dans le monde normal | près de : flowers | Rare | 24-49 |
 | ![Gouroutan](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/765.png) | 0765 | Gouroutan | Jungle | à ciel ouvert | Peu commun | 20-45 |
 | ![Quartermac](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/766.png) | 0766 | Quartermac | Jungle | à ciel ouvert | Peu commun | 20-45 |
-|  | 0766 | Quartermac feuille rouge | Jungle | à ciel ouvert | Peu commun | 20-45 |
 | ![Sovkipou](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/767.png) | 0767 | Sovkipou | Partout dans le monde normal | à la pêche | Commun | 1-23 |
 |  | 0767 | Sovkipou | Côtes | — | Peu commun | 1-23 |
 |  | 0767 | Sovkipou | Îles tropicales | près de : eau | Peu commun | 1-23 |

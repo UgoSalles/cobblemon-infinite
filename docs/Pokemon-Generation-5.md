@@ -13,10 +13,8 @@ Voir [Pokémon : mode d'emploi](Pokemon.md) pour la lecture des tableaux.
 | ![Roitiflam](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/500.png) | 0500 | Roitiflam | Nether (forêt carmin), Nether (végétation), Plaines | — | Ultra-rare | 36-53 |
 | ![Moustillon](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/501.png) | 0501 | Moustillon | Côtes, Plages, Plages enneigées | à la surface de l'eau | Ultra-rare | 5-31 |
 |  | 0501 | Moustillon | Côtes, Îles tropicales, Océans, Océans froids, Plages | à la pêche | Ultra-rare | 5-31 |
-|  | 0501 | Moustillon de Hisui (variante) | Côtes, Plages enneigées | à la surface de l'eau | Ultra-rare | 8-28 |
 | ![Mateloutre](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/502.png) | 0502 | Mateloutre | Côtes, Plages, Plages enneigées | à la surface de l'eau | Ultra-rare | 17-41 |
 |  | 0502 | Mateloutre | Côtes, Îles tropicales, Océans, Océans froids, Plages | à la pêche | Ultra-rare | 17-41 |
-|  | 0502 | Mateloutre de Hisui (variante) | Côtes, Plages enneigées | à la surface de l'eau | Ultra-rare | 19-37 |
 | ![Clamiral](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/503.png) | 0503 | Clamiral | Plages | à la surface de l'eau | Ultra-rare | 36-53 |
 |  | 0503 | Clamiral | Îles tropicales, Océans, Plages | à la pêche | Ultra-rare | 36-53 |
 |  | 0503 | Clamiral de Hisui | Côtes, Plages enneigées | à la surface de l'eau | Ultra-rare | 36-53 |
@@ -90,7 +88,6 @@ Voir [Pokémon : mode d'emploi](Pokemon.md) pour la lecture des tableaux.
 | ![Doudouvet](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/546.png) | 0546 | Doudouvet | Plaines | — | Commun | 6-25 |
 | ![Farfaduvet](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/547.png) | 0547 | Farfaduvet | Plaines | — | Commun | 25-44 |
 | ![Chlorobule](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/548.png) | 0548 | Chlorobule | Forêts, Îles tropicales, Prairies fleuries | — | Commun | 6-25 |
-|  | 0548 | Chlorobule de Hisui (variante) | Collines | — | Commun | 6-25 |
 | ![Fragilady](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/549.png) | 0549 | Fragilady | Forêts, Îles tropicales, Prairies fleuries | — | Commun | 25-44 |
 |  | 0549 | Fragilady de Hisui | Collines | — | Commun | 25-44 |
 | ![Bargantua](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/550.png) | 0550 | Bargantua | Eau douce (rivières, lacs), Forêts, Forêts enneigées, Jungle, Montagnes, Prairies, Taïga, Toundra, Zones arides | à la pêche, phase de lune 1-3 / à la pêche, phase de lune 0,4 / à la pêche, phase de lune 5-7 | Commun | 21-46 |
@@ -249,10 +246,8 @@ Voir [Pokémon : mode d'emploi](Pokemon.md) pour la lecture des tableaux.
 |  | 0625 | Scalproie | Rivières | — | Peu commun | 54 |
 | ![Frison](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/626.png) | 0626 | Frison | Plaines | — | Commun | 27-46 |
 | ![Furaiglon](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/627.png) | 0627 | Furaiglon | Hauteurs (îles du ciel) | de jour | Commun | 10-35 |
-|  | 0627 | Furaiglon de Hisui (variante) | Hauteurs (îles du ciel) | — | Commun | 13-32 |
 |  | 0627 | Furaiglon | Badlands, Collines | de jour | Peu commun | 10-35 |
 |  | 0627 | Furaiglon | Montagnes | — | Peu commun | 10-35 |
-|  | 0627 | Furaiglon de Hisui (variante) | Montagnes | — | Peu commun | 13-32 |
 | ![Gueriaigle](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/628.png) | 0628 | Gueriaigle | Hauteurs (îles du ciel) | de jour | Commun | 54-59 |
 |  | 0628 | Gueriaigle de Hisui | Hauteurs (îles du ciel) | — | Commun | 54-59 |
 |  | 0628 | Gueriaigle | Badlands, Collines | de jour | Peu commun | 54-59 |

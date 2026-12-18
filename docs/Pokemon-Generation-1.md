@@ -14,11 +14,8 @@ Voir [Pokémon : mode d'emploi](Pokemon.md) pour la lecture des tableaux.
 | ![Carabaffe](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/8.png) | 0008 | Carabaffe | Climat tempéré, Collines, Eau douce (rivières, lacs), Îles tropicales, Jungle | près de : eau / dans l'eau / à la pêche | Ultra-rare | 16-41 |
 | ![Tortank](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/9.png) | 0009 | Tortank | Climat tempéré, Collines, Eau douce (rivières, lacs), Îles tropicales, Jungle | près de : eau / dans l'eau / à la pêche | Ultra-rare | 36-53 |
 | ![Chenipan](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/10.png) | 0010 | Chenipan | Climat tempéré | — | Commun | 1-20 |
-|  | 0010 | Chenipan de Valence | Îles tropicales, Jungle | — | Commun | 1-20 |
 | ![Chrysacier](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/11.png) | 0011 | Chrysacier | Climat tempéré | — | Commun | 7-21 |
-|  | 0011 | Chrysacier de Valence | Îles tropicales, Jungle | — | Commun | 7-21 |
 | ![Papilusion](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/12.png) | 0012 | Papilusion | Climat tempéré, Prairies fleuries | de jour | Commun | 10-40 |
-|  | 0012 | Papilusion de Valence | Îles tropicales, Jungle | de jour | Commun | 10-40 |
 | ![Aspicot](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/13.png) | 0013 | Aspicot | Forêts, Jungle | — | Commun | 1-20 |
 | ![Coconfort](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/14.png) | 0014 | Coconfort | Forêts, Jungle | — | Commun | 7-21 |
 | ![Dardargnan](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/15.png) | 0015 | Dardargnan | Forêts, Jungle | de jour | Commun | 10-40 |
@@ -44,7 +41,6 @@ Voir [Pokémon : mode d'emploi](Pokemon.md) pour la lecture des tableaux.
 | ![Abo](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/23.png) | 0023 | Abo | Nether (désert), Zones arides | — | Commun | 4-29 |
 | ![Arbok](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/24.png) | 0024 | Arbok | Nether (désert), Zones arides | — | Commun | 22-45 |
 | ![Pikachu](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/25.png) | 0025 | Pikachu | Forêts, Îles tropicales, Plages | près de : villages | Peu commun | 16-32 |
-|  | 0025 | Pikachu d'Alola (variante) | Îles tropicales, Plages | — | Peu commun | 19-29 |
 | ![Raichu](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/26.png) | 0026 | Raichu | Forêts | — | Peu commun | 27-49 |
 |  | 0026 | Raichu d'Alola | Îles tropicales, Plages | — | Peu commun | 27-49 |
 | ![Sabelette](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/27.png) | 0027 | Sabelette | Zones arides | — | Commun | 5-30 |
@@ -80,11 +76,8 @@ Voir [Pokémon : mode d'emploi](Pokemon.md) pour la lecture des tableaux.
 |  | 0042 | Nosferalto | Partout dans le monde normal | de nuit, au-dessus de Y=62, près de : cimetières | Commun | 22-46 |
 |  | 0042 | Nosferalto | Partout dans le monde normal | — | Peu commun | 22-46 |
 | ![Mystherbe](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/43.png) | 0043 | Mystherbe | Climat tempéré, Jungle | de nuit / de jour | Commun | 7-32 |
-|  | 0043 | Mystherbe de Valence | Îles tropicales, Savane | de nuit / de jour | Commun | 7-32 |
 | ![Ortide](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/44.png) | 0044 | Ortide | Climat tempéré, Jungle | de nuit / de jour | Commun | 21-40 |
-|  | 0044 | Ortide de Valence | Îles tropicales, Savane | de nuit / de jour | Commun | 21-40 |
 | ![Rafflesia](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/45.png) | 0045 | Rafflesia | Climat tempéré, Jungle | de nuit | Commun | 35-49 |
-|  | 0045 | Rafflesia de Valence | Îles tropicales, Savane | de nuit | Commun | 35-49 |
 | ![Paras](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/46.png) | 0046 | Paras | Champignons, Nether (champignons) | — | Commun | 4-29 |
 |  | 0046 | Paras | Grottes luxuriantes | — | Peu commun | 4-29 |
 |  | 0046 | Paras | Partout dans le monde normal | entre Y=-41 et Y=9, près de : lush shipwreck cove | Peu commun | 4-29 |
@@ -212,7 +205,6 @@ Voir [Pokémon : mode d'emploi](Pokemon.md) pour la lecture des tableaux.
 |  | 0094 | Ectoplasma | Partout dans le monde normal | de nuit, au-dessus de Y=62, près de : cimetières | Commun | 36-50 |
 |  | 0094 | Ectoplasma | Partout dans le monde normal | à couvert | Peu commun | 36-50 |
 | ![Onix](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/95.png) | 0095 | Onix | Partout dans le monde normal | — | Peu commun | 14-39 |
-|  | 0095 | Onix cristal | Grottes de pierre pointue | près de : diamond block, à couvert | Ultra-rare | 70 |
 | ![Soporifik](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/96.png) | 0096 | Soporifik | Partout dans le monde normal | de nuit / de nuit, près de : villages et constructions | Commun | 8-33 |
 | ![Hypnomade](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/97.png) | 0097 | Hypnomade | Partout dans le monde normal | de nuit / de nuit, près de : villages et constructions | Commun | 26-48 |
 | ![Krabby](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/98.png) | 0098 | Krabby | Côtes | — | Commun | 8-33 |
@@ -229,12 +221,10 @@ Voir [Pokémon : mode d'emploi](Pokemon.md) pour la lecture des tableaux.
 |  | 0101 | Électrode de Hisui | Partout dans le monde normal | près de : apricornes | Peu commun | 30-49 |
 | ![Noeunoeuf](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/102.png) | 0102 | Noeunoeuf | Jungle, Savane | — | Commun | 8-33 |
 |  | 0102 | Noeunoeuf | Îles tropicales, Plages | — | Peu commun | 8-33 |
-|  | 0102 | Noeunoeuf d'Alola (variante) | Îles tropicales, Plages | — | Peu commun | 11-30 |
 | ![Noadkoko](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/103.png) | 0103 | Noadkoko | Jungle, Savane | — | Commun | 28-53 |
 |  | 0103 | Noadkoko d'Alola | Îles tropicales, Plages | — | Peu commun | 28-53 |
 | ![Osselait](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/104.png) | 0104 | Osselait | Badlands, Déserts, Nether (désert), Nether (feu des âmes), Zones volcaniques | — | Commun | 7-32 |
 |  | 0104 | Osselait | Partout dans le monde normal | au-dessus de Y=62, près de : cimetières | Commun | 7-32 |
-|  | 0104 | Osselait d'Alola (variante) | Nether (désert), Zones volcaniques | — | Commun | 10-29 |
 | ![Ossatueur](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/105.png) | 0105 | Ossatueur | Badlands, Déserts | — | Commun | 28-43 |
 |  | 0105 | Ossatueur | Partout dans le monde normal | au-dessus de Y=62, près de : cimetières | Commun | 28-43 |
 |  | 0105 | Ossatueur d'Alola | Nether (désert), Nether (feu des âmes), Zones volcaniques | — | Commun | 28-43 |
@@ -243,7 +233,6 @@ Voir [Pokémon : mode d'emploi](Pokemon.md) pour la lecture des tableaux.
 | ![Excelangue](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/108.png) | 0108 | Excelangue | Prairies | — | Peu commun | 14-39 |
 | ![Smogo](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/109.png) | 0109 | Smogo | Partout dans le monde normal | — | Commun | 9-34 |
 |  | 0109 | Smogo | Partout dans le monde normal | près de : villages et constructions | Commun | 9-34 |
-|  | 0109 | Smogo de Galar (variante) | Biomes sinistres, Lieux magiques | — | Commun | 12-31 |
 |  | 0109 | Smogo de Galar | Partout dans le monde normal | à ciel ouvert | Commun | 9-34 |
 | ![Smogogo](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/110.png) | 0110 | Smogogo | Partout dans le monde normal | — | Commun | 35-49 |
 |  | 0110 | Smogogo | Partout dans le monde normal | près de : villages et constructions | Commun | 35-49 |

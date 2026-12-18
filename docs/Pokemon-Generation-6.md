@@ -144,7 +144,6 @@ Voir [Pokémon : mode d'emploi](Pokemon.md) pour la lecture des tableaux.
 |  | 0711 | Banshitrouye | Nether (végétation) | — | Peu commun | 29-49 |
 | ![Grelaçon](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/712.png) | 0712 | Grelaçon | Glaciers, Nether (zones gelées), Océans gelés | — | Commun | 5-30 |
 |  | 0712 | Grelaçon | Océans gelés | à la pêche / à la surface de l'eau | Commun | 5-30 |
-|  | 0712 | Grelaçon de Hisui (variante) | Glaciers | — | Commun | 8-27 |
 | ![Séracrawl](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/713.png) | 0713 | Séracrawl | Nether (zones gelées), Océans gelés | — | Commun | 37-51 |
 |  | 0713 | Séracrawl | Océans gelés | à la pêche / à la surface de l'eau | Commun | 37-51 |
 |  | 0713 | Séracrawl de Hisui | Glaciers | — | Commun | 37-51 |

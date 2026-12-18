@@ -88,7 +88,6 @@ Voir [Pokémon : mode d'emploi](Pokemon.md) pour la lecture des tableaux.
 | ![Mime Jr.](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/439.png) | 0439 | Mime Jr. | Partout dans le monde normal | à couvert | Commun | 6-31 |
 |  | 0439 | Mime Jr. | Partout dans le monde normal | — | Peu commun | 6-31 |
 |  | 0439 | Mime Jr. | Partout dans le monde normal | près de : villages et constructions | Peu commun | 6-31 |
-|  | 0439 | Mime Jr. de Galar (variante) | Biomes glacés | près de : villages et constructions | Peu commun | 10-29 |
 | ![Ptiravi](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/440.png) | 0440 | Ptiravi | Partout dans le monde normal | près de : villages et constructions | Rare | 5-20 |
 | ![Pijako](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/441.png) | 0441 | Pijako | Hauteurs (îles du ciel), Îles tropicales | de jour | Commun | 19-38 |
 |  | 0441 | Pijako | Partout dans le monde normal | entre Y=-41 et Y=9, près de : lush shipwreck cove | Commun | 19-38 |

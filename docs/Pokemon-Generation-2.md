@@ -8,9 +8,7 @@ Voir [Pokémon : mode d'emploi](Pokemon.md) pour la lecture des tableaux.
 | ![Macronium](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/153.png) | 0153 | Macronium | Prairies fleuries | — | Ultra-rare | 18-37 |
 | ![Méganium](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/154.png) | 0154 | Méganium | Prairies fleuries | — | Ultra-rare | 33-48 |
 | ![Héricendre](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/155.png) | 0155 | Héricendre | Climat tempéré, Nether (forêt carmin), Nether (forêts), Nether (végétation), Taïga | — | Ultra-rare | 5-31 |
-|  | 0155 | Héricendre de Hisui (variante) | Nether (forêt carmin), Nether (forêts), Nether (végétation), Taïga | — | Ultra-rare | 8-28 |
 | ![Feurisson](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/156.png) | 0156 | Feurisson | Climat tempéré, Nether (forêt carmin), Nether (forêts), Nether (végétation), Taïga | — | Ultra-rare | 17-41 |
-|  | 0156 | Feurisson de Hisui (variante) | Nether (forêt carmin), Nether (forêts), Nether (végétation), Taïga | — | Ultra-rare | 19-37 |
 | ![Typhlosion](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/157.png) | 0157 | Typhlosion | Climat tempéré | — | Ultra-rare | 36-53 |
 |  | 0157 | Typhlosion de Hisui | Nether (forêt carmin), Nether (forêts), Nether (végétation), Taïga | — | Ultra-rare | 36-53 |
 | ![Kaiminus](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/158.png) | 0158 | Kaiminus | Marais | dans l'eau | Ultra-rare | 5-31 |
@@ -42,7 +40,6 @@ Voir [Pokémon : mode d'emploi](Pokemon.md) pour la lecture des tableaux.
 |  | 0171 | Lanturn | Partout dans le monde normal | à la pêche, entre Y=-60 et Y=13, près de : submerged shipwreck cove, à couvert / dans l'eau, entre Y=-60 et Y=13, près de : submerged shipwreck cove, à couvert | Commun | 27-46 |
 |  | 0171 | Lanturn | Océans profonds | dans l'eau, sous Y=48 | Commun | 29-42 |
 | ![Pichu](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/172.png) | 0172 | Pichu | Forêts | — | Peu commun | 5-19 |
-|  | 0172 | Pichu d'Alola (variante) | Îles tropicales, Plages | — | Peu commun | 5-19 |
 | ![Mélo](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/173.png) | 0173 | Mélo | Grottes de pierre pointue, Lieux magiques, Montagnes | de nuit | Peu commun | 5-20 |
 |  | 0173 | Mélo | Grottes de pierre pointue | — | Peu commun | 5-20 |
 | ![Toudoudou](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/174.png) | 0174 | Toudoudou | Plaines, Prairies fleuries | — | Commun | 5-19 |
@@ -54,7 +51,6 @@ Voir [Pokémon : mode d'emploi](Pokemon.md) pour la lecture des tableaux.
 | ![Lainergie](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/180.png) | 0180 | Lainergie | Hautes terres, Plaines | — | Commun | 17-33 |
 | ![Pharamp](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/181.png) | 0181 | Pharamp | Hautes terres, Plaines | — | Commun | 31-46 |
 | ![Joliflor](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/182.png) | 0182 | Joliflor | Jungle, Prairies fleuries | de jour | Commun | 35-49 |
-|  | 0182 | Joliflor de Valence | Îles tropicales, Savane | de jour | Commun | 35-49 |
 | ![Marill](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/183.png) | 0183 | Marill | Rivières | — | Commun | 14-25 |
 |  | 0183 | Marill | Climat tempéré, Collines, Forêts enneigées, Lieux magiques, Prairies fleuries, Rivières, Taïga | à la pêche | Commun | 14-25 |
 |  | 0183 | Marill | Rivières | à la surface de l'eau | Peu commun | 14-25 |
