@@ -11,7 +11,6 @@ export default defineConfig({
   themeConfig: {
     logo: '/favicon.png',
     footer: { message: 'Guide non officiel du modpack Cobblemon Infinite. Pokémon est une marque de Nintendo / Creatures Inc. / GAME FREAK inc.' },
-    socialLinks: [{ icon: 'github', link: 'https://github.com/UgoSalles/cobblemon-infinite' }],
     nav: [
       { text: 'Accueil', link: '/' },
       { text: 'Premiers pas', link: '/Premiers-pas' },
