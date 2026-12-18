@@ -1,3 +1,4 @@
+import { h } from 'vue'
 import DefaultTheme from 'vitepress/theme'
 import type { Theme } from 'vitepress'
 import './custom.css'
@@ -6,9 +7,11 @@ import Item from './Item.vue'
 import Recipe from './Recipe.vue'
 import RecipeTabs from './RecipeTabs.vue'
 import Feature from './Feature.vue'
+import NotFound from './NotFound.vue'
 
 export default {
   extends: DefaultTheme,
+  Layout: () => h(DefaultTheme.Layout, null, { 'not-found': () => h(NotFound) }),
   enhanceApp({ app }) {
     app.component('Icon', Icon)
     app.component('Item', Item)
