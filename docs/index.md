@@ -6,8 +6,8 @@ hero:
   text: Le guide complet du pack
   tagline: "Kanto, donjons, armures, légendaires et les 1025 Pokémon : tout ce qu'il faut savoir pour réussir votre aventure."
   image:
-    src: https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png
-    alt: Pikachu
+    src: https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png
+    alt: Bulbizarre
   actions:
     - theme: brand
       text: Commencer l'aventure
