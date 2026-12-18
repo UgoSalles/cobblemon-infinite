@@ -168,21 +168,15 @@ html.pt-out .VPContent { transform: scale(.93); opacity: 0; filter: blur(2px); t
 html.pt-in .VPContent { animation: pt-zoomin .6s cubic-bezier(.2, .8, .2, 1) both; }
 @keyframes pt-zoomin { from { transform: scale(1.08); opacity: 0; filter: blur(3px); } to { transform: none; opacity: 1; filter: none; } }
 
-/* Légendaires : Pokémon animés + particules propres à chaque type en fond de carte */
+/* Légendaires : Pokémon animés + halo de la couleur de leur type (sans particules) */
 .mon.fx { position: relative; overflow: hidden; isolation: isolate; }
 .mon.fx > img, .mon.fx > b, .mon.fx > small { position: relative; z-index: 1; }
 .fx-bg { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden;
   background: radial-gradient(ellipse at 50% 85%, color-mix(in srgb, var(--c1) 30%, transparent), transparent 70%), linear-gradient(170deg, color-mix(in srgb, var(--c2) 16%, transparent), transparent 55%); }
-.fx-bg i { position: absolute; bottom: -12px; left: 50%; width: calc(var(--s, 1) * 7px); height: calc(var(--s, 1) * 7px); border-radius: 50%; background: var(--c1); opacity: 0; will-change: transform, opacity;
-  animation: fx-rise var(--t, 4s) linear var(--d, 0s) infinite; animation-play-state: paused; }
-.fx-bg i:nth-child(1) { left: 10%; --t: 3.6s; --d: -.4s; --s: 1.1 } .fx-bg i:nth-child(2) { left: 24%; --t: 4.8s; --d: -2.2s; --s: .7 }
-.fx-bg i:nth-child(3) { left: 38%; --t: 3.9s; --d: -1.1s; --s: 1.4 } .fx-bg i:nth-child(4) { left: 52%; --t: 5.2s; --d: -3.4s; --s: .8 }
-.fx-bg i:nth-child(5) { left: 66%; --t: 4.2s; --d: -.9s; --s: 1.2 } .fx-bg i:nth-child(6) { left: 80%; --t: 3.7s; --d: -2.8s; --s: .9 }
-.fx-bg i:nth-child(7) { left: 92%; --t: 4.6s; --d: -1.7s; --s: 1.3 }
 .mon.fx > img { animation: fx-float 4.2s ease-in-out infinite; animation-play-state: paused; filter: drop-shadow(0 4px 10px color-mix(in srgb, var(--c1) 55%, transparent)); transition: transform .25s ease; }
 .mon.fx:nth-child(3n+2) > img { animation-delay: -1.4s } .mon.fx:nth-child(3n) > img { animation-delay: -2.8s }
 .mon.fx:hover > img { transform: scale(1.14) rotate(-3deg); animation-duration: 2.2s; }
-.mon.fx.on > img, .mon.fx.on .fx-bg i { animation-play-state: running; }
+.mon.fx.on > img { animation-play-state: running; }
 .mon.fx:hover { border-color: var(--c1); box-shadow: 0 10px 26px color-mix(in srgb, var(--c1) 38%, transparent); }
 .fx-fire { --c1: #ff6a1f; --c2: #ffc13b } .fx-water { --c1: #3f9bff; --c2: #8fd3ff } .fx-grass { --c1: #4fc760; --c2: #b7f08a }
 .fx-electric { --c1: #ffd51f; --c2: #fff3a0 } .fx-ice { --c1: #8fdcf5; --c2: #e4f8ff } .fx-fighting { --c1: #e0452f; --c2: #ffb199 }
@@ -190,22 +184,6 @@ html.pt-in .VPContent { animation: pt-zoomin .6s cubic-bezier(.2, .8, .2, 1) bot
 .fx-psychic { --c1: #ff5fa8; --c2: #ffc3e0 } .fx-bug { --c1: #9bc926; --c2: #d6f06b } .fx-rock { --c1: #a39060; --c2: #d8cba0 }
 .fx-ghost { --c1: #7a5cc4; --c2: #b9a6ee } .fx-dragon { --c1: #5a58f0; --c2: #ff8f5a } .fx-dark { --c1: #6b5a73; --c2: #a899b0 }
 .fx-steel { --c1: #8aa2b5; --c2: #e1ecf3 } .fx-fairy { --c1: #ff8ad4; --c2: #ffd6f2 } .fx-normal { --c1: #c4b49a; --c2: #f0e6d4 }
-.fx-fire .fx-bg i { background: radial-gradient(circle, #fff3a0, var(--c1) 55%, transparent 75%); animation-name: fx-rise-wobble; }
-.fx-water .fx-bg i, .fx-poison .fx-bg i { background: radial-gradient(circle at 30% 30%, #fff9, var(--c1) 40%, color-mix(in srgb, var(--c1) 35%, transparent)); animation-name: fx-rise-wobble; }
-.fx-ice .fx-bg i, .fx-rock .fx-bg i, .fx-ground .fx-bg i { top: -10px; bottom: auto; animation-name: fx-fall; }
-.fx-ice .fx-bg i { background: #fff; box-shadow: 0 0 6px var(--c1); }
-.fx-rock .fx-bg i, .fx-ground .fx-bg i { border-radius: 30%; }
-.fx-grass .fx-bg i, .fx-bug .fx-bg i { top: -12px; bottom: auto; border-radius: 100% 0 100% 0; width: calc(var(--s) * 9px); height: calc(var(--s) * 13px); animation-name: fx-leaf; }
-.fx-electric .fx-bg i { top: 10%; bottom: auto; width: 2px; height: calc(var(--s) * 26px); border-radius: 0; background: linear-gradient(#fff, var(--c1)); box-shadow: 0 0 8px var(--c1); transform: skewX(-24deg) rotate(14deg); animation-name: fx-zap; animation-timing-function: steps(1); }
-.fx-psychic .fx-bg i, .fx-fairy .fx-bg i, .fx-normal .fx-bg i { background: radial-gradient(circle, #fff, var(--c1) 45%, transparent 72%); animation-name: fx-orbit; clip-path: none; }
-.fx-fairy .fx-bg i { clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); background: #fff; filter: drop-shadow(0 0 4px var(--c1)); width: calc(var(--s) * 10px); height: calc(var(--s) * 10px); animation-name: fx-twinkle; }
-.fx-steel .fx-bg i { clip-path: polygon(50% 0, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 40%); border-radius: 0; background: #fff; width: calc(var(--s) * 11px); height: calc(var(--s) * 11px); bottom: auto; top: 20%; animation-name: fx-twinkle; }
-.fx-ghost .fx-bg i, .fx-dark .fx-bg i { width: calc(var(--s) * 22px); height: calc(var(--s) * 22px); filter: blur(7px); background: var(--c1); animation-name: fx-smoke; }
-.fx-dragon .fx-bg i { background: conic-gradient(var(--c1), var(--c2), var(--c1)); box-shadow: 0 0 8px var(--c2); animation-name: fx-orbit; }
-.fx-flying .fx-bg i { bottom: auto; top: 25%; left: -30%; width: calc(var(--s) * 26px); height: 2px; border-radius: 2px; background: linear-gradient(90deg, transparent, #fff, transparent); animation-name: fx-wind; }
-.fx-flying .fx-bg i:nth-child(odd) { top: 60% } .fx-flying .fx-bg i:nth-child(3n) { top: 42% }
-.fx-fighting .fx-bg i { bottom: auto; top: 50%; background: transparent; border: 3px solid var(--c1); width: 14px; height: 14px; margin: -7px 0 0 -7px; animation-name: fx-impact; }
-.fx-fighting .fx-bg i:nth-child(n) { left: calc(15% + var(--s) * 28%); top: calc(25% + var(--s) * 20%); }
 .fx-fire > img { animation-name: fx-flicker } .fx-electric > img { animation-name: fx-jitter; animation-duration: 2.4s } .fx-ghost > img, .fx-dark > img { animation-name: fx-ghostly }
 .fx-water > img, .fx-ice > img, .fx-flying > img { animation-name: fx-sway } .fx-dragon > img, .fx-fighting > img, .fx-ground > img, .fx-rock > img { animation-name: fx-breathe; animation-duration: 3s }
 @keyframes fx-float { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-7px) } }
@@ -214,14 +192,4 @@ html.pt-in .VPContent { animation: pt-zoomin .6s cubic-bezier(.2, .8, .2, 1) bot
 @keyframes fx-ghostly { 0%, 100% { transform: translateY(0); opacity: 1 } 50% { transform: translateY(-9px); opacity: .72 } }
 @keyframes fx-sway { 0%, 100% { transform: translate(-3px, 0) rotate(-3deg) } 50% { transform: translate(3px, -6px) rotate(3deg) } }
 @keyframes fx-breathe { 0%, 100% { transform: scale(1, 1) } 50% { transform: scale(1.05, .97) translateY(-2px) } }
-@keyframes fx-rise { 0% { transform: translateY(0); opacity: 0 } 15% { opacity: .85 } 100% { transform: translateY(-150px); opacity: 0 } }
-@keyframes fx-rise-wobble { 0% { transform: translate(0, 0) scale(1); opacity: 0 } 15% { opacity: .9 } 50% { transform: translate(8px, -70px) scale(.9) } 100% { transform: translate(-6px, -150px) scale(.4); opacity: 0 } }
-@keyframes fx-fall { 0% { transform: translate(0, 0) rotate(0); opacity: 0 } 12% { opacity: .9 } 100% { transform: translate(14px, 170px) rotate(200deg); opacity: 0 } }
-@keyframes fx-leaf { 0% { transform: translate(0, 0) rotate(0); opacity: 0 } 12% { opacity: .85 } 50% { transform: translate(16px, 80px) rotate(120deg) } 100% { transform: translate(-12px, 170px) rotate(280deg); opacity: 0 } }
-@keyframes fx-zap { 0%, 100% { opacity: 0 } 6% { opacity: 1 } 12% { opacity: 0 } 18% { opacity: .9 } 24% { opacity: 0 } }
-@keyframes fx-orbit { 0% { transform: translate(0, 0) scale(.5); opacity: 0 } 20% { opacity: .95 } 50% { transform: translate(18px, -60px) scale(1) } 80% { transform: translate(-14px, -110px) scale(.8); opacity: .6 } 100% { transform: translate(6px, -150px) scale(.3); opacity: 0 } }
-@keyframes fx-twinkle { 0%, 100% { transform: scale(0) rotate(0); opacity: 0 } 50% { transform: scale(1.3) rotate(45deg); opacity: 1 } }
-@keyframes fx-smoke { 0% { transform: translate(0, 0) scale(.5); opacity: 0 } 25% { opacity: .55 } 100% { transform: translate(24px, -120px) scale(1.7); opacity: 0 } }
-@keyframes fx-wind { 0% { transform: translateX(0); opacity: 0 } 15% { opacity: .9 } 100% { transform: translateX(420%); opacity: 0 } }
-@keyframes fx-impact { 0% { transform: scale(.2); opacity: 0 } 15% { opacity: .9 } 100% { transform: scale(4); opacity: 0 } }
-@media (prefers-reduced-motion: reduce) { .mon.fx > img, .fx-bg i { animation: none !important } }
+@media (prefers-reduced-motion: reduce) { .mon.fx > img { animation: none !important } }
