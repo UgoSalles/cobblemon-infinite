@@ -24,7 +24,7 @@ Il monte à chaque champion battu, et **les champions se battent dans l'ordre** 
 | Clair (Jadielle) — 8ᵉ badge | 85 |
 | Champion de la Ligue (Régis) | **100** (plus aucune limite) |
 
-> Le niveau des équipes des champions est celui de votre niveau maximum du moment (15, 25, 35, 45, 55, 65, 75, 75), puis 85 pour Clair, le Conseil des 4 et le Champion. Source : quêtes et datapack du pack ; fonctionnement du plafond non mesuré en jeu au-delà du début.
+> Le niveau des équipes des champions est celui de votre niveau maximum du moment (15, 25, 35, 45, 55, 65, 75, 75), puis 85 pour Clair, le Conseil des 4 et le Champion.
 
 ## La route des arènes (dans l'ordre)
 
@@ -42,6 +42,26 @@ Le chapitre « Kanto : le grand voyage » est une route linéaire. La carte de J
 | 8 | Jadielle (Viridian) | Clair | Dragon | Glace, Dragon, Fée |
 
 Chaque victoire donne le **badge** de la ville et du butin (bonbons d'expérience, Balls, soins).
+
+<div class="balls">
+<Item id="cobblemonpokemonbadges:boulder_badge" label="Badge Roche · Pierre" :size="34" />
+<Item id="cobblemonpokemonbadges:cascade_badge" label="Badge Cascade · Ondine" :size="34" />
+<Item id="cobblemonpokemonbadges:thunder_badge" label="Badge Foudre · Major Bob" :size="34" />
+<Item id="cobblemonpokemonbadges:rainbow_badge" label="Badge Prisme · Erika" :size="34" />
+<Item id="cobblemonpokemonbadges:soul_badge" label="Badge Âme · Koga" :size="34" />
+<Item id="cobblemonpokemonbadges:marsh_badge" label="Badge Marais · Morgane" :size="34" />
+<Item id="cobblemonpokemonbadges:volcano_badge" label="Badge Volcan · Auguste" :size="34" />
+<Item id="cobblemonpokemonbadges:earth_badge" label="Badge Terre · Clair" :size="34" />
+</div>
+
+### Dans les villes
+
+<div class="shots">
+<figure><img src="https://cdn.modrinth.com/data/IqCPvv9e/images/18a97b6e2c452db295667d2d31f5f10cc9c8b483_350.webp" alt="Bourg Palette, le point de départ" loading="lazy" /><figcaption>Bourg Palette, le point de départ</figcaption></figure>
+<figure><img src="https://cdn.modrinth.com/data/IqCPvv9e/images/e1a47a1ef7fb74f1893e75b0616742db72f8a71a_350.webp" alt="Le Pokécentre : soins et PC" loading="lazy" /><figcaption>Le Pokécentre : soins et PC</figcaption></figure>
+<figure><img src="https://cdn.modrinth.com/data/IqCPvv9e/images/28d553fdd62b54ab920fdd53e030ebb4b2f178af_350.webp" alt="Le Pokémart" loading="lazy" /><figcaption>Le Pokémart</figcaption></figure>
+<figure><img src="https://cdn.modrinth.com/data/ifw9j2BM/images/1e69e42af643e2bc666d62586faebe75f9f13799_350.webp" alt="Votre rival, sur la route" loading="lazy" /><figcaption>Votre rival, sur la route</figcaption></figure>
+</div>
 
 ## La Ligue du Plateau Indigo
 

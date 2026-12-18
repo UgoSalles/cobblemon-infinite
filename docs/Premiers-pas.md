@@ -6,11 +6,28 @@
 - Une fenêtre de dialogue du **professeur Chen** vous accueille et vous remet votre kit de départ : Poké Balls, Pokédex, ponigiri et baies. Si vous l'avez ratée, retournez le voir dans son laboratoire.
 - Passez voir **la maison de votre maman** (elle soigne vos Pokémon) puis **Daisy**, la sœur de Régis : elle vous donne la **carte de Jadielle**, première étape du voyage (voir [Kanto et arènes](Kanto-et-Arenes.md)).
 
+<div class="shots">
+<figure><img src="https://cdn.modrinth.com/data/IqCPvv9e/images/18a97b6e2c452db295667d2d31f5f10cc9c8b483_350.webp" alt="Bourg Palette : tous les joueurs y arrivent" loading="lazy" /><figcaption>Bourg Palette : tous les joueurs y arrivent</figcaption></figure>
+<figure><img src="https://cdn.modrinth.com/data/IqCPvv9e/images/4169daede90ebd05c4b39e98cefaef8136fdfd39_350.webp" alt="Le professeur remet votre kit" loading="lazy" /><figcaption>Le professeur remet votre kit</figcaption></figure>
+<figure><img src="https://cdn.modrinth.com/data/IqCPvv9e/images/e1a47a1ef7fb74f1893e75b0616742db72f8a71a_350.webp" alt="Le Pokécentre : on soigne ses Pokémon" loading="lazy" /><figcaption>Le Pokécentre : on soigne ses Pokémon</figcaption></figure>
+</div>
+
 ## Le livre de quêtes
 
 Le bouton est **en haut à gauche de l'inventaire**. C'est votre fil rouge : chapitres, objectifs, récompenses. Le chapitre « Bienvenue » contient une quête-guide par système du pack (boutiques, Poké Bait, CT, Tour de combat, expéditions, téléphone, arcade, raids, fossiles, tuteur de capacités, shiny, guides en jeu). Chaque guide est résumé et complété dans ce wiki.
 
 Le **kit de départ** (quête à valider une seule fois) : 20 Poké Balls, 64 steaks cuits, une épée, une pioche, une hache, une pelle et une houe en fer, un sac à dos.
+
+<div class="balls">
+<Item id="cobblemon:pokedex_red" label="Pokédex" :size="34" />
+<Item id="cobblemon:poke_ball" label="20 Poké Balls" :size="34" />
+<Item id="minecraft:cooked_beef" label="64 steaks cuits" :size="34" />
+<Item id="minecraft:iron_sword" label="Épée en fer" :size="34" />
+<Item id="minecraft:iron_pickaxe" label="Pioche en fer" :size="34" />
+<Item id="minecraft:iron_axe" label="Hache en fer" :size="34" />
+<Item id="minecraft:iron_shovel" label="Pelle en fer" :size="34" />
+<Item id="minecraft:iron_hoe" label="Houe en fer" :size="34" />
+</div>
 
 Chapitres du livre (14) : Bienvenue, Premiers pas, Kanto (le grand voyage, puis les aventures annexes), Dresseur, Explorateur, Collectionneur (dont les trois starters de chaque région), Pouvoirs, Tour de combat, Élevage, Légendaires (monuments, hors monuments, collection) et Grand Maître.
 
