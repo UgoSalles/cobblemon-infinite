@@ -4,7 +4,7 @@ title: Accueil
 hero:
   name: Cobblemon Infinite
   text: Le guide complet du pack
-  tagline: "Kanto, donjons, armures, légendaires et les 1025 Pokémon : tout ce qu'il faut savoir pour réussir votre aventure."
+  tagline: "Kanto, donjons, armures, légendaires et 1025 Pokémon."
   image:
     src: https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png
     alt: Bulbizarre
@@ -15,62 +15,34 @@ hero:
     - theme: alt
       text: Où trouver chaque Pokémon
       link: /Pokemon
-features:
-  - icon: { src: /img/tex/cobblemon/item/poke_balls/poke_ball.png, width: 56, height: 56 }
-    title: Premiers pas
-    details: Votre départ à Bourg Palette, le livre de quêtes et les règles du pack.
-    link: /Premiers-pas
-  - icon: { src: /img/tex/cobblemon/item/poke_balls/great_ball.png, width: 56, height: 56 }
-    title: Kanto et arènes
-    details: Les huit arènes, le Conseil et le niveau maximum de vos Pokémon.
-    link: /Kanto-et-Arenes
-  - icon: { src: /img/tex/immersiveores/item/vibranium_ingot.png, width: 56, height: 56 }
-    title: Donjons et armures
-    details: Les paliers de difficulté, puis Vibranium, Vulpus et Enderium à forger.
-    link: /Minerais-et-Armures
-  - icon: { src: /img/tex/cobblemon/item/poke_balls/beast_ball.png, width: 56, height: 56 }
-    title: Légendaires
-    details: Ceux des monuments, ceux de la nature, et où les chercher.
-    link: /Legendaires
-  - icon: { src: /img/tex/cobblemon/item/poke_balls/ultra_ball.png, width: 56, height: 56 }
-    title: Où trouver chaque Pokémon
-    details: Les 1025 espèces, avec leur nom français et leurs biomes.
-    link: /Pokemon
-  - icon: { src: /img/tex/cobblemon/item/black_apricorn.png, width: 56, height: 56 }
-    title: Les mods du pack
-    details: Ce que fait chaque mod qui compte pour le joueur.
-    link: /Les-mods
 ---
 
 <div class="home-body">
 
-::: tip Premier réflexe en jeu
-Le **livre de quêtes** (bouton en haut à gauche de l'inventaire) vous guide pas à pas. Ce wiki va plus loin : il détaille les mécaniques, les mods et l'apparition de chaque Pokémon.
-:::
+<h2>Où voulez-vous aller ?</h2>
 
-**Le pack :** Minecraft 1.21.1 · NeoForge · Cobblemon 1.8.4 · entièrement en français · serveur dédié. Ce wiki décrit l'**édition « Infinite »** (l'édition longue, avec tous les mods).
+<div class="tiles bento">
+<Tile img="IqCPvv9e/images/18a97b6e2c452db295667d2d31f5f10cc9c8b483_350.webp" i="cobblemon:poke_ball" h="Premiers-pas"><b>Premiers pas</b> Le départ à Bourg Palette</Tile>
+<Tile img="IqCPvv9e/images/998e2db4829c6ef0307187bf09b5d816d7886513_350.webp" i="cobblemonpokemonbadges:boulder_badge" h="Kanto-et-Arenes"><b>Kanto et arènes</b> 8 badges, puis la Ligue</Tile>
+<Tile img="MdwFAVRL/images/1eae6526ac023e1ae700df64895903922d1cba2a_350.webp" i="cobblemon:ultra_ball" h="Pokemon"><b>Où trouver chaque Pokémon</b> Les 1025 espèces</Tile>
+<Tile img="m6RyHSbV/images/4cf13e1de3c38062cfb31d01ef416551b47c9a59_350.webp" i="cobblemon:beast_ball" h="Legendaires"><b>Légendaires</b> Monuments et nature</Tile>
+<Tile img="bii8qPSt/images/569409aee22a86457384775ba56c03cf8ccb289f_350.webp" i="minecraft:iron_sword" h="Donjons-et-Difficulte"><b>Donjons</b> 6 paliers de difficulté</Tile>
+<Tile img="F9Vuwq3S/images/1a71e8f4b340dfc61ffc861cc7e79df60becfafe_350.webp" i="immersiveores:vibranium_chestplate" h="Minerais-et-Armures"><b>Minerais et armures</b> Au-delà de la nétherite</Tile>
+</div>
 
-## Par où commencer
+<div class="tiles mini">
+<Tile i="/ic/mega_bracelet.png" h="Combat-Formes-Raids"><b>Combat et raids</b></Tile>
+<Tile i="cobblemon:great_ball" h="Capture-Appats-Shiny"><b>Capture et shiny</b></Tile>
+<Tile i="/ic/default_pokemon_egg.png" h="Elevage-Expeditions-Fossiles"><b>Élevage et fossiles</b></Tile>
+<Tile i="cobblemon:relic_coin" h="Objets-CT-Boutiques"><b>Boutiques et CT</b></Tile>
+<Tile i="/ic/beef_stew.png" h="Cartes-et-Cuisine"><b>Cartes et cuisine</b></Tile>
+<Tile i="cobblemon_smartphone:red_smartphone" h="Telephone-PokeNav-Guides"><b>Téléphone</b></Tile>
+<Tile i="/ic/warp_stone.png" h="Confort-et-Voyage"><b>Voyage et confort</b></Tile>
+<Tile i="cobblemon:black_apricorn" h="Les-mods"><b>Les mods</b></Tile>
+<Tile i="cobblemon:premier_ball" h="Regles"><b>Règles</b></Tile>
+<Tile i="cobblemon:heal_ball" h="Aide-et-FAQ"><b>Aide</b></Tile>
+</div>
 
-| Vous voulez... | Allez ici |
-|---|---|
-| Démarrer l'aventure, comprendre les règles du pack | [Premiers pas](Premiers-pas.md) |
-| Battre les arènes, connaître les niveaux maximum | [Kanto et arènes](Kanto-et-Arenes.md) |
-| Explorer les donjons sans y laisser la vie | [Donjons et difficulté](Donjons-et-Difficulte.md) |
-| Miner Vibranium, Vulpus et Enderium, forger les armures | [Minerais et armures](Minerais-et-Armures.md) |
-| Attraper un légendaire | [Légendaires](Legendaires.md) |
-| Méga-évolution, Tour de combat, raids | [Combat, formes et raids](Combat-Formes-Raids.md) |
-| Attirer un Pokémon précis, chasser un shiny | [Capture, appâts et shiny](Capture-Appats-Shiny.md) |
-| Élevage, expéditions, fossiles | [Élevage, expéditions et fossiles](Elevage-Expeditions-Fossiles.md) |
-| Boutiques, CT, objets, cartes, cuisine | [Objets, CT et boutiques](Objets-CT-Boutiques.md) · [Cartes et cuisine](Cartes-et-Cuisine.md) |
-| Téléphone, PokéNav, Cobblepedia, JEI | [Téléphone, PokéNav et guides](Telephone-PokeNav-Guides.md) |
-| Voyager, ranger, ne rien perdre | [Confort et voyage](Confort-et-Voyage.md) |
-| Où trouver un Pokémon (1025 espèces, noms français) | [Pokémon](Pokemon.md) |
-| La liste de tous les mods | [Les mods du pack](Les-mods.md) |
-| Les règles du serveur (deux, simples) | [Règles du serveur](Regles.md) |
-| Un problème, une question fréquente | [Aide et FAQ](Aide-et-FAQ.md) |
-
-
-Une information vous semble fausse ? Signalez-la : le jeu a toujours raison.
+<p class="home-foot">Minecraft 1.21.1 · NeoForge · Cobblemon 1.8.4 · édition « Infinite »</p>
 
 </div>

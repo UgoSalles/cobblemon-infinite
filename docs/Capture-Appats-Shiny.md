@@ -2,73 +2,92 @@
 
 ## Capturer
 
-- Lancez une **Poké Ball** sur un Pokémon sauvage après l'avoir affaibli en combat. Il existe de nombreux types de Balls (Poké, Super, Hyper, Rapide, Filet, etc.) ; les **Master Balls ne se vendent pas** (voir [Objets, CT et boutiques](Objets-CT-Boutiques.md)).
-- **Catch Rate Display** et **Catch Indicator** affichent vos chances de capture ; le **Catching Charm** (main secondaire) augmente le taux de capture au raid.
-- **Cobblemon Capture XP** : capturer rapporte de l'expérience.
-- Un Pokémon plus fort que votre [niveau maximum](Kanto-et-Arenes.md#niveau-maximum) peut être capturé : il va dans le **PC** et sera utilisable plus tard.
-- Pour ouvrir votre PC n'importe où : le [téléphone](Telephone-PokeNav-Guides.md).
+<div class="flow small">
+<Tile i="/ic/diamond_sword.png"><b>Affaiblir</b> En combat</Tile>
+<Tile i="/ic/spyglass.png"><b>Regarder</b> Vos chances s'affichent</Tile>
+<Tile i="cobblemon:poke_ball"><b>Lancer</b> Capturer donne de l'expérience</Tile>
+<Tile i="cobblemon:pc"><b>Trop fort ?</b> Il attend dans le PC</Tile>
+</div>
 
 ### Les Poké Balls
 
-Plus la Ball est performante, plus elle capture facilement. Certaines ont des effets propres (de nuit, sous l'eau, selon le niveau, selon l'amitié…).
-
-<div class="balls">
-<Item id="cobblemon:poke_ball" />
-<Item id="cobblemon:great_ball" />
-<Item id="cobblemon:ultra_ball" />
-<Item id="cobblemon:master_ball" />
-<Item id="cobblemon:premier_ball" />
-<Item id="cobblemon:luxury_ball" />
-<Item id="cobblemon:heal_ball" />
-<Item id="cobblemon:net_ball" />
-<Item id="cobblemon:nest_ball" />
-<Item id="cobblemon:dive_ball" />
-<Item id="cobblemon:dusk_ball" />
-<Item id="cobblemon:timer_ball" />
-<Item id="cobblemon:quick_ball" />
-<Item id="cobblemon:repeat_ball" />
-<Item id="cobblemon:fast_ball" />
-<Item id="cobblemon:friend_ball" />
-<Item id="cobblemon:level_ball" />
-<Item id="cobblemon:love_ball" />
-<Item id="cobblemon:lure_ball" />
-<Item id="cobblemon:heavy_ball" />
-<Item id="cobblemon:moon_ball" />
-<Item id="cobblemon:sport_ball" />
-<Item id="cobblemon:park_ball" />
-<Item id="cobblemon:safari_ball" />
-<Item id="cobblemon:dream_ball" />
-<Item id="cobblemon:beast_ball" />
+<div class="slots">
+<Item id="cobblemon:poke_ball" :size="40" />
+<Item id="cobblemon:great_ball" :size="40" />
+<Item id="cobblemon:ultra_ball" :size="40" />
+<Item id="cobblemon:master_ball" :size="40" />
+<Item id="cobblemon:premier_ball" :size="40" />
+<Item id="cobblemon:luxury_ball" :size="40" />
+<Item id="cobblemon:heal_ball" :size="40" />
+<Item id="cobblemon:net_ball" :size="40" />
+<Item id="cobblemon:nest_ball" :size="40" />
+<Item id="cobblemon:dive_ball" :size="40" />
+<Item id="cobblemon:dusk_ball" :size="40" />
+<Item id="cobblemon:timer_ball" :size="40" />
+<Item id="cobblemon:quick_ball" :size="40" />
+<Item id="cobblemon:repeat_ball" :size="40" />
+<Item id="cobblemon:fast_ball" :size="40" />
+<Item id="cobblemon:friend_ball" :size="40" />
+<Item id="cobblemon:level_ball" :size="40" />
+<Item id="cobblemon:love_ball" :size="40" />
+<Item id="cobblemon:lure_ball" :size="40" />
+<Item id="cobblemon:heavy_ball" :size="40" />
+<Item id="cobblemon:moon_ball" :size="40" />
+<Item id="cobblemon:sport_ball" :size="40" />
+<Item id="cobblemon:park_ball" :size="40" />
+<Item id="cobblemon:safari_ball" :size="40" />
+<Item id="cobblemon:dream_ball" :size="40" />
+<Item id="cobblemon:beast_ball" :size="40" />
 </div>
 
-## Poké Bait et baies
+<p class="note">Les Master Balls ne se vendent pas.</p>
 
-Le **Poké Bait attire les Pokémon**. Il se cuisine dans la **marmite** (*Campfire Pot*, améliorée par *Cobblemon: Better Campfire Pot*) avec des ingrédients du monde (miel, champignon, blé : voir la recette dans JEI).
+## Attirer avec le Poké Bait
 
-**Les baies changent l'effet.** Chaque baie ajoutée à la marmite donne au Poké Bait un effet : type de Pokémon attiré, nature liée à une statistique, IV, EV, groupe d'œuf, sexe, capacité cachée, chance de shiny…
+<div class="flow">
+<Tile i="cobblemon:campfire_pot_red" s="72"><b>La marmite</b> Le Poké Bait s'y cuisine</Tile>
+<Tile i="cobblemon:oran_berry" s="72"><b>Des baies</b> Elles choisissent l'effet</Tile>
+<Tile i="/ic/poke_bait.png" s="72"><b>Poké Bait</b> Il attire les Pokémon</Tile>
+</div>
 
-- Le Poké Bait et les baies se **vendent aussi en boutique** (onglet « Appâts et baies »).
-- Les baies se plantent et se cultivent (voir **CobbleCrops**) ; le **Berry Pouch** les range.
-- Les Pokémon attirés par un appât n'apparaissent pas dans les tableaux de la page [Pokémon](Pokemon.md) : c'est une apparition à part.
+<div class="chips lead"><small>Une baie peut jouer sur</small><span>Type attiré</span><span>Nature</span><span>IV</span><span>EV</span><span>Groupe d'œuf</span><span>Sexe</span><span>Capacité cachée</span><span>Shiny</span></div>
 
-## Rustling Spots
+<div class="tiles">
+<Tile i="cobblemon:relic_coin" h="Objets-CT-Boutiques"><b>En boutique</b> Onglet « Appâts et baies »</Tile>
+<Tile i="cobblemon:lum_berry"><b>Au jardin</b> Les baies se plantent</Tile>
+<Tile i="berrypouch:berry_pouch"><b>Berry Pouch</b> La bourse qui les range</Tile>
+</div>
 
-Les **Rustling Spots** (*Cobblemon Rustling Spots*) sont des points d'activité dans la nature où un Pokémon peut surgir. Ils donnent aussi un léger coup de pouce aux chasses au shiny.
+## Savoir ce qui apparaît
 
-## Voir ce qui apparaît autour de vous
+<div class="tiles">
+<Tile i="/ic/pokenav_item_black.png" h="Telephone-PokeNav-Guides#le-pokenav"><b>PokéNav</b> Les Pokémon autour de vous, avec leurs chances</Tile>
+<Tile i="/ic/filled_map.png"><b>Minimap</b> Elle montre les Pokémon proches</Tile>
+<Tile i="/ic/bell.png"><b>Alerte</b> Pokémon rare ou légendaire en vue</Tile>
+<Tile i="cobblemon:green_apricorn"><b>Rustling Spots</b> Un Pokémon peut en surgir</Tile>
+</div>
 
-- Le **PokéNav** (voir [Téléphone, PokéNav et guides](Telephone-PokeNav-Guides.md)) indique quels Pokémon peuvent apparaître là où vous êtes, avec chances et conditions (biome, heure, météo). Il peut suivre un Pokémon avec une flèche ou le radar **PokéFinder**.
-- **Cobblemon Where Does it Spawn?**, **Just Enough Cobblemon** et **Cobblemon Wiki Gui** donnent, par espèce, où elle apparaît, ses drops et ses statistiques.
-- **Cobblemon Spawn Notification** vous prévient de l'apparition d'un Pokémon rare ou d'un légendaire.
-- La minimap (Xaero) ne montre que les Pokémon, avec les icônes du pack **E19 Minimap Icons**.
+## Améliorer un Pokémon
 
-## Les IV, EV et objets de soin
-
-**Cobblemon Utility+** ajoute des moyens de **voir** les IV et les EV et de les modifier (vitamines, Golden Cap à la Tour de combat pour des IV à 31, etc.) ; les bonbons d'expérience, les menthes et les capsules d'aptitude s'obtiennent en quêtes, boutiques ou récompenses.
+<div class="slots">
+<Item id="/ic/goldencap.png" label="Golden Cap : IV à 31" :size="40" />
+<Item id="/ic/protein.png" label="Vitamines : EV" :size="40" />
+<Item id="cobblemon:adamant_mint" label="Menthes : nature" :size="40" />
+<Item id="/ic/ability_capsule.png" label="Capsule : aptitude" :size="40" />
+<Item id="cobblemon:exp_candy_xl" label="Bonbons : expérience" :size="40" />
+</div>
 
 ## Chasser un shiny
 
-- Les shiny existent, mais ils sont très rares : environ **1 chance sur 4096** par Pokémon sauvage.
-- Petits coups de pouce : les **séries de captures**, les **Rustling Spots** et certains effets de baies dans le Poké Bait. Rien de miraculeux.
-- Dans le chat, l'apparition d'un shiny ou d'un légendaire est **annoncée**.
-- **Ne vous y acharnez pas** : le pack se joue très bien sans, et chasser pendant des heures est le plus sûr moyen de s'ennuyer. Une **Shiny Card** s'obtient en fin de chapitres de quêtes ou à la Tour de combat.
+<div class="shiny"><b>1 / 4096</b><span>par Pokémon sauvage</span></div>
+
+<div class="tiles">
+<Tile i="cobblemon:repeat_ball"><b>Séries de captures</b> Un petit coup de pouce</Tile>
+<Tile i="cobblemon:green_apricorn"><b>Rustling Spots</b> Un petit coup de pouce</Tile>
+<Tile i="/ic/poke_bait.png"><b>Poké Bait</b> Avec certaines baies</Tile>
+<Tile i="/ic/shinycard.png"><b>Shiny Card</b> Fins de chapitres et Tour de combat</Tile>
+</div>
+
+::: tip Ne vous acharnez pas
+Le pack se joue très bien sans shiny.
+:::

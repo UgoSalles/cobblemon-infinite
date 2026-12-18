@@ -1,44 +1,72 @@
 # Combat, formes et raids
 
-## Les formes : Méga, Z, Téra, Dynamax
+## Débloquer les formes
 
-Le mod **Cobblemon: Mega Showdown** (avec **Mega Showdown Item Pack** et **Navas ZA Megas**) ajoute les mécaniques de forme. Le livre de quêtes vous les donne, une à une, dans le chapitre « **Pouvoirs** » ; le chapitre « **Mega Showdown** » explique ensuite comment chaque forme fonctionne et où trouver le reste :
+Battez des dresseurs : chaque palier donne un objet, dans le chapitre de quêtes « Pouvoirs ».
 
-| Objet | Comment l'obtenir (quête) |
-|---|---|
-| **Bracelet Méga** + **une méga-gemme au choix** (parmi 81) | Battre **10** dresseurs |
-| **Anneau Z** + un cristal Z au choix | Battre **20** dresseurs |
-| **Orbe Téra** + des éclats Téra au choix | Battre **30** dresseurs |
-| **Bande Dynamax** + bonbons Dynamax | Battre **40** dresseurs |
+<div class="flow">
+<Tile i="/ic/mega_bracelet.png" s="72" tag="10 dresseurs"><b>Méga</b> Bracelet et une méga-gemme au choix</Tile>
+<Tile i="/ic/z_ring.png" s="72" tag="20 dresseurs"><b>Capacité Z</b> Anneau et un cristal au choix</Tile>
+<Tile i="/ic/tera_orb.png" s="72" tag="30 dresseurs"><b>Téracristal</b> Orbe et des éclats au choix</Tile>
+<Tile i="/ic/dynamax_band.png" s="72" tag="40 dresseurs"><b>Dynamax</b> Bande et bonbons</Tile>
+</div>
 
-Ensuite, des quêtes vous demandent de **Méga-évoluer**, de **Téracristalliser** et de **Dynamaxer** un Pokémon en combat.
+### Trouver d'autres méga-gemmes
 
-**Autres sources de Méga-gemmes**  :
-- **Pierre brute** : blocs de cristal de la structure `mega_site` dans le monde normal ; **minerai de Keystone** dans la structure `megaroid`. Le **Bracelet** se fabrique avec un Keystone.
-- Chaque méga-gemme se fabrique avec une pierre brute + gemmes de type + diamant + un objet propre à l'espèce.
-- Coffres des structures de niveau 3 et 4, et boutique de la Tour de combat (pierre brute à **15 points BP**).
-- Le Pokémon doit **tenir** sa méga-gemme pour Méga-évoluer.
-- Les objets liés aux légendaires de Mega Showdown ne s'obtiennent **qu'à la boutique de la Tour de combat**.
+<div class="tiles">
+<Tile i="/ic/keystone.png"><b>Structures</b> Cristaux du <i>mega site</i>, Keystone du <i>megaroid</i></Tile>
+<Tile i="/ic/charizardite_x.png"><b>Établi</b> Pierre brute, gemmes de type, diamant, objet de l'espèce</Tile>
+<Tile i="minecraft:chest" h="Donjons-et-Difficulte"><b>Coffres</b> Donjons de palier 3 et 4</Tile>
+<Tile i="/ic/tower.png" h="#la-tour-de-combat"><b>Tour de combat</b> Pierre brute : 15 points</Tile>
+</div>
+
+::: tip Pour Méga-évoluer
+Le Pokémon doit **tenir** sa méga-gemme.
+:::
 
 ## La Tour de combat
 
-La **Tour de combat** (mod *Cobblemon Battle Tower*) est un **bloc** (« Holo Battle Tower », qui se fabrique) : chaque joueur lance **sa propre série** de combats.
+<Feature img="https://cdn.modrinth.com/data/v19DG9nW/images/6dc5a64c35a4013bebd1921d7624ff6282015420.png" title="Votre tour, votre série">
 
-- **Modes :** Simple, Double, Coop (2 joueurs contre des PNJ) et Boss (1 à 3 joueurs, points de vie partagés).
-- **Récompense :** des **Points de Bataille (BP)** à dépenser à la boutique de la Tour : orbes, plaques, mémoires, Patch Capacité, **Master Ball**, **Shiny Card**, **Golden Cap** (IV à 31 partout, très chère) et **Transmutation Orb** (change le sexe, prix raisonnable).
-- **Étages-clés** (chapitre « Tour de combat » du livre) : étage 10 (pièce antique), 25 (Golden Bars), 50 (Ancient Totem), 75 (Crown), **100 (Ancient Trophy et une Master Ball, récompense unique)**.
+Un bloc à fabriquer. Chaque joueur grimpe à son rythme et gagne des **Points de Bataille**.
+
+<div class="chips"><span>Simple</span><span>Double</span><span>Coop à 2</span><span>Boss de 1 à 3</span></div>
+
+</Feature>
+
+### Les étages-clés
+
+<div class="climb">
+<div><b>10</b><span>Pièce antique</span></div>
+<div><b>25</b><span>Golden Bars</span></div>
+<div><b>50</b><span>Ancient Totem</span></div>
+<div><b>75</b><span>Crown</span></div>
+<div class="top"><b>100</b><Icon id="cobblemon:master_ball" :size="30" /><span>Trophée et Master Ball</span></div>
+</div>
+
+### À la boutique de la Tour
+
+<div class="slots">
+<Item id="cobblemon:master_ball" label="Master Ball" :size="40" />
+<Item id="/ic/shinycard.png" label="Shiny Card" :size="40" />
+<Item id="/ic/ability_patch.png" label="Patch Capacité" :size="40" />
+<Item id="/ic/goldencap.png" label="Golden Cap (IV 31)" :size="40" />
+<Item id="/ic/red_orb.png" label="Objets de légendaires" :size="40" />
+</div>
 
 ## Les raids
 
-Le mod **Cobblemon Raid Dens** place des **cristaux de raid** dans le monde normal, du niveau **1** (facile) au niveau **7** (très difficile).
+<Feature img="https://cdn.modrinth.com/data/GebWh45l/images/7defe4047ac39e06e4ff199280f577c3315efcec_350.webp" title="Un cristal, un boss">
 
-- Interagissez avec un cristal pour lancer un raid, ou rejoignez celui d'un autre joueur.
-- Jusqu'à **4 joueurs** affrontent le même boss, dont la **santé est partagée**. Un Pokémon K.O. ne peut plus revenir dans le combat, mais vous gardez vos récompenses si le raid est réussi.
-- Des **encouragements** (attaque, défense…) ne s'utilisent qu'en raid ; le **Catching Charm**, tenu en main secondaire, augmente le taux de capture du boss.
-- **Récompenses :** capturer le Pokémon boss (dans la Ball de votre choix), plus un sac d'objets et des PokéDollars.
+Touchez un **cristal de raid** pour lancer le combat, ou rejoignez celui d'un autre joueur.
 
-Quête liée : « Raid Den » (chapitre Pouvoirs).
+<div class="stars"><small>Facile</small><i></i><i></i><i></i><i></i><i></i><i></i><i></i><small>Niveau 7</small></div>
 
-## Les tuteurs et les CT
+</Feature>
 
-Pour enseigner des capacités : voir [Objets, CT et boutiques](Objets-CT-Boutiques.md).
+<div class="tiles">
+<Tile i="/ic/totem_of_undying.png"><b>4 joueurs max.</b> Le boss a une vie partagée</Tile>
+<Tile i="/ic/cheer_attack.png"><b>Encouragements</b> Attaque ou défense, en raid seulement</Tile>
+<Tile i="/ic/catching_charm.png"><b>Catching Charm</b> En main secondaire : capture plus facile</Tile>
+<Tile i="/ic/raid_pouch.png"><b>Récompenses</b> Le Pokémon, un sac d'objets, des PokéDollars</Tile>
+</div>

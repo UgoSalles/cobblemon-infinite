@@ -1,206 +1,554 @@
+---
+aside: false
+---
+
 # Pokémon de Johto (génération 2)
 
-Voir [Pokémon : mode d'emploi](Pokemon.md) pour la lecture des tableaux.
+<DexFilter />
 
-| | N° | Pokémon | Où | Quand et comment | Rareté | Niveaux |
-|---|---:|---|---|---|---|---|
-| ![Germignon](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/152.png) | 0152 | Germignon | Prairies fleuries | — | Ultra-rare | 8-29 |
-| ![Macronium](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/153.png) | 0153 | Macronium | Prairies fleuries | — | Ultra-rare | 18-37 |
-| ![Méganium](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/154.png) | 0154 | Méganium | Prairies fleuries | — | Ultra-rare | 33-48 |
-| ![Héricendre](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/155.png) | 0155 | Héricendre | Climat tempéré, Nether (forêt carmin), Nether (forêts), Nether (végétation), Taïga | — | Ultra-rare | 5-31 |
-| ![Feurisson](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/156.png) | 0156 | Feurisson | Climat tempéré, Nether (forêt carmin), Nether (forêts), Nether (végétation), Taïga | — | Ultra-rare | 17-41 |
-| ![Typhlosion](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/157.png) | 0157 | Typhlosion | Climat tempéré | — | Ultra-rare | 36-53 |
-|  | 0157 | Typhlosion de Hisui | Nether (forêt carmin), Nether (forêts), Nether (végétation), Taïga | — | Ultra-rare | 36-53 |
-| ![Kaiminus](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/158.png) | 0158 | Kaiminus | Marais | dans l'eau | Ultra-rare | 5-31 |
-|  | 0158 | Kaiminus | Jungle, Marais, Zones arides | à la pêche | Ultra-rare | 5-31 |
-| ![Crocrodil](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/159.png) | 0159 | Crocrodil | Marais | dans l'eau | Ultra-rare | 18-41 |
-|  | 0159 | Crocrodil | Jungle, Marais, Zones arides | à la pêche | Ultra-rare | 18-41 |
-| ![Aligatueur](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/160.png) | 0160 | Aligatueur | Marais | dans l'eau | Ultra-rare | 30-53 |
-|  | 0160 | Aligatueur | Jungle, Marais, Zones arides | à la pêche | Ultra-rare | 30-53 |
-| ![Fouinette](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/161.png) | 0161 | Fouinette | Climat tempéré, Taïga, Toundra | — | Commun | 4-19 |
-| ![Fouinar](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/162.png) | 0162 | Fouinar | Climat tempéré, Taïga, Toundra | — | Commun | 17-38 |
-| ![Hoothoot](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/163.png) | 0163 | Hoothoot | Biomes sinistres, Forêts, Hauteurs (îles du ciel) | de nuit | Commun | 1-26 |
-| ![Noarfang](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/164.png) | 0164 | Noarfang | Biomes sinistres, Forêts, Hauteurs (îles du ciel) | de nuit | Commun | 20-45 |
-| ![Coxy](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/165.png) | 0165 | Coxy | Climat tempéré | de jour | Commun | 2-27 |
-| ![Coxyclaque](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/166.png) | 0166 | Coxyclaque | Climat tempéré | de nuit / de jour | Commun | 18-39 |
-| ![Mimigal](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/167.png) | 0167 | Mimigal | Biomes sinistres, Forêts, Jungle | de nuit | Commun | 1-25 |
-|  | 0167 | Mimigal | Partout dans le monde normal | — | Commun | 1-25 |
-|  | 0167 | Mimigal | Partout dans le monde normal | au-dessus de Y=0, à couvert / au-dessus de Y=62, près de : huttes de sorcières, cimetières / près de : toiles d'araignée, à couvert | Commun | 1-25 |
-| ![Migalos](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/168.png) | 0168 | Migalos | Biomes sinistres, Forêts, Jungle | de nuit | Commun | 22-40 |
-|  | 0168 | Migalos | Partout dans le monde normal | — | Commun | 22-40 |
-|  | 0168 | Migalos | Partout dans le monde normal | au-dessus de Y=0, à couvert / au-dessus de Y=62, près de : huttes de sorcières, cimetières / près de : toiles d'araignée, à couvert | Commun | 22-40 |
-| ![Nostenfer](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/169.png) | 0169 | Nostenfer | Forêts, Marais | de nuit | Commun | 41-54 |
-|  | 0169 | Nostenfer | Partout dans le monde normal | — | Commun | 41-54 |
-|  | 0169 | Nostenfer | Partout dans le monde normal | de nuit, au-dessus de Y=62, près de : cimetières | Commun | 41-54 |
-|  | 0169 | Nostenfer | Partout dans le monde normal | — | Peu commun | 41-54 |
-| ![Loupio](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/170.png) | 0170 | Loupio | Océans | à la pêche | Commun | 8-33 |
-|  | 0170 | Loupio | Partout dans le monde normal | à la pêche, entre Y=-60 et Y=13, près de : submerged shipwreck cove, à couvert / dans l'eau, entre Y=-60 et Y=13, près de : submerged shipwreck cove, à couvert | Commun | 8-33 |
-|  | 0170 | Loupio | Océans profonds | dans l'eau, sous Y=48 | Commun | 11-30 |
-| ![Lanturn](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/171.png) | 0171 | Lanturn | Océans | à la pêche | Commun | 27-46 |
-|  | 0171 | Lanturn | Partout dans le monde normal | à la pêche, entre Y=-60 et Y=13, près de : submerged shipwreck cove, à couvert / dans l'eau, entre Y=-60 et Y=13, près de : submerged shipwreck cove, à couvert | Commun | 27-46 |
-|  | 0171 | Lanturn | Océans profonds | dans l'eau, sous Y=48 | Commun | 29-42 |
-| ![Pichu](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/172.png) | 0172 | Pichu | Forêts | — | Peu commun | 5-19 |
-| ![Mélo](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/173.png) | 0173 | Mélo | Grottes de pierre pointue, Lieux magiques, Montagnes | de nuit | Peu commun | 5-20 |
-|  | 0173 | Mélo | Grottes de pierre pointue | — | Peu commun | 5-20 |
-| ![Toudoudou](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/174.png) | 0174 | Toudoudou | Plaines, Prairies fleuries | — | Commun | 5-19 |
-| ![Togepi](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/175.png) | 0175 | Togepi | Hauteurs (îles du ciel), Lieux magiques, Prairies fleuries | de jour | Rare | 4-22 |
-| ![Togetic](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/176.png) | 0176 | Togetic | Hauteurs (îles du ciel), Lieux magiques, Prairies fleuries | de jour | Rare | 20-41 |
-| ![Natu](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/177.png) | 0177 | Natu | Partout dans le monde normal | de jour | Commun | 7-32 |
-| ![Xatu](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/178.png) | 0178 | Xatu | Partout dans le monde normal | de jour | Commun | 25-47 |
-| ![Wattouat](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/179.png) | 0179 | Wattouat | Hautes terres, Plaines | — | Commun | 6-25 |
-| ![Lainergie](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/180.png) | 0180 | Lainergie | Hautes terres, Plaines | — | Commun | 17-33 |
-| ![Pharamp](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/181.png) | 0181 | Pharamp | Hautes terres, Plaines | — | Commun | 31-46 |
-| ![Joliflor](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/182.png) | 0182 | Joliflor | Jungle, Prairies fleuries | de jour | Commun | 35-49 |
-| ![Marill](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/183.png) | 0183 | Marill | Rivières | — | Commun | 14-25 |
-|  | 0183 | Marill | Climat tempéré, Collines, Forêts enneigées, Lieux magiques, Prairies fleuries, Rivières, Taïga | à la pêche | Commun | 14-25 |
-|  | 0183 | Marill | Rivières | à la surface de l'eau | Peu commun | 14-25 |
-| ![Azumarill](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/184.png) | 0184 | Azumarill | Rivières | — | Commun | 18-42 |
-|  | 0184 | Azumarill | Climat tempéré, Collines, Forêts enneigées, Lieux magiques, Prairies fleuries, Rivières, Taïga | à la pêche | Commun | 18-42 |
-|  | 0184 | Azumarill | Rivières | à la surface de l'eau | Peu commun | 18-42 |
-| ![Simularbre](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/185.png) | 0185 | Simularbre | Forêts | — | Peu commun | 16-41 |
-| ![Tarpaud](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/186.png) | 0186 | Tarpaud | Marais | sous la pluie / dans l'eau, près de : nénuphars | Commun | 34-50 |
-|  | 0186 | Tarpaud | Champignons, Climat tempéré, Collines, Eau douce (rivières, lacs), Jungle, Lieux magiques | sous la pluie, près de : eau | Commun | 34-50 |
-|  | 0186 | Tarpaud | Champignons, Climat tempéré, Collines, Eau douce (rivières, lacs), Grottes luxuriantes, Jungle, Lieux magiques | dans l'eau / à la pêche | Commun | 34-50 |
-|  | 0186 | Tarpaud | Grottes luxuriantes | — | Commun | 34-50 |
-|  | 0186 | Tarpaud | Partout dans le monde normal | entre Y=-41 et Y=9, près de : lush shipwreck cove / dans l'eau, entre Y=-41 et Y=9, près de : lush shipwreck cove / à la pêche, entre Y=-41 et Y=9, près de : lush shipwreck cove | Commun | 34-50 |
-| ![Granivol](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/187.png) | 0187 | Granivol | Plaines | — | Commun | 4-22 |
-| ![Floravol](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/188.png) | 0188 | Floravol | Plaines | — | Commun | 20-30 |
-| ![Cotovol](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/189.png) | 0189 | Cotovol | Plaines | — | Commun | 28-41 |
-| ![Capumain](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/190.png) | 0190 | Capumain | Îles tropicales, Jungle | — | Commun | 11-36 |
-|  | 0190 | Capumain | Partout dans le monde normal | entre Y=-41 et Y=9, près de : lush shipwreck cove | Commun | 11-36 |
-| ![Tournegrin](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/191.png) | 0191 | Tournegrin | Partout dans le monde normal | près de : tournesols | Commun | 4-15 |
-| ![Héliatronc](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/192.png) | 0192 | Héliatronc | Partout dans le monde normal | près de : tournesols | Commun | 15-39 |
-| ![Yanma](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/193.png) | 0193 | Yanma | Eau douce (rivières, lacs) | à la surface de l'eau, de jour | Peu commun | 14-39 |
-|  | 0193 | Yanma | Grottes luxuriantes | à la surface de l'eau | Peu commun | 14-39 |
-|  | 0193 | Yanma | Partout dans le monde normal | à la surface de l'eau, entre Y=-41 et Y=9, près de : lush shipwreck cove | Peu commun | 14-39 |
-| ![Axoloto](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/194.png) | 0194 | Axoloto | Grottes luxuriantes | — | Commun | 1-21 |
-|  | 0194 | Axoloto | Grottes luxuriantes, Marais | dans l'eau | Commun | 1-21 |
-|  | 0194 | Axoloto | Marais | sous la pluie | Commun | 1-21 |
-|  | 0194 | Axoloto | Partout dans le monde normal | à la pêche | Commun | 1-21 |
-|  | 0194 | Axoloto | Partout dans le monde normal | entre Y=-41 et Y=9, près de : lush shipwreck cove / dans l'eau, entre Y=-41 et Y=9, près de : lush shipwreck cove | Commun | 1-21 |
-|  | 0194 | Axoloto de Paldea | Zones de boue | dans l'eau | Commun | 1-21 |
-|  | 0194 | Axoloto de Paldea | Zones arides, Zones de boue | à la pêche | Commun | 1-21 |
-|  | 0194 | Axoloto | Partout dans le monde normal | sous Y=62, près de : eau / dans l'eau, sous Y=62 | Peu commun | 1-21 |
-|  | 0194 | Axoloto | Partout dans le monde normal | à la pêche (canne spéciale) | Peu commun | 1-21 |
-|  | 0194 | Axoloto de Paldea | Savane | près de : eau / dans l'eau | Peu commun | 1-21 |
-|  | 0194 | Axoloto de Paldea | Zones arides | à la pêche | Peu commun | 1-21 |
-| ![Maraiste](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/195.png) | 0195 | Maraiste | Grottes luxuriantes | — | Commun | 20-43 |
-|  | 0195 | Maraiste | Grottes luxuriantes, Marais | dans l'eau | Commun | 20-43 |
-|  | 0195 | Maraiste | Marais | sous la pluie | Commun | 20-43 |
-|  | 0195 | Maraiste | Partout dans le monde normal | à la pêche | Commun | 20-43 |
-|  | 0195 | Maraiste | Partout dans le monde normal | entre Y=-41 et Y=9, près de : lush shipwreck cove / dans l'eau, entre Y=-41 et Y=9, près de : lush shipwreck cove | Commun | 20-43 |
-|  | 0195 | Maraiste | Partout dans le monde normal | sous Y=62, près de : eau / dans l'eau, sous Y=62 | Peu commun | 20-43 |
-| ![Mentali](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/196.png) | 0196 | Mentali | Partout dans le monde normal | près de : villages et constructions | Peu commun | 28-53 |
-|  | 0196 | Mentali | Collines | — | Ultra-rare | 28-53 |
-| ![Noctali](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/197.png) | 0197 | Noctali | Partout dans le monde normal | près de : villages et constructions | Peu commun | 28-53 |
-|  | 0197 | Noctali | Biomes sinistres | — | Ultra-rare | 28-53 |
-| ![Cornèbre](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/198.png) | 0198 | Cornèbre | Biomes sinistres | — | Commun | 19-38 |
-|  | 0198 | Cornèbre | Badlands, Hauteurs (îles du ciel), Marais, Taïga | de nuit | Commun | 19-38 |
-|  | 0198 | Cornèbre | Partout dans le monde normal | au-dessus de Y=62, près de : huttes de sorcières, cimetières | Commun | 19-38 |
-| ![Roigada](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/199.png) | 0199 | Roigada | Plages | à la pêche | Commun | 37-49 |
-|  | 0199 | Roigada de Galar | Champignonnières, Îles tropicales | près de : eau / à la pêche | Commun | 37-49 |
-| ![Feuforêve](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/200.png) | 0200 | Feuforêve | Biomes sinistres, Marais, Nether (forêt biscornue) | — | Commun | 19-44 |
-|  | 0200 | Feuforêve | Marais | de nuit | Commun | 19-44 |
-|  | 0200 | Feuforêve | Partout dans le monde normal | de nuit, au-dessus de Y=62, près de : huttes de sorcières / entre Y=-41 et Y=9, près de : baies d'épaves, à couvert | Commun | 19-44 |
-| ![Zarbi](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/201.png) | 0201 | Zarbi | Partout dans le monde normal | au-dessus de Y=48 | Commun | 1-100 |
-|  | 0201 | Zarbi | L'End | — | Commun | 50-51 |
-| ![Qulbutoké](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/202.png) | 0202 | Qulbutoké | Partout dans le monde normal | — | Rare | 15-41 |
-| ![Girafarig](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/203.png) | 0203 | Girafarig | Savane | — | Commun | 24-43 |
-| ![Pomdepik](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/204.png) | 0204 | Pomdepik | Taïga | — | Commun | 4-29 |
-| ![Foretress](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/205.png) | 0205 | Foretress | Taïga | — | Commun | 31-47 |
-| ![Insolourdo](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/206.png) | 0206 | Insolourdo | Partout dans le monde normal | — | Peu commun | 17-42 |
-| ![Scorplane](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/207.png) | 0207 | Scorplane | Nether (montagnes) | — | Commun | 18-43 |
-|  | 0207 | Scorplane | Badlands, Taïga | de nuit | Peu commun | 18-43 |
-| ![Steelix](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/208.png) | 0208 | Steelix | Partout dans le monde normal | — | Peu commun | 34-51 |
-| ![Snubbull](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/209.png) | 0209 | Snubbull | Partout dans le monde normal | près de : villages et constructions | Commun | 5-30 |
-| ![Granbull](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/210.png) | 0210 | Granbull | Partout dans le monde normal | près de : villages et constructions | Commun | 23-45 |
-| ![Qwilfish](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/211.png) | 0211 | Qwilfish | Océans, Océans froids, Océans gelés | dans l'eau, sous Y=62, près de : monuments océaniques | Commun | 19-44 |
-|  | 0211 | Qwilfish | Océans chauds, Océans tièdes | à la pêche | Commun | 19-44 |
-|  | 0211 | Qwilfish | Océans | à la pêche, près de : monuments océaniques | Commun | 19-44 |
-|  | 0211 | Qwilfish | Partout dans le monde normal | à la pêche, entre Y=-60 et Y=13, près de : submerged shipwreck cove, à couvert | Commun | 19-44 |
-|  | 0211 | Qwilfish de Hisui | Océans, Océans froids, Océans gelés | dans l'eau, sous Y=62, près de : monuments océaniques | Commun | 19-44 |
-|  | 0211 | Qwilfish de Hisui | Océans froids | à la pêche | Commun | 19-44 |
-|  | 0211 | Qwilfish de Hisui | Océans froids, Océans gelés | à la pêche, près de : monuments océaniques | Commun | 19-44 |
-|  | 0211 | Qwilfish de Hisui | Zones froides | à la pêche, entre Y=-60 et Y=13, près de : submerged shipwreck cove, à couvert | Commun | 19-44 |
-|  | 0211 | Qwilfish | Océans chauds, Océans froids, Océans tièdes | dans l'eau | Peu commun | 19-44 |
-|  | 0211 | Qwilfish | Océans chauds, Océans tièdes | à la pêche | Peu commun | 19-44 |
-|  | 0211 | Qwilfish | Partout dans le monde normal | dans l'eau, entre Y=-60 et Y=13, près de : submerged shipwreck cove, à couvert | Peu commun | 19-44 |
-|  | 0211 | Qwilfish | Partout dans le monde normal | à la pêche, entre Y=-60 et Y=13, près de : submerged shipwreck cove, à couvert | Peu commun | 19-44 |
-|  | 0211 | Qwilfish de Hisui | Océans chauds, Océans froids, Océans tièdes | dans l'eau | Peu commun | 19-44 |
-|  | 0211 | Qwilfish de Hisui | Océans froids | à la pêche | Peu commun | 19-44 |
-|  | 0211 | Qwilfish de Hisui | Partout dans le monde normal | dans l'eau, entre Y=-60 et Y=13, près de : submerged shipwreck cove, à couvert | Peu commun | 19-44 |
-|  | 0211 | Qwilfish de Hisui | Zones froides | à la pêche, entre Y=-60 et Y=13, près de : submerged shipwreck cove, à couvert | Peu commun | 19-44 |
-| ![Cizayox](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/212.png) | 0212 | Cizayox | Jungle | de jour | Peu commun | 45-50 |
-| ![Caratroc](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/213.png) | 0213 | Caratroc | Grottes luxuriantes | à la pêche | Commun | 16-51 |
-|  | 0213 | Caratroc | Partout dans le monde normal | à la pêche, entre Y=-41 et Y=9, près de : lush shipwreck cove | Commun | 16-51 |
-|  | 0213 | Caratroc | Grottes luxuriantes | à la pêche | Peu commun | 16-51 |
-|  | 0213 | Caratroc | Partout dans le monde normal | entre Y=-41 et Y=9, près de : lush shipwreck cove / à la pêche, entre Y=-41 et Y=9, près de : lush shipwreck cove | Peu commun | 16-51 |
-| ![Scarhino](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/214.png) | 0214 | Scarhino | Îles tropicales, Jungle | — | Peu commun | 25-50 |
-|  | 0214 | Scarhino | Partout dans le monde normal | près de : arbres à sève sucrée | Peu commun | 25-50 |
-|  | 0214 | Scarhino | Forêts | — | Rare | 25-50 |
-| ![Farfuret](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/215.png) | 0215 | Farfuret | Taïga | — | Peu commun | 21-40 |
-|  | 0215 | Farfuret de Hisui | Montagnes | — | Peu commun | 18-43 |
-| ![Teddiursa](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/216.png) | 0216 | Teddiursa | Forêts, Montagnes, Taïga | au-dessus de Y=48 | Commun | 8-33 |
-|  | 0216 | Teddiursa | Partout dans le monde normal | près de : arbres à sève sucrée | Commun | 8-33 |
-| ![Ursaring](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/217.png) | 0217 | Ursaring | Forêts, Montagnes, Taïga | au-dessus de Y=48 | Commun | 30-50 |
-|  | 0217 | Ursaring | Partout dans le monde normal | près de : arbres à sève sucrée | Commun | 30-50 |
-| ![Limagma](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/218.png) | 0218 | Limagma | Partout dans le monde normal | à la surface de l'eau | Commun | 1-25 |
-|  | 0218 | Limagma | Zones volcaniques | près de : lave | Commun | 1-25 |
-|  | 0218 | Limagma | Nether (basalte), Nether (friches) | — | Commun | 1-25 |
-| ![Volcaropod](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/219.png) | 0219 | Volcaropod | Partout dans le monde normal | à la surface de l'eau | Commun | 38-43 |
-|  | 0219 | Volcaropod | Zones volcaniques | près de : lave | Commun | 38-43 |
-|  | 0219 | Volcaropod | Nether (basalte), Nether (friches) | — | Commun | 38-43 |
-| ![Marcacrin](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/220.png) | 0220 | Marcacrin | Toundra | — | Commun | 4-22 |
-| ![Cochignon](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/221.png) | 0221 | Cochignon | Toundra | — | Commun | 35-41 |
-| ![Corayon](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/222.png) | 0222 | Corayon | Océans chauds | à la pêche / au fond de l'eau, à ciel ouvert | Commun | 16-41 |
-|  | 0222 | Corayon de Galar | Partout dans le monde normal | près de : coraux morts / au fond de l'eau, près de : coraux morts | Commun | 16-41 |
-|  | 0222 | Corayon de Galar | Océans chauds, Plages | à la pêche | Commun | 16-41 |
-|  | 0222 | Corayon | Partout dans le monde normal | au fond de l'eau, près de : coraux, blocs de corail, à ciel ouvert | Peu commun | 19-38 |
-|  | 0222 | Corayon | Océans chauds | — | Peu commun | 15-60 |
-|  | 0222 | Corayon de Galar | Nether (désert), Plages | — | Peu commun | 16-41 |
-|  | 0222 | Corayon de Galar | Nether (quartz) | sur : quartz block | Peu commun | 16-41 |
-|  | 0222 | Corayon de Galar | Océans chauds, Plages | à la pêche | Peu commun | 16-41 |
-|  | 0222 | Corayon | Océans | — | Rare | 28-45 |
-| ![Rémoraid](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/223.png) | 0223 | Rémoraid | Océans | à la pêche / dans l'eau | Commun | 5-30 |
-|  | 0223 | Rémoraid | Partout dans le monde normal | à la pêche, entre Y=-60 et Y=13, près de : submerged shipwreck cove, à couvert / dans l'eau, entre Y=-60 et Y=13, près de : submerged shipwreck cove, à couvert | Commun | 5-30 |
-|  | 0223 | Rémoraid | Océans profonds | dans l'eau | Peu commun | 8-27 |
-| ![Octillery](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/224.png) | 0224 | Octillery | Océans | au fond de l'eau, à ciel ouvert / à la pêche | Commun | 25-48 |
-|  | 0224 | Octillery | Partout dans le monde normal | au fond de l'eau, entre Y=-60 et Y=13, près de : submerged shipwreck cove, à couvert / à la pêche, entre Y=-60 et Y=13, près de : submerged shipwreck cove, à couvert | Commun | 25-48 |
-| ![Cadoizo](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/225.png) | 0225 | Cadoizo | Sommets | — | Peu commun | 11-30 |
-| ![Démanta](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/226.png) | 0226 | Démanta | Océans | à la pêche | Commun | 30-49 |
-|  | 0226 | Démanta | Océans | à la pêche | Peu commun | 30-49 |
-|  | 0226 | Démanta | Océans chauds, Océans tièdes | dans l'eau, au-dessus de Y=48 | Peu commun | 33-46 |
-| ![Airmure](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/227.png) | 0227 | Airmure | Badlands, Déserts, Hauteurs (îles du ciel) | de jour | Rare | 22-47 |
-| ![Malosse](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/228.png) | 0228 | Malosse | Nether (partout) | — | Commun | 11-30 |
-|  | 0228 | Malosse | Partout dans le monde normal | — | Peu commun | 8-33 |
-| ![Démolosse](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/229.png) | 0229 | Démolosse | Nether (partout) | — | Commun | 26-46 |
-|  | 0229 | Démolosse | Partout dans le monde normal | — | Peu commun | 24-50 |
-| ![Hyporoi](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/230.png) | 0230 | Hyporoi | Océans | à la pêche | Commun | 39-54 |
-|  | 0230 | Hyporoi | Partout dans le monde normal | à la pêche, entre Y=-60 et Y=13, près de : submerged shipwreck cove, à couvert / dans l'eau, entre Y=-60 et Y=13, près de : submerged shipwreck cove, à couvert | Commun | 39-54 |
-|  | 0230 | Hyporoi | Océans chauds, Océans tièdes | dans l'eau | Commun | 40-49 |
-| ![Phanpy](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/231.png) | 0231 | Phanpy | Badlands, Savane | — | Commun | 11-30 |
-| ![Donphan](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/232.png) | 0232 | Donphan | Badlands, Savane | — | Commun | 27-46 |
-| ![Porygon2](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/233.png) | 0233 | Porygon2 | Partout dans le monde normal | près de : PC | Peu commun | 35-52 |
-| ![Cerfrousse](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/234.png) | 0234 | Cerfrousse | Forêts enneigées, Taïga enneigée, Toundra | — | Commun | 25-44 |
-| ![Queulorior](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/235.png) | 0235 | Queulorior | Partout dans le monde normal | près de : light blue wool, blue wool, cyan wool, light gray wool, à couvert | Commun | 1-25 |
-|  | 0235 | Queulorior | Partout dans le monde normal | près de : villages et constructions | Rare | 1-25 |
-| ![Debugant](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/236.png) | 0236 | Debugant | Collines | — | Peu commun | 1-21 |
-| ![Kapoera](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/237.png) | 0237 | Kapoera | Collines | — | Peu commun | 20-46 |
-| ![Lippouti](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/238.png) | 0238 | Lippouti | Biomes glacés | près de : villages et constructions | Peu commun | 9-28 |
-| ![Élekid](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/239.png) | 0239 | Élekid | Collines, Plaines | — | Peu commun | 11-36 |
-| ![Magby](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/240.png) | 0240 | Magby | Collines | près de : lave, bloc de magma | Commun | 12-37 |
-|  | 0240 | Magby | Nether (basalte), Nether (friches), Zones volcaniques | — | Commun | 12-37 |
-| ![Écrémeuh](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/241.png) | 0241 | Écrémeuh | Champignonnières, Prairies | — | Commun | 27-46 |
-| ![Leuphorie](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/242.png) | 0242 | Leuphorie | Partout dans le monde normal | près de : villages et constructions | Rare | 40-54 |
-| ![Raikou](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/243.png) | 0243 | Raikou | Monument (rituel) — voir [Légendaires](Legendaires.md) | — | — | — |
-| ![Entei](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/244.png) | 0244 | Entei | Monument (rituel) — voir [Légendaires](Legendaires.md) | — | — | — |
-| ![Suicune](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/245.png) | 0245 | Suicune | Monument (rituel) — voir [Légendaires](Legendaires.md) | — | — | — |
-| ![Embrylex](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/246.png) | 0246 | Embrylex | Montagnes | — | Rare | 5-30 |
-|  | 0246 | Embrylex | Montagnes | — | Ultra-rare | 5-30 |
-| ![Ymphect](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/247.png) | 0247 | Ymphect | Montagnes | — | Rare | 30-54 |
-|  | 0247 | Ymphect | Montagnes | — | Ultra-rare | 30-54 |
-| ![Tyranocif](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/248.png) | 0248 | Tyranocif | Montagnes | — | Rare | 55-60 |
-|  | 0248 | Tyranocif | Montagnes | — | Ultra-rare | 55-60 |
-| ![Lugia](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/249.png) | 0249 | Lugia | Monument (rituel) — voir [Légendaires](Legendaires.md) | — | — | — |
-| ![Ho-Oh](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/250.png) | 0250 | Ho-Oh | Monument (rituel) — voir [Légendaires](Legendaires.md) | — | — | — |
-| ![Celebi](https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/251.png) | 0251 | Celebi | Monument (rituel) — voir [Légendaires](Legendaires.md) | — | — | — |
+<div class="dex">
+<article class="pk ty1-grass" data-n="germignon 152" data-t="grass" data-r="4">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/152.png" alt="" loading="lazy" width="80" height="80" /><div><b>Germignon</b> <small>0152</small> <Types t="grass" :size="22" /></div></header>
+<div class="sp"><span class="rar r4">Ultra-rare</span> <span class="lvb" style="--a:8;--b:29" title="Niveaux 8-29"><i></i>8-29</span> <div class="bs"><span class="bio b-fleurs">Prairies fleuries</span></div></div>
+</article>
+<article class="pk ty1-grass" data-n="macronium 153" data-t="grass" data-r="4">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/153.png" alt="" loading="lazy" width="80" height="80" /><div><b>Macronium</b> <small>0153</small> <Types t="grass" :size="22" /></div></header>
+<div class="sp"><span class="rar r4">Ultra-rare</span> <span class="lvb" style="--a:18;--b:37" title="Niveaux 18-37"><i></i>18-37</span> <div class="bs"><span class="bio b-fleurs">Prairies fleuries</span></div></div>
+</article>
+<article class="pk ty1-grass" data-n="meganium 154" data-t="grass" data-r="4">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/154.png" alt="" loading="lazy" width="80" height="80" /><div><b>Méganium</b> <small>0154</small> <Types t="grass" :size="22" /></div></header>
+<div class="sp"><span class="rar r4">Ultra-rare</span> <span class="lvb" style="--a:33;--b:48" title="Niveaux 33-48"><i></i>33-48</span> <div class="bs"><span class="bio b-fleurs">Prairies fleuries</span></div></div>
+</article>
+<article class="pk ty1-fire" data-n="hericendre 155" data-t="fire" data-r="4">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/155.png" alt="" loading="lazy" width="80" height="80" /><div><b>Héricendre</b> <small>0155</small> <Types t="fire" :size="22" /></div></header>
+<div class="sp"><span class="rar r4">Ultra-rare</span> <span class="lvb" style="--a:5;--b:31" title="Niveaux 5-31"><i></i>5-31</span> <div class="bs"><span class="bio b-plaine">Climat tempéré</span> <span class="bio b-crimson">Nether : forêt carmin</span> <span class="bio b-nether">Nether : forêts</span> <span class="bio b-crimson">Nether : végétation</span> <span class="bio b-taiga">Taïga</span></div></div>
+</article>
+<article class="pk ty1-fire" data-n="feurisson 156" data-t="fire" data-r="4">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/156.png" alt="" loading="lazy" width="80" height="80" /><div><b>Feurisson</b> <small>0156</small> <Types t="fire" :size="22" /></div></header>
+<div class="sp"><span class="rar r4">Ultra-rare</span> <span class="lvb" style="--a:17;--b:41" title="Niveaux 17-41"><i></i>17-41</span> <div class="bs"><span class="bio b-plaine">Climat tempéré</span> <span class="bio b-crimson">Nether : forêt carmin</span> <span class="bio b-nether">Nether : forêts</span> <span class="bio b-crimson">Nether : végétation</span> <span class="bio b-taiga">Taïga</span></div></div>
+</article>
+<article class="pk ty1-fire" data-n="typhlosion 157" data-t="fire" data-r="4">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/157.png" alt="" loading="lazy" width="80" height="80" /><div><b>Typhlosion</b> <small>0157</small> <Types t="fire" :size="22" /></div></header>
+<div class="sp"><span class="rar r4">Ultra-rare</span> <span class="lvb" style="--a:36;--b:53" title="Niveaux 36-53"><i></i>36-53</span> <div class="bs"><span class="bio b-plaine">Climat tempéré</span></div></div>
+<div class="sp"><em class="fo">de Hisui</em> <span class="rar r4">Ultra-rare</span> <span class="lvb" style="--a:36;--b:53" title="Niveaux 36-53"><i></i>36-53</span> <div class="bs"><span class="bio b-crimson">Nether : forêt carmin</span> <span class="bio b-nether">Nether : forêts</span> <span class="bio b-crimson">Nether : végétation</span> <span class="bio b-taiga">Taïga</span></div></div>
+</article>
+<article class="pk ty1-water" data-n="kaiminus 158" data-t="water" data-r="4">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/158.png" alt="" loading="lazy" width="80" height="80" /><div><b>Kaiminus</b> <small>0158</small> <Types t="water" :size="22" /></div></header>
+<div class="sp"><span class="rar r4">Ultra-rare</span> <span class="lvb" style="--a:5;--b:31" title="Niveaux 5-31"><i></i>5-31</span> <div class="bs"><span class="bio b-marais">Marais</span></div> <div class="cs"><span class="cd c-eau">dans l'eau</span></div></div>
+<div class="sp"><span class="rar r4">Ultra-rare</span> <span class="lvb" style="--a:5;--b:31" title="Niveaux 5-31"><i></i>5-31</span> <div class="bs"><span class="bio b-jungle">Jungle</span> <span class="bio b-marais">Marais</span> <span class="bio b-desert">Zones arides</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span></div></div>
+</article>
+<article class="pk ty1-water" data-n="crocrodil 159" data-t="water" data-r="4">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/159.png" alt="" loading="lazy" width="80" height="80" /><div><b>Crocrodil</b> <small>0159</small> <Types t="water" :size="22" /></div></header>
+<div class="sp"><span class="rar r4">Ultra-rare</span> <span class="lvb" style="--a:18;--b:41" title="Niveaux 18-41"><i></i>18-41</span> <div class="bs"><span class="bio b-marais">Marais</span></div> <div class="cs"><span class="cd c-eau">dans l'eau</span></div></div>
+<div class="sp"><span class="rar r4">Ultra-rare</span> <span class="lvb" style="--a:18;--b:41" title="Niveaux 18-41"><i></i>18-41</span> <div class="bs"><span class="bio b-jungle">Jungle</span> <span class="bio b-marais">Marais</span> <span class="bio b-desert">Zones arides</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span></div></div>
+</article>
+<article class="pk ty1-water" data-n="aligatueur 160" data-t="water" data-r="4">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/160.png" alt="" loading="lazy" width="80" height="80" /><div><b>Aligatueur</b> <small>0160</small> <Types t="water" :size="22" /></div></header>
+<div class="sp"><span class="rar r4">Ultra-rare</span> <span class="lvb" style="--a:30;--b:53" title="Niveaux 30-53"><i></i>30-53</span> <div class="bs"><span class="bio b-marais">Marais</span></div> <div class="cs"><span class="cd c-eau">dans l'eau</span></div></div>
+<div class="sp"><span class="rar r4">Ultra-rare</span> <span class="lvb" style="--a:30;--b:53" title="Niveaux 30-53"><i></i>30-53</span> <div class="bs"><span class="bio b-jungle">Jungle</span> <span class="bio b-marais">Marais</span> <span class="bio b-desert">Zones arides</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span></div></div>
+</article>
+<article class="pk ty1-normal" data-n="fouinette 161" data-t="normal" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/161.png" alt="" loading="lazy" width="80" height="80" /><div><b>Fouinette</b> <small>0161</small> <Types t="normal" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:4;--b:19" title="Niveaux 4-19"><i></i>4-19</span> <div class="bs"><span class="bio b-plaine">Climat tempéré</span> <span class="bio b-taiga">Taïga</span> <span class="bio b-neige">Toundra</span></div></div>
+</article>
+<article class="pk ty1-normal" data-n="fouinar 162" data-t="normal" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/162.png" alt="" loading="lazy" width="80" height="80" /><div><b>Fouinar</b> <small>0162</small> <Types t="normal" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:17;--b:38" title="Niveaux 17-38"><i></i>17-38</span> <div class="bs"><span class="bio b-plaine">Climat tempéré</span> <span class="bio b-taiga">Taïga</span> <span class="bio b-neige">Toundra</span></div></div>
+</article>
+<article class="pk ty1-normal" data-n="hoothoot 163" data-t="normal flying" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/163.png" alt="" loading="lazy" width="80" height="80" /><div><b>Hoothoot</b> <small>0163</small> <Types t="normal,flying" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:1;--b:26" title="Niveaux 1-26"><i></i>1-26</span> <div class="bs"><span class="bio b-hante">Biomes sinistres</span> <span class="bio b-foret">Forêts</span> <span class="bio b-ciel">Îles du ciel</span></div> <div class="cs"><span class="cd c-nuit">de nuit</span></div></div>
+</article>
+<article class="pk ty1-normal" data-n="noarfang 164" data-t="normal flying" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/164.png" alt="" loading="lazy" width="80" height="80" /><div><b>Noarfang</b> <small>0164</small> <Types t="normal,flying" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:20;--b:45" title="Niveaux 20-45"><i></i>20-45</span> <div class="bs"><span class="bio b-hante">Biomes sinistres</span> <span class="bio b-foret">Forêts</span> <span class="bio b-ciel">Îles du ciel</span></div> <div class="cs"><span class="cd c-nuit">de nuit</span></div></div>
+</article>
+<article class="pk ty1-bug" data-n="coxy 165" data-t="bug flying" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/165.png" alt="" loading="lazy" width="80" height="80" /><div><b>Coxy</b> <small>0165</small> <Types t="bug,flying" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:2;--b:27" title="Niveaux 2-27"><i></i>2-27</span> <div class="bs"><span class="bio b-plaine">Climat tempéré</span></div> <div class="cs"><span class="cd c-jour">de jour</span></div></div>
+</article>
+<article class="pk ty1-bug" data-n="coxyclaque 166" data-t="bug flying" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/166.png" alt="" loading="lazy" width="80" height="80" /><div><b>Coxyclaque</b> <small>0166</small> <Types t="bug,flying" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:18;--b:39" title="Niveaux 18-39"><i></i>18-39</span> <div class="bs"><span class="bio b-plaine">Climat tempéré</span></div> <div class="cs"><span class="cd c-nuit">de nuit</span> <i class="ou">ou</i> <span class="cd c-jour">de jour</span></div></div>
+</article>
+<article class="pk ty1-bug" data-n="mimigal 167" data-t="bug poison" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/167.png" alt="" loading="lazy" width="80" height="80" /><div><b>Mimigal</b> <small>0167</small> <Types t="bug,poison" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:1;--b:25" title="Niveaux 1-25"><i></i>1-25</span> <div class="bs"><span class="bio b-hante">Biomes sinistres</span> <span class="bio b-foret">Forêts</span> <span class="bio b-jungle">Jungle</span></div> <div class="cs"><span class="cd c-nuit">de nuit</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:1;--b:25" title="Niveaux 1-25"><i></i>1-25</span> <div class="bs"><span class="bio b-partout">Partout</span></div></div>
+<details><summary>1 autre lieu</summary>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:1;--b:25" title="Niveaux 1-25"><i></i>1-25</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-y">au-dessus de Y 0</span> <span class="cd c-abri">à couvert</span> <i class="ou">ou</i> <span class="cd c-y">au-dessus de Y 62</span> <span class="cd c-lieu">près de : huttes de sorcières, cimetières</span> <i class="ou">ou</i> <span class="cd c-lieu">près de : toiles d'araignée</span> <span class="cd c-abri">à couvert</span></div></div>
+</details>
+</article>
+<article class="pk ty1-bug" data-n="migalos 168" data-t="bug poison" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/168.png" alt="" loading="lazy" width="80" height="80" /><div><b>Migalos</b> <small>0168</small> <Types t="bug,poison" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:22;--b:40" title="Niveaux 22-40"><i></i>22-40</span> <div class="bs"><span class="bio b-hante">Biomes sinistres</span> <span class="bio b-foret">Forêts</span> <span class="bio b-jungle">Jungle</span></div> <div class="cs"><span class="cd c-nuit">de nuit</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:22;--b:40" title="Niveaux 22-40"><i></i>22-40</span> <div class="bs"><span class="bio b-partout">Partout</span></div></div>
+<details><summary>1 autre lieu</summary>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:22;--b:40" title="Niveaux 22-40"><i></i>22-40</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-y">au-dessus de Y 0</span> <span class="cd c-abri">à couvert</span> <i class="ou">ou</i> <span class="cd c-y">au-dessus de Y 62</span> <span class="cd c-lieu">près de : huttes de sorcières, cimetières</span> <i class="ou">ou</i> <span class="cd c-lieu">près de : toiles d'araignée</span> <span class="cd c-abri">à couvert</span></div></div>
+</details>
+</article>
+<article class="pk ty1-poison" data-n="nostenfer 169" data-t="poison flying" data-r="12">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/169.png" alt="" loading="lazy" width="80" height="80" /><div><b>Nostenfer</b> <small>0169</small> <Types t="poison,flying" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:41;--b:54" title="Niveaux 41-54"><i></i>41-54</span> <div class="bs"><span class="bio b-foret">Forêts</span> <span class="bio b-marais">Marais</span></div> <div class="cs"><span class="cd c-nuit">de nuit</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:41;--b:54" title="Niveaux 41-54"><i></i>41-54</span> <div class="bs"><span class="bio b-partout">Partout</span></div></div>
+<details><summary>2 autres lieux</summary>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:41;--b:54" title="Niveaux 41-54"><i></i>41-54</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-nuit">de nuit</span> <span class="cd c-y">au-dessus de Y 62</span> <span class="cd c-lieu">près de : cimetières</span></div></div>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:41;--b:54" title="Niveaux 41-54"><i></i>41-54</span> <div class="bs"><span class="bio b-partout">Partout</span></div></div>
+</details>
+</article>
+<article class="pk ty1-water" data-n="loupio 170" data-t="water electric" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/170.png" alt="" loading="lazy" width="80" height="80" /><div><b>Loupio</b> <small>0170</small> <Types t="water,electric" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:8;--b:33" title="Niveaux 8-33"><i></i>8-33</span> <div class="bs"><span class="bio b-ocean">Océans</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:8;--b:33" title="Niveaux 8-33"><i></i>8-33</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span> <span class="cd c-y">Y -60 à 13</span> <span class="cd c-lieu">près de : baie d'épaves engloutie</span> <span class="cd c-abri">à couvert</span> <i class="ou">ou</i> <span class="cd c-eau">dans l'eau</span> <span class="cd c-y">Y -60 à 13</span> <span class="cd c-lieu">près de : baie d'épaves engloutie</span> <span class="cd c-abri">à couvert</span></div></div>
+<details><summary>1 autre lieu</summary>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:11;--b:30" title="Niveaux 11-30"><i></i>11-30</span> <div class="bs"><span class="bio b-abysse">Océans profonds</span></div> <div class="cs"><span class="cd c-eau">dans l'eau</span> <span class="cd c-y">sous Y 48</span></div></div>
+</details>
+</article>
+<article class="pk ty1-water" data-n="lanturn 171" data-t="water electric" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/171.png" alt="" loading="lazy" width="80" height="80" /><div><b>Lanturn</b> <small>0171</small> <Types t="water,electric" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:27;--b:46" title="Niveaux 27-46"><i></i>27-46</span> <div class="bs"><span class="bio b-ocean">Océans</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:27;--b:46" title="Niveaux 27-46"><i></i>27-46</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span> <span class="cd c-y">Y -60 à 13</span> <span class="cd c-lieu">près de : baie d'épaves engloutie</span> <span class="cd c-abri">à couvert</span> <i class="ou">ou</i> <span class="cd c-eau">dans l'eau</span> <span class="cd c-y">Y -60 à 13</span> <span class="cd c-lieu">près de : baie d'épaves engloutie</span> <span class="cd c-abri">à couvert</span></div></div>
+<details><summary>1 autre lieu</summary>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:29;--b:42" title="Niveaux 29-42"><i></i>29-42</span> <div class="bs"><span class="bio b-abysse">Océans profonds</span></div> <div class="cs"><span class="cd c-eau">dans l'eau</span> <span class="cd c-y">sous Y 48</span></div></div>
+</details>
+</article>
+<article class="pk ty1-electric" data-n="pichu 172" data-t="electric" data-r="2">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/172.png" alt="" loading="lazy" width="80" height="80" /><div><b>Pichu</b> <small>0172</small> <Types t="electric" :size="22" /></div></header>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:5;--b:19" title="Niveaux 5-19"><i></i>5-19</span> <div class="bs"><span class="bio b-foret">Forêts</span></div></div>
+</article>
+<article class="pk ty1-fairy" data-n="melo 173" data-t="fairy" data-r="2">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/173.png" alt="" loading="lazy" width="80" height="80" /><div><b>Mélo</b> <small>0173</small> <Types t="fairy" :size="22" /></div></header>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:5;--b:20" title="Niveaux 5-20"><i></i>5-20</span> <div class="bs"><span class="bio b-pointe">Grottes pointues</span> <span class="bio b-magie">Lieux magiques</span> <span class="bio b-mont">Montagnes</span></div> <div class="cs"><span class="cd c-nuit">de nuit</span></div></div>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:5;--b:20" title="Niveaux 5-20"><i></i>5-20</span> <div class="bs"><span class="bio b-pointe">Grottes pointues</span></div></div>
+</article>
+<article class="pk ty1-normal" data-n="toudoudou 174" data-t="normal fairy" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/174.png" alt="" loading="lazy" width="80" height="80" /><div><b>Toudoudou</b> <small>0174</small> <Types t="normal,fairy" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:5;--b:19" title="Niveaux 5-19"><i></i>5-19</span> <div class="bs"><span class="bio b-plaine">Plaines</span> <span class="bio b-fleurs">Prairies fleuries</span></div></div>
+</article>
+<article class="pk ty1-fairy" data-n="togepi 175" data-t="fairy" data-r="3">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/175.png" alt="" loading="lazy" width="80" height="80" /><div><b>Togepi</b> <small>0175</small> <Types t="fairy" :size="22" /></div></header>
+<div class="sp"><span class="rar r3">Rare</span> <span class="lvb" style="--a:4;--b:22" title="Niveaux 4-22"><i></i>4-22</span> <div class="bs"><span class="bio b-ciel">Îles du ciel</span> <span class="bio b-magie">Lieux magiques</span> <span class="bio b-fleurs">Prairies fleuries</span></div> <div class="cs"><span class="cd c-jour">de jour</span></div></div>
+</article>
+<article class="pk ty1-fairy" data-n="togetic 176" data-t="fairy flying" data-r="3">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/176.png" alt="" loading="lazy" width="80" height="80" /><div><b>Togetic</b> <small>0176</small> <Types t="fairy,flying" :size="22" /></div></header>
+<div class="sp"><span class="rar r3">Rare</span> <span class="lvb" style="--a:20;--b:41" title="Niveaux 20-41"><i></i>20-41</span> <div class="bs"><span class="bio b-ciel">Îles du ciel</span> <span class="bio b-magie">Lieux magiques</span> <span class="bio b-fleurs">Prairies fleuries</span></div> <div class="cs"><span class="cd c-jour">de jour</span></div></div>
+</article>
+<article class="pk ty1-psychic" data-n="natu 177" data-t="psychic flying" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/177.png" alt="" loading="lazy" width="80" height="80" /><div><b>Natu</b> <small>0177</small> <Types t="psychic,flying" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:7;--b:32" title="Niveaux 7-32"><i></i>7-32</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-jour">de jour</span></div></div>
+</article>
+<article class="pk ty1-psychic" data-n="xatu 178" data-t="psychic flying" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/178.png" alt="" loading="lazy" width="80" height="80" /><div><b>Xatu</b> <small>0178</small> <Types t="psychic,flying" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:25;--b:47" title="Niveaux 25-47"><i></i>25-47</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-jour">de jour</span></div></div>
+</article>
+<article class="pk ty1-electric" data-n="wattouat 179" data-t="electric" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/179.png" alt="" loading="lazy" width="80" height="80" /><div><b>Wattouat</b> <small>0179</small> <Types t="electric" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:6;--b:25" title="Niveaux 6-25"><i></i>6-25</span> <div class="bs"><span class="bio b-mont">Hautes terres</span> <span class="bio b-plaine">Plaines</span></div></div>
+</article>
+<article class="pk ty1-electric" data-n="lainergie 180" data-t="electric" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/180.png" alt="" loading="lazy" width="80" height="80" /><div><b>Lainergie</b> <small>0180</small> <Types t="electric" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:17;--b:33" title="Niveaux 17-33"><i></i>17-33</span> <div class="bs"><span class="bio b-mont">Hautes terres</span> <span class="bio b-plaine">Plaines</span></div></div>
+</article>
+<article class="pk ty1-electric" data-n="pharamp 181" data-t="electric" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/181.png" alt="" loading="lazy" width="80" height="80" /><div><b>Pharamp</b> <small>0181</small> <Types t="electric" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:31;--b:46" title="Niveaux 31-46"><i></i>31-46</span> <div class="bs"><span class="bio b-mont">Hautes terres</span> <span class="bio b-plaine">Plaines</span></div></div>
+</article>
+<article class="pk ty1-grass" data-n="joliflor 182" data-t="grass" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/182.png" alt="" loading="lazy" width="80" height="80" /><div><b>Joliflor</b> <small>0182</small> <Types t="grass" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:35;--b:49" title="Niveaux 35-49"><i></i>35-49</span> <div class="bs"><span class="bio b-jungle">Jungle</span> <span class="bio b-fleurs">Prairies fleuries</span></div> <div class="cs"><span class="cd c-jour">de jour</span></div></div>
+</article>
+<article class="pk ty1-water" data-n="marill 183" data-t="water fairy" data-r="12">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/183.png" alt="" loading="lazy" width="80" height="80" /><div><b>Marill</b> <small>0183</small> <Types t="water,fairy" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:14;--b:25" title="Niveaux 14-25"><i></i>14-25</span> <div class="bs"><span class="bio b-eau">Rivières</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:14;--b:25" title="Niveaux 14-25"><i></i>14-25</span> <div class="bs"><span class="bio b-plaine">Climat tempéré</span> <span class="bio b-mont">Collines</span> <span class="bio b-neige">Forêts enneigées</span> <span class="bio b-magie">Lieux magiques</span> <span class="bio b-fleurs">Prairies fleuries</span> <span class="bio b-eau">Rivières</span> <span class="bio b-taiga">Taïga</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span></div></div>
+<details><summary>1 autre lieu</summary>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:14;--b:25" title="Niveaux 14-25"><i></i>14-25</span> <div class="bs"><span class="bio b-eau">Rivières</span></div> <div class="cs"><span class="cd c-eau">à la surface de l'eau</span></div></div>
+</details>
+</article>
+<article class="pk ty1-water" data-n="azumarill 184" data-t="water fairy" data-r="12">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/184.png" alt="" loading="lazy" width="80" height="80" /><div><b>Azumarill</b> <small>0184</small> <Types t="water,fairy" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:18;--b:42" title="Niveaux 18-42"><i></i>18-42</span> <div class="bs"><span class="bio b-eau">Rivières</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:18;--b:42" title="Niveaux 18-42"><i></i>18-42</span> <div class="bs"><span class="bio b-plaine">Climat tempéré</span> <span class="bio b-mont">Collines</span> <span class="bio b-neige">Forêts enneigées</span> <span class="bio b-magie">Lieux magiques</span> <span class="bio b-fleurs">Prairies fleuries</span> <span class="bio b-eau">Rivières</span> <span class="bio b-taiga">Taïga</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span></div></div>
+<details><summary>1 autre lieu</summary>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:18;--b:42" title="Niveaux 18-42"><i></i>18-42</span> <div class="bs"><span class="bio b-eau">Rivières</span></div> <div class="cs"><span class="cd c-eau">à la surface de l'eau</span></div></div>
+</details>
+</article>
+<article class="pk ty1-rock" data-n="simularbre 185" data-t="rock" data-r="2">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/185.png" alt="" loading="lazy" width="80" height="80" /><div><b>Simularbre</b> <small>0185</small> <Types t="rock" :size="22" /></div></header>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:16;--b:41" title="Niveaux 16-41"><i></i>16-41</span> <div class="bs"><span class="bio b-foret">Forêts</span></div></div>
+</article>
+<article class="pk ty1-water" data-n="tarpaud 186" data-t="water" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/186.png" alt="" loading="lazy" width="80" height="80" /><div><b>Tarpaud</b> <small>0186</small> <Types t="water" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:34;--b:50" title="Niveaux 34-50"><i></i>34-50</span> <div class="bs"><span class="bio b-marais">Marais</span></div> <div class="cs"><span class="cd c-pluie">sous la pluie</span> <i class="ou">ou</i> <span class="cd c-eau">dans l'eau</span> <span class="cd c-lieu">près de : nénuphars</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:34;--b:50" title="Niveaux 34-50"><i></i>34-50</span> <div class="bs"><span class="bio b-champi">Champignons</span> <span class="bio b-plaine">Climat tempéré</span> <span class="bio b-mont">Collines</span> <span class="bio b-eau">Eau douce</span> <span class="bio b-jungle">Jungle</span> <span class="bio b-magie">Lieux magiques</span></div> <div class="cs"><span class="cd c-pluie">sous la pluie</span> <span class="cd c-eau">près de : eau</span></div></div>
+<details><summary>3 autres lieux</summary>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:34;--b:50" title="Niveaux 34-50"><i></i>34-50</span> <div class="bs"><span class="bio b-champi">Champignons</span> <span class="bio b-plaine">Climat tempéré</span> <span class="bio b-mont">Collines</span> <span class="bio b-eau">Eau douce</span> <span class="bio b-luxuriant">Grottes luxuriantes</span> <span class="bio b-jungle">Jungle</span> <span class="bio b-magie">Lieux magiques</span></div> <div class="cs"><span class="cd c-eau">dans l'eau</span> <i class="ou">ou</i> <span class="cd c-peche">à la pêche</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:34;--b:50" title="Niveaux 34-50"><i></i>34-50</span> <div class="bs"><span class="bio b-luxuriant">Grottes luxuriantes</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:34;--b:50" title="Niveaux 34-50"><i></i>34-50</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-y">Y -41 à 9</span> <span class="cd c-lieu">près de : baie d'épaves luxuriante</span> <i class="ou">ou</i> <span class="cd c-eau">dans l'eau</span> <span class="cd c-y">Y -41 à 9</span> <span class="cd c-lieu">près de : baie d'épaves luxuriante</span> <i class="ou">ou</i> <span class="cd c-peche">à la pêche</span> <span class="cd c-y">Y -41 à 9</span> <span class="cd c-lieu">près de : baie d'épaves luxuriante</span></div></div>
+</details>
+</article>
+<article class="pk ty1-grass" data-n="granivol 187" data-t="grass flying" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/187.png" alt="" loading="lazy" width="80" height="80" /><div><b>Granivol</b> <small>0187</small> <Types t="grass,flying" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:4;--b:22" title="Niveaux 4-22"><i></i>4-22</span> <div class="bs"><span class="bio b-plaine">Plaines</span></div></div>
+</article>
+<article class="pk ty1-grass" data-n="floravol 188" data-t="grass flying" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/188.png" alt="" loading="lazy" width="80" height="80" /><div><b>Floravol</b> <small>0188</small> <Types t="grass,flying" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:20;--b:30" title="Niveaux 20-30"><i></i>20-30</span> <div class="bs"><span class="bio b-plaine">Plaines</span></div></div>
+</article>
+<article class="pk ty1-grass" data-n="cotovol 189" data-t="grass flying" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/189.png" alt="" loading="lazy" width="80" height="80" /><div><b>Cotovol</b> <small>0189</small> <Types t="grass,flying" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:28;--b:41" title="Niveaux 28-41"><i></i>28-41</span> <div class="bs"><span class="bio b-plaine">Plaines</span></div></div>
+</article>
+<article class="pk ty1-normal" data-n="capumain 190" data-t="normal" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/190.png" alt="" loading="lazy" width="80" height="80" /><div><b>Capumain</b> <small>0190</small> <Types t="normal" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:11;--b:36" title="Niveaux 11-36"><i></i>11-36</span> <div class="bs"><span class="bio b-ile">Îles tropicales</span> <span class="bio b-jungle">Jungle</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:11;--b:36" title="Niveaux 11-36"><i></i>11-36</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-y">Y -41 à 9</span> <span class="cd c-lieu">près de : baie d'épaves luxuriante</span></div></div>
+</article>
+<article class="pk ty1-grass" data-n="tournegrin 191" data-t="grass" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/191.png" alt="" loading="lazy" width="80" height="80" /><div><b>Tournegrin</b> <small>0191</small> <Types t="grass" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:4;--b:15" title="Niveaux 4-15"><i></i>4-15</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-plante">près de : tournesols</span></div></div>
+</article>
+<article class="pk ty1-grass" data-n="heliatronc 192" data-t="grass" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/192.png" alt="" loading="lazy" width="80" height="80" /><div><b>Héliatronc</b> <small>0192</small> <Types t="grass" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:15;--b:39" title="Niveaux 15-39"><i></i>15-39</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-plante">près de : tournesols</span></div></div>
+</article>
+<article class="pk ty1-bug" data-n="yanma 193" data-t="bug flying" data-r="2">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/193.png" alt="" loading="lazy" width="80" height="80" /><div><b>Yanma</b> <small>0193</small> <Types t="bug,flying" :size="22" /></div></header>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:14;--b:39" title="Niveaux 14-39"><i></i>14-39</span> <div class="bs"><span class="bio b-eau">Eau douce</span></div> <div class="cs"><span class="cd c-eau">à la surface de l'eau</span> <span class="cd c-jour">de jour</span></div></div>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:14;--b:39" title="Niveaux 14-39"><i></i>14-39</span> <div class="bs"><span class="bio b-luxuriant">Grottes luxuriantes</span></div> <div class="cs"><span class="cd c-eau">à la surface de l'eau</span></div></div>
+<details><summary>1 autre lieu</summary>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:14;--b:39" title="Niveaux 14-39"><i></i>14-39</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-eau">à la surface de l'eau</span> <span class="cd c-y">Y -41 à 9</span> <span class="cd c-lieu">près de : baie d'épaves luxuriante</span></div></div>
+</details>
+</article>
+<article class="pk ty1-water" data-n="axoloto 194" data-t="water ground" data-r="12">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/194.png" alt="" loading="lazy" width="80" height="80" /><div><b>Axoloto</b> <small>0194</small> <Types t="water,ground" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:1;--b:21" title="Niveaux 1-21"><i></i>1-21</span> <div class="bs"><span class="bio b-luxuriant">Grottes luxuriantes</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:1;--b:21" title="Niveaux 1-21"><i></i>1-21</span> <div class="bs"><span class="bio b-luxuriant">Grottes luxuriantes</span> <span class="bio b-marais">Marais</span></div> <div class="cs"><span class="cd c-eau">dans l'eau</span></div></div>
+<details><summary>9 autres lieux</summary>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:1;--b:21" title="Niveaux 1-21"><i></i>1-21</span> <div class="bs"><span class="bio b-marais">Marais</span></div> <div class="cs"><span class="cd c-pluie">sous la pluie</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:1;--b:21" title="Niveaux 1-21"><i></i>1-21</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:1;--b:21" title="Niveaux 1-21"><i></i>1-21</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-y">Y -41 à 9</span> <span class="cd c-lieu">près de : baie d'épaves luxuriante</span> <i class="ou">ou</i> <span class="cd c-eau">dans l'eau</span> <span class="cd c-y">Y -41 à 9</span> <span class="cd c-lieu">près de : baie d'épaves luxuriante</span></div></div>
+<div class="sp"><em class="fo">de Paldea</em> <span class="rar r1">Commun</span> <span class="lvb" style="--a:1;--b:21" title="Niveaux 1-21"><i></i>1-21</span> <div class="bs"><span class="bio b-marais">Zones de boue</span></div> <div class="cs"><span class="cd c-eau">dans l'eau</span></div></div>
+<div class="sp"><em class="fo">de Paldea</em> <span class="rar r1">Commun</span> <span class="lvb" style="--a:1;--b:21" title="Niveaux 1-21"><i></i>1-21</span> <div class="bs"><span class="bio b-desert">Zones arides</span> <span class="bio b-marais">Zones de boue</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span></div></div>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:1;--b:21" title="Niveaux 1-21"><i></i>1-21</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-y">sous Y 62</span> <span class="cd c-eau">près de : eau</span> <i class="ou">ou</i> <span class="cd c-eau">dans l'eau</span> <span class="cd c-y">sous Y 62</span></div></div>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:1;--b:21" title="Niveaux 1-21"><i></i>1-21</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-peche">à la pêche (canne spéciale)</span></div></div>
+<div class="sp"><em class="fo">de Paldea</em> <span class="rar r2">Peu commun</span> <span class="lvb" style="--a:1;--b:21" title="Niveaux 1-21"><i></i>1-21</span> <div class="bs"><span class="bio b-savane">Savane</span></div> <div class="cs"><span class="cd c-eau">près de : eau</span> <i class="ou">ou</i> <span class="cd c-eau">dans l'eau</span></div></div>
+<div class="sp"><em class="fo">de Paldea</em> <span class="rar r2">Peu commun</span> <span class="lvb" style="--a:1;--b:21" title="Niveaux 1-21"><i></i>1-21</span> <div class="bs"><span class="bio b-desert">Zones arides</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span></div></div>
+</details>
+</article>
+<article class="pk ty1-water" data-n="maraiste 195" data-t="water ground" data-r="12">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/195.png" alt="" loading="lazy" width="80" height="80" /><div><b>Maraiste</b> <small>0195</small> <Types t="water,ground" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:20;--b:43" title="Niveaux 20-43"><i></i>20-43</span> <div class="bs"><span class="bio b-luxuriant">Grottes luxuriantes</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:20;--b:43" title="Niveaux 20-43"><i></i>20-43</span> <div class="bs"><span class="bio b-luxuriant">Grottes luxuriantes</span> <span class="bio b-marais">Marais</span></div> <div class="cs"><span class="cd c-eau">dans l'eau</span></div></div>
+<details><summary>4 autres lieux</summary>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:20;--b:43" title="Niveaux 20-43"><i></i>20-43</span> <div class="bs"><span class="bio b-marais">Marais</span></div> <div class="cs"><span class="cd c-pluie">sous la pluie</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:20;--b:43" title="Niveaux 20-43"><i></i>20-43</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:20;--b:43" title="Niveaux 20-43"><i></i>20-43</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-y">Y -41 à 9</span> <span class="cd c-lieu">près de : baie d'épaves luxuriante</span> <i class="ou">ou</i> <span class="cd c-eau">dans l'eau</span> <span class="cd c-y">Y -41 à 9</span> <span class="cd c-lieu">près de : baie d'épaves luxuriante</span></div></div>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:20;--b:43" title="Niveaux 20-43"><i></i>20-43</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-y">sous Y 62</span> <span class="cd c-eau">près de : eau</span> <i class="ou">ou</i> <span class="cd c-eau">dans l'eau</span> <span class="cd c-y">sous Y 62</span></div></div>
+</details>
+</article>
+<article class="pk ty1-psychic" data-n="mentali 196" data-t="psychic" data-r="24">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/196.png" alt="" loading="lazy" width="80" height="80" /><div><b>Mentali</b> <small>0196</small> <Types t="psychic" :size="22" /></div></header>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:28;--b:53" title="Niveaux 28-53"><i></i>28-53</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-village">près de : villages</span></div></div>
+<div class="sp"><span class="rar r4">Ultra-rare</span> <span class="lvb" style="--a:28;--b:53" title="Niveaux 28-53"><i></i>28-53</span> <div class="bs"><span class="bio b-mont">Collines</span></div></div>
+</article>
+<article class="pk ty1-dark" data-n="noctali 197" data-t="dark" data-r="24">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/197.png" alt="" loading="lazy" width="80" height="80" /><div><b>Noctali</b> <small>0197</small> <Types t="dark" :size="22" /></div></header>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:28;--b:53" title="Niveaux 28-53"><i></i>28-53</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-village">près de : villages</span></div></div>
+<div class="sp"><span class="rar r4">Ultra-rare</span> <span class="lvb" style="--a:28;--b:53" title="Niveaux 28-53"><i></i>28-53</span> <div class="bs"><span class="bio b-hante">Biomes sinistres</span></div></div>
+</article>
+<article class="pk ty1-dark" data-n="cornebre 198" data-t="dark flying" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/198.png" alt="" loading="lazy" width="80" height="80" /><div><b>Cornèbre</b> <small>0198</small> <Types t="dark,flying" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:19;--b:38" title="Niveaux 19-38"><i></i>19-38</span> <div class="bs"><span class="bio b-hante">Biomes sinistres</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:19;--b:38" title="Niveaux 19-38"><i></i>19-38</span> <div class="bs"><span class="bio b-badlands">Badlands</span> <span class="bio b-ciel">Îles du ciel</span> <span class="bio b-marais">Marais</span> <span class="bio b-taiga">Taïga</span></div> <div class="cs"><span class="cd c-nuit">de nuit</span></div></div>
+<details><summary>1 autre lieu</summary>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:19;--b:38" title="Niveaux 19-38"><i></i>19-38</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-y">au-dessus de Y 62</span> <span class="cd c-lieu">près de : huttes de sorcières, cimetières</span></div></div>
+</details>
+</article>
+<article class="pk ty1-water" data-n="roigada 199" data-t="water psychic" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/199.png" alt="" loading="lazy" width="80" height="80" /><div><b>Roigada</b> <small>0199</small> <Types t="water,psychic" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:37;--b:49" title="Niveaux 37-49"><i></i>37-49</span> <div class="bs"><span class="bio b-plage">Plages</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span></div></div>
+<div class="sp"><em class="fo">de Galar</em> <span class="rar r1">Commun</span> <span class="lvb" style="--a:37;--b:49" title="Niveaux 37-49"><i></i>37-49</span> <div class="bs"><span class="bio b-champi">Champignonnières</span> <span class="bio b-ile">Îles tropicales</span></div> <div class="cs"><span class="cd c-eau">près de : eau</span> <i class="ou">ou</i> <span class="cd c-peche">à la pêche</span></div></div>
+</article>
+<article class="pk ty1-ghost" data-n="feuforeve 200" data-t="ghost" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/200.png" alt="" loading="lazy" width="80" height="80" /><div><b>Feuforêve</b> <small>0200</small> <Types t="ghost" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:19;--b:44" title="Niveaux 19-44"><i></i>19-44</span> <div class="bs"><span class="bio b-hante">Biomes sinistres</span> <span class="bio b-marais">Marais</span> <span class="bio b-warped">Nether : forêt biscornue</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:19;--b:44" title="Niveaux 19-44"><i></i>19-44</span> <div class="bs"><span class="bio b-marais">Marais</span></div> <div class="cs"><span class="cd c-nuit">de nuit</span></div></div>
+<details><summary>1 autre lieu</summary>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:19;--b:44" title="Niveaux 19-44"><i></i>19-44</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-nuit">de nuit</span> <span class="cd c-y">au-dessus de Y 62</span> <span class="cd c-lieu">près de : huttes de sorcières</span> <i class="ou">ou</i> <span class="cd c-y">Y -41 à 9</span> <span class="cd c-lieu">près de : baies d'épaves</span> <span class="cd c-abri">à couvert</span></div></div>
+</details>
+</article>
+<article class="pk ty1-psychic" data-n="zarbi 201" data-t="psychic" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/201.png" alt="" loading="lazy" width="80" height="80" /><div><b>Zarbi</b> <small>0201</small> <Types t="psychic" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:1;--b:100" title="Niveaux 1-100"><i></i>1-100</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-y">au-dessus de Y 48</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:50;--b:51" title="Niveaux 50-51"><i></i>50-51</span> <div class="bs"><span class="bio b-end">L'End</span></div></div>
+</article>
+<article class="pk ty1-psychic" data-n="qulbutoke 202" data-t="psychic" data-r="3">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/202.png" alt="" loading="lazy" width="80" height="80" /><div><b>Qulbutoké</b> <small>0202</small> <Types t="psychic" :size="22" /></div></header>
+<div class="sp"><span class="rar r3">Rare</span> <span class="lvb" style="--a:15;--b:41" title="Niveaux 15-41"><i></i>15-41</span> <div class="bs"><span class="bio b-partout">Partout</span></div></div>
+</article>
+<article class="pk ty1-normal" data-n="girafarig 203" data-t="normal psychic" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/203.png" alt="" loading="lazy" width="80" height="80" /><div><b>Girafarig</b> <small>0203</small> <Types t="normal,psychic" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:24;--b:43" title="Niveaux 24-43"><i></i>24-43</span> <div class="bs"><span class="bio b-savane">Savane</span></div></div>
+</article>
+<article class="pk ty1-bug" data-n="pomdepik 204" data-t="bug" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/204.png" alt="" loading="lazy" width="80" height="80" /><div><b>Pomdepik</b> <small>0204</small> <Types t="bug" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:4;--b:29" title="Niveaux 4-29"><i></i>4-29</span> <div class="bs"><span class="bio b-taiga">Taïga</span></div></div>
+</article>
+<article class="pk ty1-bug" data-n="foretress 205" data-t="bug steel" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/205.png" alt="" loading="lazy" width="80" height="80" /><div><b>Foretress</b> <small>0205</small> <Types t="bug,steel" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:31;--b:47" title="Niveaux 31-47"><i></i>31-47</span> <div class="bs"><span class="bio b-taiga">Taïga</span></div></div>
+</article>
+<article class="pk ty1-normal" data-n="insolourdo 206" data-t="normal" data-r="2">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/206.png" alt="" loading="lazy" width="80" height="80" /><div><b>Insolourdo</b> <small>0206</small> <Types t="normal" :size="22" /></div></header>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:17;--b:42" title="Niveaux 17-42"><i></i>17-42</span> <div class="bs"><span class="bio b-partout">Partout</span></div></div>
+</article>
+<article class="pk ty1-ground" data-n="scorplane 207" data-t="ground flying" data-r="12">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/207.png" alt="" loading="lazy" width="80" height="80" /><div><b>Scorplane</b> <small>0207</small> <Types t="ground,flying" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:18;--b:43" title="Niveaux 18-43"><i></i>18-43</span> <div class="bs"><span class="bio b-nether">Nether : montagnes</span></div></div>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:18;--b:43" title="Niveaux 18-43"><i></i>18-43</span> <div class="bs"><span class="bio b-badlands">Badlands</span> <span class="bio b-taiga">Taïga</span></div> <div class="cs"><span class="cd c-nuit">de nuit</span></div></div>
+</article>
+<article class="pk ty1-steel" data-n="steelix 208" data-t="steel ground" data-r="2">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/208.png" alt="" loading="lazy" width="80" height="80" /><div><b>Steelix</b> <small>0208</small> <Types t="steel,ground" :size="22" /></div></header>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:34;--b:51" title="Niveaux 34-51"><i></i>34-51</span> <div class="bs"><span class="bio b-partout">Partout</span></div></div>
+</article>
+<article class="pk ty1-fairy" data-n="snubbull 209" data-t="fairy" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/209.png" alt="" loading="lazy" width="80" height="80" /><div><b>Snubbull</b> <small>0209</small> <Types t="fairy" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:5;--b:30" title="Niveaux 5-30"><i></i>5-30</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-village">près de : villages</span></div></div>
+</article>
+<article class="pk ty1-fairy" data-n="granbull 210" data-t="fairy" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/210.png" alt="" loading="lazy" width="80" height="80" /><div><b>Granbull</b> <small>0210</small> <Types t="fairy" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:23;--b:45" title="Niveaux 23-45"><i></i>23-45</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-village">près de : villages</span></div></div>
+</article>
+<article class="pk ty1-water" data-n="qwilfish 211" data-t="water poison" data-r="12">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/211.png" alt="" loading="lazy" width="80" height="80" /><div><b>Qwilfish</b> <small>0211</small> <Types t="water,poison" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:19;--b:44" title="Niveaux 19-44"><i></i>19-44</span> <div class="bs"><span class="bio b-ocean">Océans</span> <span class="bio b-ocean">Océans froids</span> <span class="bio b-glace">Océans gelés</span></div> <div class="cs"><span class="cd c-eau">dans l'eau</span> <span class="cd c-y">sous Y 62</span> <span class="cd c-lieu">près de : monuments océaniques</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:19;--b:44" title="Niveaux 19-44"><i></i>19-44</span> <div class="bs"><span class="bio b-corail">Océans chauds</span> <span class="bio b-corail">Océans tièdes</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span></div></div>
+<details><summary>14 autres lieux</summary>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:19;--b:44" title="Niveaux 19-44"><i></i>19-44</span> <div class="bs"><span class="bio b-ocean">Océans</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span> <span class="cd c-lieu">près de : monuments océaniques</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:19;--b:44" title="Niveaux 19-44"><i></i>19-44</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span> <span class="cd c-y">Y -60 à 13</span> <span class="cd c-lieu">près de : baie d'épaves engloutie</span> <span class="cd c-abri">à couvert</span></div></div>
+<div class="sp"><em class="fo">de Hisui</em> <span class="rar r1">Commun</span> <span class="lvb" style="--a:19;--b:44" title="Niveaux 19-44"><i></i>19-44</span> <div class="bs"><span class="bio b-ocean">Océans</span> <span class="bio b-ocean">Océans froids</span> <span class="bio b-glace">Océans gelés</span></div> <div class="cs"><span class="cd c-eau">dans l'eau</span> <span class="cd c-y">sous Y 62</span> <span class="cd c-lieu">près de : monuments océaniques</span></div></div>
+<div class="sp"><em class="fo">de Hisui</em> <span class="rar r1">Commun</span> <span class="lvb" style="--a:19;--b:44" title="Niveaux 19-44"><i></i>19-44</span> <div class="bs"><span class="bio b-ocean">Océans froids</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span></div></div>
+<div class="sp"><em class="fo">de Hisui</em> <span class="rar r1">Commun</span> <span class="lvb" style="--a:19;--b:44" title="Niveaux 19-44"><i></i>19-44</span> <div class="bs"><span class="bio b-ocean">Océans froids</span> <span class="bio b-glace">Océans gelés</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span> <span class="cd c-lieu">près de : monuments océaniques</span></div></div>
+<div class="sp"><em class="fo">de Hisui</em> <span class="rar r1">Commun</span> <span class="lvb" style="--a:19;--b:44" title="Niveaux 19-44"><i></i>19-44</span> <div class="bs"><span class="bio b-neige">Zones froides</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span> <span class="cd c-y">Y -60 à 13</span> <span class="cd c-lieu">près de : baie d'épaves engloutie</span> <span class="cd c-abri">à couvert</span></div></div>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:19;--b:44" title="Niveaux 19-44"><i></i>19-44</span> <div class="bs"><span class="bio b-corail">Océans chauds</span> <span class="bio b-ocean">Océans froids</span> <span class="bio b-corail">Océans tièdes</span></div> <div class="cs"><span class="cd c-eau">dans l'eau</span></div></div>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:19;--b:44" title="Niveaux 19-44"><i></i>19-44</span> <div class="bs"><span class="bio b-corail">Océans chauds</span> <span class="bio b-corail">Océans tièdes</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span></div></div>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:19;--b:44" title="Niveaux 19-44"><i></i>19-44</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-eau">dans l'eau</span> <span class="cd c-y">Y -60 à 13</span> <span class="cd c-lieu">près de : baie d'épaves engloutie</span> <span class="cd c-abri">à couvert</span></div></div>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:19;--b:44" title="Niveaux 19-44"><i></i>19-44</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span> <span class="cd c-y">Y -60 à 13</span> <span class="cd c-lieu">près de : baie d'épaves engloutie</span> <span class="cd c-abri">à couvert</span></div></div>
+<div class="sp"><em class="fo">de Hisui</em> <span class="rar r2">Peu commun</span> <span class="lvb" style="--a:19;--b:44" title="Niveaux 19-44"><i></i>19-44</span> <div class="bs"><span class="bio b-corail">Océans chauds</span> <span class="bio b-ocean">Océans froids</span> <span class="bio b-corail">Océans tièdes</span></div> <div class="cs"><span class="cd c-eau">dans l'eau</span></div></div>
+<div class="sp"><em class="fo">de Hisui</em> <span class="rar r2">Peu commun</span> <span class="lvb" style="--a:19;--b:44" title="Niveaux 19-44"><i></i>19-44</span> <div class="bs"><span class="bio b-ocean">Océans froids</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span></div></div>
+<div class="sp"><em class="fo">de Hisui</em> <span class="rar r2">Peu commun</span> <span class="lvb" style="--a:19;--b:44" title="Niveaux 19-44"><i></i>19-44</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-eau">dans l'eau</span> <span class="cd c-y">Y -60 à 13</span> <span class="cd c-lieu">près de : baie d'épaves engloutie</span> <span class="cd c-abri">à couvert</span></div></div>
+<div class="sp"><em class="fo">de Hisui</em> <span class="rar r2">Peu commun</span> <span class="lvb" style="--a:19;--b:44" title="Niveaux 19-44"><i></i>19-44</span> <div class="bs"><span class="bio b-neige">Zones froides</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span> <span class="cd c-y">Y -60 à 13</span> <span class="cd c-lieu">près de : baie d'épaves engloutie</span> <span class="cd c-abri">à couvert</span></div></div>
+</details>
+</article>
+<article class="pk ty1-bug" data-n="cizayox 212" data-t="bug steel" data-r="2">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/212.png" alt="" loading="lazy" width="80" height="80" /><div><b>Cizayox</b> <small>0212</small> <Types t="bug,steel" :size="22" /></div></header>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:45;--b:50" title="Niveaux 45-50"><i></i>45-50</span> <div class="bs"><span class="bio b-jungle">Jungle</span></div> <div class="cs"><span class="cd c-jour">de jour</span></div></div>
+</article>
+<article class="pk ty1-bug" data-n="caratroc 213" data-t="bug rock" data-r="12">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/213.png" alt="" loading="lazy" width="80" height="80" /><div><b>Caratroc</b> <small>0213</small> <Types t="bug,rock" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:16;--b:51" title="Niveaux 16-51"><i></i>16-51</span> <div class="bs"><span class="bio b-luxuriant">Grottes luxuriantes</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:16;--b:51" title="Niveaux 16-51"><i></i>16-51</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span> <span class="cd c-y">Y -41 à 9</span> <span class="cd c-lieu">près de : baie d'épaves luxuriante</span></div></div>
+<details><summary>2 autres lieux</summary>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:16;--b:51" title="Niveaux 16-51"><i></i>16-51</span> <div class="bs"><span class="bio b-luxuriant">Grottes luxuriantes</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span></div></div>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:16;--b:51" title="Niveaux 16-51"><i></i>16-51</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-y">Y -41 à 9</span> <span class="cd c-lieu">près de : baie d'épaves luxuriante</span> <i class="ou">ou</i> <span class="cd c-peche">à la pêche</span> <span class="cd c-y">Y -41 à 9</span> <span class="cd c-lieu">près de : baie d'épaves luxuriante</span></div></div>
+</details>
+</article>
+<article class="pk ty1-bug" data-n="scarhino 214" data-t="bug fighting" data-r="23">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/214.png" alt="" loading="lazy" width="80" height="80" /><div><b>Scarhino</b> <small>0214</small> <Types t="bug,fighting" :size="22" /></div></header>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:25;--b:50" title="Niveaux 25-50"><i></i>25-50</span> <div class="bs"><span class="bio b-ile">Îles tropicales</span> <span class="bio b-jungle">Jungle</span></div></div>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:25;--b:50" title="Niveaux 25-50"><i></i>25-50</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-plante">près de : arbres à sève sucrée</span></div></div>
+<details><summary>1 autre lieu</summary>
+<div class="sp"><span class="rar r3">Rare</span> <span class="lvb" style="--a:25;--b:50" title="Niveaux 25-50"><i></i>25-50</span> <div class="bs"><span class="bio b-foret">Forêts</span></div></div>
+</details>
+</article>
+<article class="pk ty1-dark" data-n="farfuret 215" data-t="dark ice" data-r="2">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/215.png" alt="" loading="lazy" width="80" height="80" /><div><b>Farfuret</b> <small>0215</small> <Types t="dark,ice" :size="22" /></div></header>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:21;--b:40" title="Niveaux 21-40"><i></i>21-40</span> <div class="bs"><span class="bio b-taiga">Taïga</span></div></div>
+<div class="sp"><em class="fo">de Hisui</em> <span class="rar r2">Peu commun</span> <span class="lvb" style="--a:18;--b:43" title="Niveaux 18-43"><i></i>18-43</span> <div class="bs"><span class="bio b-mont">Montagnes</span></div></div>
+</article>
+<article class="pk ty1-normal" data-n="teddiursa 216" data-t="normal" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/216.png" alt="" loading="lazy" width="80" height="80" /><div><b>Teddiursa</b> <small>0216</small> <Types t="normal" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:8;--b:33" title="Niveaux 8-33"><i></i>8-33</span> <div class="bs"><span class="bio b-foret">Forêts</span> <span class="bio b-mont">Montagnes</span> <span class="bio b-taiga">Taïga</span></div> <div class="cs"><span class="cd c-y">au-dessus de Y 48</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:8;--b:33" title="Niveaux 8-33"><i></i>8-33</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-plante">près de : arbres à sève sucrée</span></div></div>
+</article>
+<article class="pk ty1-normal" data-n="ursaring 217" data-t="normal" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/217.png" alt="" loading="lazy" width="80" height="80" /><div><b>Ursaring</b> <small>0217</small> <Types t="normal" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:30;--b:50" title="Niveaux 30-50"><i></i>30-50</span> <div class="bs"><span class="bio b-foret">Forêts</span> <span class="bio b-mont">Montagnes</span> <span class="bio b-taiga">Taïga</span></div> <div class="cs"><span class="cd c-y">au-dessus de Y 48</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:30;--b:50" title="Niveaux 30-50"><i></i>30-50</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-plante">près de : arbres à sève sucrée</span></div></div>
+</article>
+<article class="pk ty1-fire" data-n="limagma 218" data-t="fire" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/218.png" alt="" loading="lazy" width="80" height="80" /><div><b>Limagma</b> <small>0218</small> <Types t="fire" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:1;--b:25" title="Niveaux 1-25"><i></i>1-25</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-eau">à la surface de l'eau</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:1;--b:25" title="Niveaux 1-25"><i></i>1-25</span> <div class="bs"><span class="bio b-volcan">Zones volcaniques</span></div> <div class="cs"><span class="cd c-lave">près de : lave</span></div></div>
+<details><summary>1 autre lieu</summary>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:1;--b:25" title="Niveaux 1-25"><i></i>1-25</span> <div class="bs"><span class="bio b-basalt">Nether : basalte</span> <span class="bio b-nether">Nether : friches</span></div></div>
+</details>
+</article>
+<article class="pk ty1-fire" data-n="volcaropod 219" data-t="fire rock" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/219.png" alt="" loading="lazy" width="80" height="80" /><div><b>Volcaropod</b> <small>0219</small> <Types t="fire,rock" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:38;--b:43" title="Niveaux 38-43"><i></i>38-43</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-eau">à la surface de l'eau</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:38;--b:43" title="Niveaux 38-43"><i></i>38-43</span> <div class="bs"><span class="bio b-volcan">Zones volcaniques</span></div> <div class="cs"><span class="cd c-lave">près de : lave</span></div></div>
+<details><summary>1 autre lieu</summary>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:38;--b:43" title="Niveaux 38-43"><i></i>38-43</span> <div class="bs"><span class="bio b-basalt">Nether : basalte</span> <span class="bio b-nether">Nether : friches</span></div></div>
+</details>
+</article>
+<article class="pk ty1-ice" data-n="marcacrin 220" data-t="ice ground" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/220.png" alt="" loading="lazy" width="80" height="80" /><div><b>Marcacrin</b> <small>0220</small> <Types t="ice,ground" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:4;--b:22" title="Niveaux 4-22"><i></i>4-22</span> <div class="bs"><span class="bio b-neige">Toundra</span></div></div>
+</article>
+<article class="pk ty1-ice" data-n="cochignon 221" data-t="ice ground" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/221.png" alt="" loading="lazy" width="80" height="80" /><div><b>Cochignon</b> <small>0221</small> <Types t="ice,ground" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:35;--b:41" title="Niveaux 35-41"><i></i>35-41</span> <div class="bs"><span class="bio b-neige">Toundra</span></div></div>
+</article>
+<article class="pk ty1-water" data-n="corayon 222" data-t="water rock" data-r="123">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/222.png" alt="" loading="lazy" width="80" height="80" /><div><b>Corayon</b> <small>0222</small> <Types t="water,rock" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:16;--b:41" title="Niveaux 16-41"><i></i>16-41</span> <div class="bs"><span class="bio b-corail">Océans chauds</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span> <i class="ou">ou</i> <span class="cd c-eau">au fond de l'eau</span> <span class="cd c-ouvert">à ciel ouvert</span></div></div>
+<div class="sp"><em class="fo">de Galar</em> <span class="rar r1">Commun</span> <span class="lvb" style="--a:16;--b:41" title="Niveaux 16-41"><i></i>16-41</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-lieu">près de : coraux morts</span> <i class="ou">ou</i> <span class="cd c-eau">au fond de l'eau</span> <span class="cd c-lieu">près de : coraux morts</span></div></div>
+<details><summary>7 autres lieux</summary>
+<div class="sp"><em class="fo">de Galar</em> <span class="rar r1">Commun</span> <span class="lvb" style="--a:16;--b:41" title="Niveaux 16-41"><i></i>16-41</span> <div class="bs"><span class="bio b-corail">Océans chauds</span> <span class="bio b-plage">Plages</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span></div></div>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:19;--b:38" title="Niveaux 19-38"><i></i>19-38</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-eau">au fond de l'eau</span> <span class="cd c-lieu">près de : coraux, blocs de corail</span> <span class="cd c-ouvert">à ciel ouvert</span></div></div>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:15;--b:60" title="Niveaux 15-60"><i></i>15-60</span> <div class="bs"><span class="bio b-corail">Océans chauds</span></div></div>
+<div class="sp"><em class="fo">de Galar</em> <span class="rar r2">Peu commun</span> <span class="lvb" style="--a:16;--b:41" title="Niveaux 16-41"><i></i>16-41</span> <div class="bs"><span class="bio b-nether">Nether : désert</span> <span class="bio b-plage">Plages</span></div></div>
+<div class="sp"><em class="fo">de Galar</em> <span class="rar r2">Peu commun</span> <span class="lvb" style="--a:16;--b:41" title="Niveaux 16-41"><i></i>16-41</span> <div class="bs"><span class="bio b-quartz">Nether : quartz</span></div> <div class="cs"><span class="cd c-lieu">sur : bloc de quartz</span></div></div>
+<div class="sp"><em class="fo">de Galar</em> <span class="rar r2">Peu commun</span> <span class="lvb" style="--a:16;--b:41" title="Niveaux 16-41"><i></i>16-41</span> <div class="bs"><span class="bio b-corail">Océans chauds</span> <span class="bio b-plage">Plages</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span></div></div>
+<div class="sp"><span class="rar r3">Rare</span> <span class="lvb" style="--a:28;--b:45" title="Niveaux 28-45"><i></i>28-45</span> <div class="bs"><span class="bio b-ocean">Océans</span></div></div>
+</details>
+</article>
+<article class="pk ty1-water" data-n="remoraid 223" data-t="water" data-r="12">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/223.png" alt="" loading="lazy" width="80" height="80" /><div><b>Rémoraid</b> <small>0223</small> <Types t="water" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:5;--b:30" title="Niveaux 5-30"><i></i>5-30</span> <div class="bs"><span class="bio b-ocean">Océans</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span> <i class="ou">ou</i> <span class="cd c-eau">dans l'eau</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:5;--b:30" title="Niveaux 5-30"><i></i>5-30</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span> <span class="cd c-y">Y -60 à 13</span> <span class="cd c-lieu">près de : baie d'épaves engloutie</span> <span class="cd c-abri">à couvert</span> <i class="ou">ou</i> <span class="cd c-eau">dans l'eau</span> <span class="cd c-y">Y -60 à 13</span> <span class="cd c-lieu">près de : baie d'épaves engloutie</span> <span class="cd c-abri">à couvert</span></div></div>
+<details><summary>1 autre lieu</summary>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:8;--b:27" title="Niveaux 8-27"><i></i>8-27</span> <div class="bs"><span class="bio b-abysse">Océans profonds</span></div> <div class="cs"><span class="cd c-eau">dans l'eau</span></div></div>
+</details>
+</article>
+<article class="pk ty1-water" data-n="octillery 224" data-t="water" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/224.png" alt="" loading="lazy" width="80" height="80" /><div><b>Octillery</b> <small>0224</small> <Types t="water" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:25;--b:48" title="Niveaux 25-48"><i></i>25-48</span> <div class="bs"><span class="bio b-ocean">Océans</span></div> <div class="cs"><span class="cd c-eau">au fond de l'eau</span> <span class="cd c-ouvert">à ciel ouvert</span> <i class="ou">ou</i> <span class="cd c-peche">à la pêche</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:25;--b:48" title="Niveaux 25-48"><i></i>25-48</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-eau">au fond de l'eau</span> <span class="cd c-y">Y -60 à 13</span> <span class="cd c-lieu">près de : baie d'épaves engloutie</span> <span class="cd c-abri">à couvert</span> <i class="ou">ou</i> <span class="cd c-peche">à la pêche</span> <span class="cd c-y">Y -60 à 13</span> <span class="cd c-lieu">près de : baie d'épaves engloutie</span> <span class="cd c-abri">à couvert</span></div></div>
+</article>
+<article class="pk ty1-ice" data-n="cadoizo 225" data-t="ice flying" data-r="2">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/225.png" alt="" loading="lazy" width="80" height="80" /><div><b>Cadoizo</b> <small>0225</small> <Types t="ice,flying" :size="22" /></div></header>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:11;--b:30" title="Niveaux 11-30"><i></i>11-30</span> <div class="bs"><span class="bio b-mont">Sommets</span></div></div>
+</article>
+<article class="pk ty1-water" data-n="demanta 226" data-t="water flying" data-r="12">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/226.png" alt="" loading="lazy" width="80" height="80" /><div><b>Démanta</b> <small>0226</small> <Types t="water,flying" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:30;--b:49" title="Niveaux 30-49"><i></i>30-49</span> <div class="bs"><span class="bio b-ocean">Océans</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span></div></div>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:30;--b:49" title="Niveaux 30-49"><i></i>30-49</span> <div class="bs"><span class="bio b-ocean">Océans</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span></div></div>
+<details><summary>1 autre lieu</summary>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:33;--b:46" title="Niveaux 33-46"><i></i>33-46</span> <div class="bs"><span class="bio b-corail">Océans chauds</span> <span class="bio b-corail">Océans tièdes</span></div> <div class="cs"><span class="cd c-eau">dans l'eau</span> <span class="cd c-y">au-dessus de Y 48</span></div></div>
+</details>
+</article>
+<article class="pk ty1-steel" data-n="airmure 227" data-t="steel flying" data-r="3">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/227.png" alt="" loading="lazy" width="80" height="80" /><div><b>Airmure</b> <small>0227</small> <Types t="steel,flying" :size="22" /></div></header>
+<div class="sp"><span class="rar r3">Rare</span> <span class="lvb" style="--a:22;--b:47" title="Niveaux 22-47"><i></i>22-47</span> <div class="bs"><span class="bio b-badlands">Badlands</span> <span class="bio b-desert">Déserts</span> <span class="bio b-ciel">Îles du ciel</span></div> <div class="cs"><span class="cd c-jour">de jour</span></div></div>
+</article>
+<article class="pk ty1-dark" data-n="malosse 228" data-t="dark fire" data-r="12">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/228.png" alt="" loading="lazy" width="80" height="80" /><div><b>Malosse</b> <small>0228</small> <Types t="dark,fire" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:11;--b:30" title="Niveaux 11-30"><i></i>11-30</span> <div class="bs"><span class="bio b-nether">Nether : partout</span></div></div>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:8;--b:33" title="Niveaux 8-33"><i></i>8-33</span> <div class="bs"><span class="bio b-partout">Partout</span></div></div>
+</article>
+<article class="pk ty1-dark" data-n="demolosse 229" data-t="dark fire" data-r="12">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/229.png" alt="" loading="lazy" width="80" height="80" /><div><b>Démolosse</b> <small>0229</small> <Types t="dark,fire" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:26;--b:46" title="Niveaux 26-46"><i></i>26-46</span> <div class="bs"><span class="bio b-nether">Nether : partout</span></div></div>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:24;--b:50" title="Niveaux 24-50"><i></i>24-50</span> <div class="bs"><span class="bio b-partout">Partout</span></div></div>
+</article>
+<article class="pk ty1-water" data-n="hyporoi 230" data-t="water dragon" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/230.png" alt="" loading="lazy" width="80" height="80" /><div><b>Hyporoi</b> <small>0230</small> <Types t="water,dragon" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:39;--b:54" title="Niveaux 39-54"><i></i>39-54</span> <div class="bs"><span class="bio b-ocean">Océans</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:39;--b:54" title="Niveaux 39-54"><i></i>39-54</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-peche">à la pêche</span> <span class="cd c-y">Y -60 à 13</span> <span class="cd c-lieu">près de : baie d'épaves engloutie</span> <span class="cd c-abri">à couvert</span> <i class="ou">ou</i> <span class="cd c-eau">dans l'eau</span> <span class="cd c-y">Y -60 à 13</span> <span class="cd c-lieu">près de : baie d'épaves engloutie</span> <span class="cd c-abri">à couvert</span></div></div>
+<details><summary>1 autre lieu</summary>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:40;--b:49" title="Niveaux 40-49"><i></i>40-49</span> <div class="bs"><span class="bio b-corail">Océans chauds</span> <span class="bio b-corail">Océans tièdes</span></div> <div class="cs"><span class="cd c-eau">dans l'eau</span></div></div>
+</details>
+</article>
+<article class="pk ty1-ground" data-n="phanpy 231" data-t="ground" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/231.png" alt="" loading="lazy" width="80" height="80" /><div><b>Phanpy</b> <small>0231</small> <Types t="ground" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:11;--b:30" title="Niveaux 11-30"><i></i>11-30</span> <div class="bs"><span class="bio b-badlands">Badlands</span> <span class="bio b-savane">Savane</span></div></div>
+</article>
+<article class="pk ty1-ground" data-n="donphan 232" data-t="ground" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/232.png" alt="" loading="lazy" width="80" height="80" /><div><b>Donphan</b> <small>0232</small> <Types t="ground" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:27;--b:46" title="Niveaux 27-46"><i></i>27-46</span> <div class="bs"><span class="bio b-badlands">Badlands</span> <span class="bio b-savane">Savane</span></div></div>
+</article>
+<article class="pk ty1-normal" data-n="porygon2 233" data-t="normal" data-r="2">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/233.png" alt="" loading="lazy" width="80" height="80" /><div><b>Porygon2</b> <small>0233</small> <Types t="normal" :size="22" /></div></header>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:35;--b:52" title="Niveaux 35-52"><i></i>35-52</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-lieu">près de : PC</span></div></div>
+</article>
+<article class="pk ty1-normal" data-n="cerfrousse 234" data-t="normal" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/234.png" alt="" loading="lazy" width="80" height="80" /><div><b>Cerfrousse</b> <small>0234</small> <Types t="normal" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:25;--b:44" title="Niveaux 25-44"><i></i>25-44</span> <div class="bs"><span class="bio b-neige">Forêts enneigées</span> <span class="bio b-neige">Taïga enneigée</span> <span class="bio b-neige">Toundra</span></div></div>
+</article>
+<article class="pk ty1-normal" data-n="queulorior 235" data-t="normal" data-r="13">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/235.png" alt="" loading="lazy" width="80" height="80" /><div><b>Queulorior</b> <small>0235</small> <Types t="normal" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:1;--b:25" title="Niveaux 1-25"><i></i>1-25</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-lieu">près de : laine</span> <span class="cd c-abri">à couvert</span></div></div>
+<div class="sp"><span class="rar r3">Rare</span> <span class="lvb" style="--a:1;--b:25" title="Niveaux 1-25"><i></i>1-25</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-village">près de : villages</span></div></div>
+</article>
+<article class="pk ty1-fighting" data-n="debugant 236" data-t="fighting" data-r="2">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/236.png" alt="" loading="lazy" width="80" height="80" /><div><b>Debugant</b> <small>0236</small> <Types t="fighting" :size="22" /></div></header>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:1;--b:21" title="Niveaux 1-21"><i></i>1-21</span> <div class="bs"><span class="bio b-mont">Collines</span></div></div>
+</article>
+<article class="pk ty1-fighting" data-n="kapoera 237" data-t="fighting" data-r="2">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/237.png" alt="" loading="lazy" width="80" height="80" /><div><b>Kapoera</b> <small>0237</small> <Types t="fighting" :size="22" /></div></header>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:20;--b:46" title="Niveaux 20-46"><i></i>20-46</span> <div class="bs"><span class="bio b-mont">Collines</span></div></div>
+</article>
+<article class="pk ty1-ice" data-n="lippouti 238" data-t="ice psychic" data-r="2">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/238.png" alt="" loading="lazy" width="80" height="80" /><div><b>Lippouti</b> <small>0238</small> <Types t="ice,psychic" :size="22" /></div></header>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:9;--b:28" title="Niveaux 9-28"><i></i>9-28</span> <div class="bs"><span class="bio b-glace">Biomes glacés</span></div> <div class="cs"><span class="cd c-village">près de : villages</span></div></div>
+</article>
+<article class="pk ty1-electric" data-n="elekid 239" data-t="electric" data-r="2">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/239.png" alt="" loading="lazy" width="80" height="80" /><div><b>Élekid</b> <small>0239</small> <Types t="electric" :size="22" /></div></header>
+<div class="sp"><span class="rar r2">Peu commun</span> <span class="lvb" style="--a:11;--b:36" title="Niveaux 11-36"><i></i>11-36</span> <div class="bs"><span class="bio b-mont">Collines</span> <span class="bio b-plaine">Plaines</span></div></div>
+</article>
+<article class="pk ty1-fire" data-n="magby 240" data-t="fire" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/240.png" alt="" loading="lazy" width="80" height="80" /><div><b>Magby</b> <small>0240</small> <Types t="fire" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:12;--b:37" title="Niveaux 12-37"><i></i>12-37</span> <div class="bs"><span class="bio b-mont">Collines</span></div> <div class="cs"><span class="cd c-lave">près de : lave, bloc de magma</span></div></div>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:12;--b:37" title="Niveaux 12-37"><i></i>12-37</span> <div class="bs"><span class="bio b-basalt">Nether : basalte</span> <span class="bio b-nether">Nether : friches</span> <span class="bio b-volcan">Zones volcaniques</span></div></div>
+</article>
+<article class="pk ty1-normal" data-n="ecremeuh 241" data-t="normal" data-r="1">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/241.png" alt="" loading="lazy" width="80" height="80" /><div><b>Écrémeuh</b> <small>0241</small> <Types t="normal" :size="22" /></div></header>
+<div class="sp"><span class="rar r1">Commun</span> <span class="lvb" style="--a:27;--b:46" title="Niveaux 27-46"><i></i>27-46</span> <div class="bs"><span class="bio b-champi">Champignonnières</span> <span class="bio b-plaine">Prairies</span></div></div>
+</article>
+<article class="pk ty1-normal" data-n="leuphorie 242" data-t="normal" data-r="3">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/242.png" alt="" loading="lazy" width="80" height="80" /><div><b>Leuphorie</b> <small>0242</small> <Types t="normal" :size="22" /></div></header>
+<div class="sp"><span class="rar r3">Rare</span> <span class="lvb" style="--a:40;--b:54" title="Niveaux 40-54"><i></i>40-54</span> <div class="bs"><span class="bio b-partout">Partout</span></div> <div class="cs"><span class="cd c-village">près de : villages</span></div></div>
+</article>
+<article class="pk ty1-electric" data-n="raikou 243" data-t="electric" data-r="">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/243.png" alt="" loading="lazy" width="80" height="80" /><div><b>Raikou</b> <small>0243</small> <Types t="electric" :size="22" /></div></header>
+<div class="sp no">Monument (rituel) <a href="Legendaires">Légendaires</a></div>
+</article>
+<article class="pk ty1-fire" data-n="entei 244" data-t="fire" data-r="">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/244.png" alt="" loading="lazy" width="80" height="80" /><div><b>Entei</b> <small>0244</small> <Types t="fire" :size="22" /></div></header>
+<div class="sp no">Monument (rituel) <a href="Legendaires">Légendaires</a></div>
+</article>
+<article class="pk ty1-water" data-n="suicune 245" data-t="water" data-r="">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/245.png" alt="" loading="lazy" width="80" height="80" /><div><b>Suicune</b> <small>0245</small> <Types t="water" :size="22" /></div></header>
+<div class="sp no">Monument (rituel) <a href="Legendaires">Légendaires</a></div>
+</article>
+<article class="pk ty1-rock" data-n="embrylex 246" data-t="rock ground" data-r="34">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/246.png" alt="" loading="lazy" width="80" height="80" /><div><b>Embrylex</b> <small>0246</small> <Types t="rock,ground" :size="22" /></div></header>
+<div class="sp"><span class="rar r3">Rare</span> <span class="lvb" style="--a:5;--b:30" title="Niveaux 5-30"><i></i>5-30</span> <div class="bs"><span class="bio b-mont">Montagnes</span></div></div>
+<div class="sp"><span class="rar r4">Ultra-rare</span> <span class="lvb" style="--a:5;--b:30" title="Niveaux 5-30"><i></i>5-30</span> <div class="bs"><span class="bio b-mont">Montagnes</span></div></div>
+</article>
+<article class="pk ty1-rock" data-n="ymphect 247" data-t="rock ground" data-r="34">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/247.png" alt="" loading="lazy" width="80" height="80" /><div><b>Ymphect</b> <small>0247</small> <Types t="rock,ground" :size="22" /></div></header>
+<div class="sp"><span class="rar r3">Rare</span> <span class="lvb" style="--a:30;--b:54" title="Niveaux 30-54"><i></i>30-54</span> <div class="bs"><span class="bio b-mont">Montagnes</span></div></div>
+<div class="sp"><span class="rar r4">Ultra-rare</span> <span class="lvb" style="--a:30;--b:54" title="Niveaux 30-54"><i></i>30-54</span> <div class="bs"><span class="bio b-mont">Montagnes</span></div></div>
+</article>
+<article class="pk ty1-rock" data-n="tyranocif 248" data-t="rock dark" data-r="34">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/248.png" alt="" loading="lazy" width="80" height="80" /><div><b>Tyranocif</b> <small>0248</small> <Types t="rock,dark" :size="22" /></div></header>
+<div class="sp"><span class="rar r3">Rare</span> <span class="lvb" style="--a:55;--b:60" title="Niveaux 55-60"><i></i>55-60</span> <div class="bs"><span class="bio b-mont">Montagnes</span></div></div>
+<div class="sp"><span class="rar r4">Ultra-rare</span> <span class="lvb" style="--a:55;--b:60" title="Niveaux 55-60"><i></i>55-60</span> <div class="bs"><span class="bio b-mont">Montagnes</span></div></div>
+</article>
+<article class="pk ty1-psychic" data-n="lugia 249" data-t="psychic flying" data-r="">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/249.png" alt="" loading="lazy" width="80" height="80" /><div><b>Lugia</b> <small>0249</small> <Types t="psychic,flying" :size="22" /></div></header>
+<div class="sp no">Monument (rituel) <a href="Legendaires">Légendaires</a></div>
+</article>
+<article class="pk ty1-fire" data-n="ho-oh 250" data-t="fire flying" data-r="">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/250.png" alt="" loading="lazy" width="80" height="80" /><div><b>Ho-Oh</b> <small>0250</small> <Types t="fire,flying" :size="22" /></div></header>
+<div class="sp no">Monument (rituel) <a href="Legendaires">Légendaires</a></div>
+</article>
+<article class="pk ty1-psychic" data-n="celebi 251" data-t="psychic grass" data-r="">
+<header><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/251.png" alt="" loading="lazy" width="80" height="80" /><div><b>Celebi</b> <small>0251</small> <Types t="psychic,grass" :size="22" /></div></header>
+<div class="sp no">Monument (rituel) <a href="Legendaires">Légendaires</a></div>
+</article>
+</div>

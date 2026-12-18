@@ -1,6 +1,6 @@
 # Les mods du pack
 
-Le pack **Cobblemon Infinite** (édition longue) rassemble environ **190 mods**. Voici ce que fait chacun de ceux **qui comptent pour le joueur**, groupés par thème. Les décors, les bibliothèques et les mods de performance sont résumés à la fin.
+Environ **190 mods**. Voici ceux qui comptent pour vous : **cliquez sur une carte** pour tout lire.
 
 ## Cobblemon et le cœur du jeu
 
@@ -18,7 +18,7 @@ Le pack **Cobblemon Infinite** (édition longue) rassemble environ **190 mods**.
 <div class="mods">
 <div class="modc"><img src="https://cdn.modrinth.com/data/IqCPvv9e/600db3b36883a057c78a51d47b5fb2055286825c_96.webp" alt="" loading="lazy" /><div><b>Cobblemon Cities & Structures</b><span>Les villes de Kanto, leurs arènes, leurs dialogues et Bourg Palette. Voir <a href="Kanto-et-Arenes">Kanto</a>.</span></div></div>
 <div class="modc"><img src="https://cdn.modrinth.com/data/pPldOOeY/63ca036f8ba5e98b7918bea17b8bb6aa6ef18033.png" alt="" loading="lazy" /><div><b>Cobblemon Pokemon Badges</b><span>Tous les badges d'arène de la série principale, sous forme d'objets.</span></div></div>
-<div class="modc"><img src="https://cdn.modrinth.com/data/eF8kqlHd/b007874f499316a144be46c6f22b7a2cd7aa02ef.png" alt="" loading="lazy" /><div><b>Rad Gyms</b><span>Des arènes à la façon « roguelike », avec des dresseurs à affronter.</span></div></div>
+<div class="modc"><img src="https://cdn.modrinth.com/data/eF8kqlHd/b007874f499316a144be46c6f22b7a2cd7aa02ef.png" alt="" loading="lazy" /><div><b>Rad Gyms</b><span>Des arènes à la façon « roguelike », avec des dresseurs à affronter.</span></div></div>
 <div class="modc"><img src="https://cdn.modrinth.com/data/12e2QV8Q/e49263d6947c1676062fdff6f77b014c0f671014_96.webp" alt="" loading="lazy" /><div><b>Cobblemon Trainer Structures</b><span>Des camps et tours de dresseurs à explorer, avec leurs combats.</span></div></div>
 <div class="modc"><img src="https://cdn.modrinth.com/data/89oGX8ZJ/1a662589f65ac16ee64023894f4762eb55e2a9ed_96.webp" alt="" loading="lazy" /><div><b>Cobblemon Better NPC</b><span>Améliore les PNJ de Cobblemon (dresseurs et habitants).</span></div></div>
 <div class="modc"><img src="https://cdn.modrinth.com/data/ifw9j2BM/e45dc660ea7edc3c05d435f8014a86c252a2e61b_96.webp" alt="" loading="lazy" /><div><b>KantoNPCs</b><span>Des PNJ de Kanto avec dialogues, combats de dresseurs, boutiques, échanges et tuteurs de capacités.</span></div></div>
@@ -81,7 +81,7 @@ Le pack **Cobblemon Infinite** (édition longue) rassemble environ **190 mods**.
 <div class="modc"><img src="https://cdn.modrinth.com/data/tbBs6vYE/123ecc5b0bab4d1c67eb3147dbc88913b118cd33_96.webp" alt="" loading="lazy" /><div><b>Cobblemon: Paleontology</b><span>Le Paléontologue, les <strong>fossiles</strong> et un mini-jeu de fouille.</span></div></div>
 <div class="modc"><img src="https://cdn.modrinth.com/data/XP2jcAo0/f770de201522a55950b47d62ec0c4bef484afa6d_96.webp" alt="" loading="lazy" /><div><b>Cobblemon Pasture Loot</b><span>Vos Pokémon au pâturage rapportent du butin.</span></div></div>
 <div class="modc"><img src="https://cdn.modrinth.com/data/qpe01spE/7aa6cfd294ab0004d2fd7cbe7878ba54025961b9.png" alt="" loading="lazy" /><div><b>Cobblemon: SafePastures</b><span>Protège les Pokémon au pâturage.</span></div></div>
-<div class="modc"><img src="https://cdn.modrinth.com/data/JqMS1LKC/0b290866549c760cba78f54342a318804dd055fc_96.webp" alt="" loading="lazy" /><div><b>Cobblemon Rustling Spots</b><span>Des « points frémissants » dans la nature, où quelque chose se cache.</span></div></div>
+<div class="modc"><img src="https://cdn.modrinth.com/data/JqMS1LKC/0b290866549c760cba78f54342a318804dd055fc_96.webp" alt="" loading="lazy" /><div><b>Cobblemon Rustling Spots</b><span>Des « points frémissants » dans la nature, où quelque chose se cache.</span></div></div>
 <div class="modc"><img src="https://cdn.modrinth.com/data/LPuJjiQz/a9ef7af8ee170f39131c1b3e7b92237fa07adc56.png" alt="" loading="lazy" /><div><b>Cobblemon Spawn Notification</b><span>Vous prévient quand un Pokémon important apparaît.</span></div></div>
 <div class="modc"><img src="https://cdn.modrinth.com/data/LBl4Qguc/1c43abde13c8f411c877a596522438ff3eb79415.png" alt="" loading="lazy" /><div><b>Cobblemon Capture XP</b><span>Votre équipe gagne de l'expérience quand vous capturez un Pokémon sauvage.</span></div></div>
 <div class="modc"><img src="https://cdn.modrinth.com/data/tpTcu2PM/84ca62a8309f2cdc7ddc47b06d2c51897fed0a0d_96.webp" alt="" loading="lazy" /><div><b>Catch Indicator</b><span>Indique si un Pokémon est déjà capturé ou jamais vu.</span></div></div>

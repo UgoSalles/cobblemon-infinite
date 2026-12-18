@@ -1,79 +1,61 @@
 # Élevage, expéditions et fossiles
 
-## Élevage et œufs
+## Élevage
 
-<Feature img="https://cdn.modrinth.com/data/ItmVb4zY/images/1b0d8f428d60b6c77ab44546f88da28f74f65303_350.webp" caption="Un œuf dans un bloc de pâturage (mod Cobbreeding)" title="Des œufs à faire éclore">
+<div class="flow">
+<Tile i="cobblemon:pasture" s="72"><b>Le pâturage</b> Placez-y vos Pokémon</Tile>
+<Tile img="ItmVb4zY/images/1b0d8f428d60b6c77ab44546f88da28f74f65303_350.webp"><b>Un œuf</b> Il apparaît dans le pâturage</Tile>
+<Tile i="/ic/golden_boots.png" s="72"><b>Marchez</b> L'œuf éclot dans votre équipe</Tile>
+</div>
 
-Le mod **Cobbreeding** ajoute l'élevage de Pokémon : vous obtenez des **œufs**, qui éclosent **en marchant** avec eux dans votre équipe. Les quêtes du chapitre « Élevage » suivent le parcours : récupérer un œuf, première éclosion, **10** éclosions (Éleveur), **50** éclosions (Maître éleveur), échanger un Pokémon avec un autre joueur, cuisiner du Poké Bait.
+<div class="climb">
+<div><b>1</b><span>Première éclosion</span></div>
+<div><b>10</b><span>Éleveur</span></div>
+<div class="top"><b>50</b><span>Maître éleveur</span></div>
+</div>
 
-</Feature>
+<Feature icon="cobblemon:pasture" title="Fabriquer un pâturage">
 
-<Feature icon="cobblemon:pasture" title="Le pâturage">
-
-Posez un **bloc de pâturage** et placez-y vos Pokémon : avec **Pasture Loot**, ils rapportent du **butin selon leur type**, et **SafePastures** les protège pendant qu'ils broutent.
-
-Pour le fabriquer : **5 planches** (de n'importe quel bois), **2 blés**, **1 entonnoir** et **1 PC**.
+Vos Pokémon y sont protégés et rapportent du **butin selon leur type**.
 
 <Recipe id="cobblemon:pasture" />
 
 </Feature>
 
-Le groupe d'œuf et la nature peuvent être orientés par les **baies du Poké Bait** ([Capture, appâts et shiny](Capture-Appats-Shiny.md)). Les recettes se consultent en jeu avec **JEI** et dans la **Cobblepedia** ([guides en jeu](Telephone-PokeNav-Guides.md)).
-
 ## Les expéditions
 
-<Feature img="https://cdn.modrinth.com/data/HtRy1shF/images/bea23f7e67bb385ce6966fabd5f6525ec97a636a_350.webp" caption="Les cinq tableaux d'expédition, du cuivre à la nétherite (mod Cobblemon Expeditions)" title="Le Tableau d'Expédition">
+<div class="flow">
+<Tile img="HtRy1shF/images/bea23f7e67bb385ce6966fabd5f6525ec97a636a_350.webp"><b>Un tableau</b> Posez-le, puis clic droit</Tile>
+<Tile img="HtRy1shF/images/1638d53e05f679b9cf364c8fbb45911f625a75f1_350.webp"><b>Une équipe</b> Des types adaptés réduisent les dangers</Tile>
+<Tile i="/ic/clock_00.png" s="72"><b>L'attente</b> Quelques minutes ou quelques heures</Tile>
+<Tile i="minecraft:chest" s="72"><b>Le butin</b> Balls, bonbons, soins, baies, minerais</Tile>
+</div>
 
-Avec **Cobblemon Expeditions**, vous **envoyez des Pokémon en mission** pendant quelques minutes (ou heures). Ils reviennent avec du **butin** : Poké Balls, bonbons d'expérience, soins, baies, minerais…
+<div class="tiles">
+<Tile i="/ic/experience_bottle.png"><b>Montez en rang</b> Plus d'emplacements aux rangs 8 et 18</Tile>
+<Tile i="/ic/potion.png"><b>Fatigue</b> Un Pokémon épuisé ne repart pas</Tile>
+<Tile i="cobblemon:beast_ball"><b>Au sommet</b> Les observations légendaires</Tile>
+</div>
 
-Fabriquez un tableau, posez-le, puis faites un **clic droit** dessus : choisissez une expédition (forêt, rivage, grottes, volcan, plongée, ruines gelées…), les Pokémon à envoyer, et lancez-la.
-
-</Feature>
-
-<Feature img="https://cdn.modrinth.com/data/HtRy1shF/images/1638d53e05f679b9cf364c8fbb45911f625a75f1_350.webp" caption="L'écran du tableau : expéditions, équipe envoyée, chances de succès" title="Préparer une expédition">
-
-- **Réussir :** la chance dépend de la **puissance** de vos Pokémon et de leurs **types** : un type adapté réduit les dangers (le Feu ou l'Eau contre la chaleur, l'Acier contre les éboulements…).
-- Un Pokémon en expédition ne peut pas servir en combat, et un Pokémon épuisé (fatigue) ne peut plus partir.
-- **Progresser :** chaque expédition donne de l'**expérience de rang**. Le rang débloque de nouveaux emplacements (1 au départ, plus aux rangs 8 et 18) et des expéditions plus difficiles, jusqu'aux **observations légendaires**.
-
-</Feature>
-
-### Fabriquer un tableau
-
-Le tableau s'améliore : cuivre, fer, or, diamant, puis nétherite. Chaque palier se fabrique avec le tableau précédent.
+### Les cinq tableaux
 
 <RecipeTabs :groups="{ Cuivre: ['cobblemon_expeditions:copper_expedition_board'], Fer: ['cobblemon_expeditions:iron_expedition_board'], Or: ['cobblemon_expeditions:gold_expedition_board'], Diamant: ['cobblemon_expeditions:diamond_expedition_board'], Nétherite: ['cobblemon_expeditions:netherite_expedition_board'] }" />
 
-## Fossiles et paléontologue
+## Fossiles
 
-<Feature img="https://cdn.modrinth.com/data/tbBs6vYE/images/816a2725eb010f5ea8bc07c036fa912ce0323b49_350.webp" caption="Le Paléontologue à son poste de travail (mod Cobblemon: Paleontology)" title="Le Paléontologue">
+<div class="flow">
+<Tile img="tbBs6vYE/images/816a2725eb010f5ea8bc07c036fa912ce0323b49_350.webp"><b>Paléontologue</b> Il aide à trouver des fossiles rares</Tile>
+<Tile i="cobblemon_paleontologist:lab_table" s="72"><b>Fouiller</b> Pinceaux et burins, en mini-jeu</Tile>
+<Tile i="/ic/dome_fossil.png" s="72"><b>Le fossile</b> À placer dans l'analyseur</Tile>
+<Tile img="MdwFAVRL/images/cf697ecf20efc8aa3c3a5c535ff21b686db39cce_350.webp"><b>La machine</b> Le Pokémon revient à la vie</Tile>
+</div>
 
-*Cobblemon: Paleontology* ajoute un villageois, le **Paléontologue**, qui s'installe dans des laboratoires de recherche et vous aide à obtenir des fossiles rares.
-
-</Feature>
-
-### La table de laboratoire
-
-<Feature icon="cobblemon_paleontologist:lab_table" title="Le poste de fouille">
-
-C'est le poste de travail du Paléontologue, et le vôtre. Elle lance un petit **mini-jeu de fouille** sur une **concrétion** de fossile : on dégage le fossile avec des **pinceaux** et des **burins**.
+### La table et les outils
 
 <Recipe id="cobblemon_paleontologist:lab_table" />
 
-</Feature>
-
-Les outils existent en fer, en diamant et en nétherite : plus le matériau est avancé, plus la fouille est simple.
-
 <RecipeTabs :groups="{ Pinceaux: ['cobblemon_paleontologist:iron_brush', 'cobblemon_paleontologist:diamond_brush', 'cobblemon_paleontologist:netherite_brush'], Burins: ['cobblemon_paleontologist:iron_chisel', 'cobblemon_paleontologist:diamond_chisel', 'cobblemon_paleontologist:netherite_chisel'] }" />
 
-### Faire revivre un fossile
-
-Il faut **trois blocs** de **Cobblemon**, qui forment ensemble la machine de résurrection : l'**analyseur de fossiles**, le **moniteur de données** et le **réservoir de restauration**. Les fossiles se placent dans l'analyseur ; la machine fait ensuite revenir le Pokémon.
+### La machine, en trois blocs
 
 <RecipeTabs :groups="{ 'Analyseur de fossiles': ['cobblemon:fossil_analyzer'], 'Moniteur de données': ['cobblemon:monitor'], 'Réservoir de restauration': ['cobblemon:restoration_tank'] }" />
-
-Une quête liée se trouve dans le chapitre « Explorateur ».
-
-## Le tuteur de capacités
-
-Voir [Objets, CT et boutiques](Objets-CT-Boutiques.md#le-tuteur-de-capacites).

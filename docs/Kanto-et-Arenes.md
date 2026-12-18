@@ -1,91 +1,68 @@
 # Kanto et arènes
 
-Le fil rouge du pack : parcourir Kanto, battre les **8 champions d'arène**, puis le **Conseil des 4** et le **Champion** à la Ligue du Plateau Indigo. Les villes, arènes et dialogues viennent de **Cobblemon Cities & Structures** ; les badges de **Cobblemon Pokemon Badges** ; la limite de niveau de **Cobblemon Level Cap**.
+<div class="flow small">
+<Tile i="/ic/filled_map.png"><b>Prendre la carte</b> Au Guide du Pokécentre</Tile>
+<Tile i="cobblemonpokemonbadges:boulder_badge"><b>Battre le champion</b> Dans l'ordre, sinon il vous renvoie</Tile>
+<Tile i="/ic/rare_candy.png"><b>Monter de niveau</b> Le plafond augmente</Tile>
+<Tile i="cobblemon:master_ball"><b>La Ligue</b> Après les 8 badges</Tile>
+</div>
+
+## La route des arènes
+
+<div class="gyms">
+<Gym n="1" face="brock" img="IqCPvv9e/images/403687ee1a7c3b600d552ce8814362b7b6e30d3c_350.webp" type="rock,ground" weak="water,grass,fighting" badge="boulder_badge" lv="25"><b>Pierre</b> Argenta</Gym>
+<Gym n="2" face="misty" img="IqCPvv9e/images/39348af47d234f6409bd7780cfec423cddceb2a9_350.webp" type="water" weak="electric,grass" badge="cascade_badge" lv="35"><b>Ondine</b> Azuria</Gym>
+<Gym n="3" face="lt_surge" img="IqCPvv9e/images/e1af4cd0b543250527ca77da22e49a0e4b9b1898_350.webp" type="electric" weak="ground" badge="thunder_badge" lv="45"><b>Major Bob</b> Carmin sur Mer</Gym>
+<Gym n="4" face="erika" img="IqCPvv9e/images/855de39e2e86041c6ea238e39e5c454e5c8b1adb_350.webp" type="grass" weak="fire,ice,flying,poison,bug" badge="rainbow_badge" lv="55"><b>Erika</b> Céladopole</Gym>
+<Gym n="5" face="koga" img="IqCPvv9e/images/b53faac4d3932c18249ccf9f9c68085dd771932f_350.webp" type="poison" weak="ground,psychic" badge="soul_badge" lv="65"><b>Koga</b> Parmanie</Gym>
+<Gym n="6" face="sabrina" img="IqCPvv9e/images/228c493ef9e5ef6fc6cd1d13f849fd88cfb8d037_350.webp" type="psychic" weak="bug,ghost,dark" badge="marsh_badge" lv="75"><b>Morgane</b> Safrania</Gym>
+<Gym n="7" face="blaine" img="IqCPvv9e/images/f063bafd5444f1eed82fe83812e04d0bed96d13b_350.webp" type="fire" weak="water,ground,rock" badge="volcano_badge" lv="75"><b>Auguste</b> Cramois'Île</Gym>
+<Gym n="8" face="clair" img="IqCPvv9e/images/13007b9f929629b5968dc89dae114c24768b9368_350.webp" type="dragon" weak="ice,dragon,fairy" badge="earth_badge" lv="85"><b>Clair</b> Jadielle</Gym>
+</div>
 
 ## Niveau maximum
 
-Le **niveau maximum** limite vos Pokémon :
-- ils **ne gagnent plus d'expérience** au-delà ;
-- un Pokémon qui dépasse la limite **ne peut ni combattre ni rejoindre l'équipe** ;
-- vous pouvez **capturer** un Pokémon plus fort : il va dans le PC et deviendra utilisable quand votre niveau maximum aura monté.
+<LevelCap />
 
-Il monte à chaque champion battu, et **les champions se battent dans l'ordre** : si vous en sautez un, il vous renvoie.
-
-| Étape | Niveau maximum après |
-|---|---|
-| Au départ | 15 |
-| Pierre (Argenta) | 25 |
-| Ondine (Azuria) | 35 |
-| Major Bob (Carmin sur Mer) | 45 |
-| Erika (Céladopole) | 55 |
-| Koga (Parmanie) | 65 |
-| Morgane (Safrania) | 75 |
-| Auguste (Cramois'Île) | 75 |
-| Clair (Jadielle) — 8ᵉ badge | 85 |
-| Champion de la Ligue (Régis) | **100** (plus aucune limite) |
-
-> Le niveau des équipes des champions est celui de votre niveau maximum du moment (15, 25, 35, 45, 55, 65, 75, 75), puis 85 pour Clair, le Conseil des 4 et le Champion.
-
-## La route des arènes (dans l'ordre)
-
-Le chapitre « Kanto : le grand voyage » est une route linéaire. La carte de Jadielle vient de Daisy à Bourg Palette ; chaque carte suivante se prend auprès du **Guide du Pokécentre** de la ville précédente (option « Gym » pour des conseils). Seule la carte du Plateau Indigo est une récompense de quête.
-
-| # | Ville | Champion | Spécialité | Conseil de type |
-|---|---|---|---|---|
-| 1 | Argenta (Pewter) | Pierre (Brock) | Roche (et Sol) | Eau, Plante, Combat |
-| 2 | Azuria (Cerulean) | Ondine (Misty) | Eau | Électrik, Plante |
-| 3 | Carmin sur Mer (Vermilion) | Major Bob (Lt. Surge) | Électrik | Sol |
-| 4 | Céladopole (Celadon) | Erika | Plante | Feu, Glace, Vol, Poison, Insecte |
-| 5 | Parmanie (Fuchsia) | Koga | Poison | Sol, Psy |
-| 6 | Safrania (Saffron) | Morgane (Sabrina) | Psy | Insecte, Spectre, Ténèbres |
-| 7 | Cramois'Île (Cinnabar) | Auguste (Blaine) | Feu | Eau, Sol, Roche |
-| 8 | Jadielle (Viridian) | Clair | Dragon | Glace, Dragon, Fée |
-
-Chaque victoire donne le **badge** de la ville et du butin (bonbons d'expérience, Balls, soins).
-
-<div class="balls">
-<Item id="cobblemonpokemonbadges:boulder_badge" label="Badge Roche · Pierre" :size="34" />
-<Item id="cobblemonpokemonbadges:cascade_badge" label="Badge Cascade · Ondine" :size="34" />
-<Item id="cobblemonpokemonbadges:thunder_badge" label="Badge Foudre · Major Bob" :size="34" />
-<Item id="cobblemonpokemonbadges:rainbow_badge" label="Badge Prisme · Erika" :size="34" />
-<Item id="cobblemonpokemonbadges:soul_badge" label="Badge Âme · Koga" :size="34" />
-<Item id="cobblemonpokemonbadges:marsh_badge" label="Badge Marais · Morgane" :size="34" />
-<Item id="cobblemonpokemonbadges:volcano_badge" label="Badge Volcan · Auguste" :size="34" />
-<Item id="cobblemonpokemonbadges:earth_badge" label="Badge Terre · Clair" :size="34" />
-</div>
-
-### Dans les villes
-
-<div class="shots">
-<figure><img src="https://cdn.modrinth.com/data/IqCPvv9e/images/18a97b6e2c452db295667d2d31f5f10cc9c8b483_350.webp" alt="Bourg Palette, le point de départ" loading="lazy" /><figcaption>Bourg Palette, le point de départ</figcaption></figure>
-<figure><img src="https://cdn.modrinth.com/data/IqCPvv9e/images/e1a47a1ef7fb74f1893e75b0616742db72f8a71a_350.webp" alt="Le Pokécentre : soins et PC" loading="lazy" /><figcaption>Le Pokécentre : soins et PC</figcaption></figure>
-<figure><img src="https://cdn.modrinth.com/data/IqCPvv9e/images/28d553fdd62b54ab920fdd53e030ebb4b2f178af_350.webp" alt="Le Pokémart" loading="lazy" /><figcaption>Le Pokémart</figcaption></figure>
-<figure><img src="https://cdn.modrinth.com/data/ifw9j2BM/images/1e69e42af643e2bc666d62586faebe75f9f13799_350.webp" alt="Votre rival, sur la route" loading="lazy" /><figcaption>Votre rival, sur la route</figcaption></figure>
+<div class="tiles">
+<Tile i="/ic/experience_bottle.png"><b>Au plafond</b> Plus d'expérience gagnée</Tile>
+<Tile i="cobblemon:pc"><b>Capture trop forte</b> Elle attend dans le PC</Tile>
+<Tile i="cobblemonpokemonbadges:boulder_badge"><b>Champions</b> À votre niveau maximum du moment</Tile>
 </div>
 
 ## La Ligue du Plateau Indigo
 
-Après les 8 badges, le **Plateau Indigo** s'ouvre (pas de Guide là-bas : la carte est une récompense de quête). Équipes au **niveau 85**.
+<div class="gyms lig">
+<Gym n="1" face="lorelei" img="IqCPvv9e/images/998e2db4829c6ef0307187bf09b5d816d7886513_350.webp" type="ice,water"><b>Olga</b> Conseil des 4</Gym>
+<Gym n="2" face="bruno" img="IqCPvv9e/images/71922eac25dcf37e508d3bb1055479626972480a_350.webp" type="fighting,rock"><b>Aldo</b> Conseil des 4</Gym>
+<Gym n="3" face="agatha" img="IqCPvv9e/images/c7298cac75e9223c5b94715e251338244743fb75_350.webp" type="ghost,poison"><b>Agatha</b> Conseil des 4</Gym>
+<Gym n="4" face="lance" img="IqCPvv9e/images/998e2db4829c6ef0307187bf09b5d816d7886513_350.webp" type="dragon" pos="50% 20%"><b>Peter</b> Conseil des 4</Gym>
+</div>
 
-| Salle | Membre | Type |
-|---|---|---|
-| 1 | Olga (Lorelei) | Glace (et Eau) |
-| 2 | Aldo (Bruno) | Combat (et Roche) |
-| 3 | Agatha | Spectre (et Poison) |
-| 4 | Peter (Lance) | Dragon |
-| Champion | Régis (Gary) | Équipe variée |
+<div class="tiles">
+<Tile i="cobblemon:master_ball"><b>Champion : Régis</b> Équipe variée, niveau 85</Tile>
+<Tile i="/ic/potion.png"><b>Soignez-vous avant</b> Les salles s'enchaînent</Tile>
+<Tile i="/ic/filled_map.png"><b>La carte</b> Récompense de quête</Tile>
+<Tile i="/ic/ability_patch.png"><b>À gagner</b> Niveau 100, Super Bonbons, Patch Capacité, Rappels max</Tile>
+</div>
 
-Battre le Champion fait passer le niveau maximum à **100**, avec des Super Bonbons, des bonbons d'expérience XL, un Patch Capacité et des Rappels max en récompense. **Soignez-vous avant d'entrer** : les salles s'enchaînent.
+## Aventures annexes
 
-## Aventures annexes (facultatives)
+Facultatives, avec du butin. Chacune se débloque après le champion de la ville.
 
-Le chapitre « Kanto : aventures annexes » ne change pas votre niveau maximum mais donne du butin. Deux lignes indépendantes, chacune à faire dans l'ordre :
+### Team Rocket
 
-- **Team Rocket** : Archer à Argenta, la grotte d'Azuria (Ariane et Archer), Giovanni, le Casino de Céladopole, la Sylphe SARL (Ariane et Archer, puis Giovanni).
-- **Rivaux** : Régis à Azuria, Brendan à Carmin sur Mer puis Parmanie, Régis à la Sylphe SARL, May à Cramois'Île.
+<div class="path"><span>Argenta</span><span>Grotte d'Azuria</span><span>Giovanni</span><span>Casino de Céladopole</span><span>Sylphe SARL</span></div>
 
-Chaque quête se débloque après la victoire sur le champion de la ville correspondante.
+### Rivaux
 
-## Et après ?
+<div class="path"><span>Régis · Azuria</span><span>Brendan · Carmin sur Mer</span><span>Brendan · Parmanie</span><span>Régis · Sylphe SARL</span><span>May · Cramois'Île</span></div>
 
-[Légendaires](Legendaires.md) · [Tour de combat et raids](Combat-Formes-Raids.md) · [Minerais et armures](Minerais-et-Armures.md) pour affronter les donjons avec le bon équipement.
+## Dans les villes
+
+<div class="shots">
+<figure><img src="https://cdn.modrinth.com/data/IqCPvv9e/images/e1a47a1ef7fb74f1893e75b0616742db72f8a71a_350.webp" alt="Pokécentre" loading="lazy" /><figcaption>Pokécentre : soins et PC</figcaption></figure>
+<figure><img src="https://cdn.modrinth.com/data/IqCPvv9e/images/28d553fdd62b54ab920fdd53e030ebb4b2f178af_350.webp" alt="Pokémart" loading="lazy" /><figcaption>Pokémart</figcaption></figure>
+<figure><img src="https://cdn.modrinth.com/data/IqCPvv9e/images/c9a3da9f935ab72dde2ed75e0cace1b34a7a5df3_350.webp" alt="Casino" loading="lazy" /><figcaption>Casino de Céladopole</figcaption></figure>
+<figure><img src="https://cdn.modrinth.com/data/ifw9j2BM/images/1e69e42af643e2bc666d62586faebe75f9f13799_350.webp" alt="Rival" loading="lazy" /><figcaption>Votre rival</figcaption></figure>
+</div>

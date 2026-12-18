@@ -1,41 +1,46 @@
 # Donjons et difficulté
 
-Le monde est rempli de donjons, de ruines, de forteresses et de châteaux (une trentaine de mods de structures). La plupart sont habités par des **monstres**. Le mod **Dungeon Difficulty** donne à chaque structure un **palier de difficulté** : plus le palier est haut, plus les monstres sont durs et plus le butin est bon.
-
-Pour les affronter, le pack ajoute des armures et des armes bien plus puissantes que la nétherite : voir [Minerais et armures](Minerais-et-Armures.md).
+Plus le palier est haut, plus les monstres sont durs et plus le butin est bon.
 
 ## Les paliers
 
-| Palier | Où | Exemples |
-|---|---|---|
-| **1** (147 structures) | Monde normal | Donjons et mines classiques (YUNG's Better Dungeons, Better Mineshafts), petits campements et cabanes (Explorify, Structory, Nova Structures), ruines simples (Philip's Ruins), repaires de la grotte (Cobblemon Extra Structures), huttes de sorcière |
-| **2** (106 structures) | Monde normal | Châteaux et forts d'ATi Structures, structures de When Dungeons Arise (monastère, colisée, mines hantées, galères), temples du désert et de la jungle de YUNG, navires de pirates (Seven Seas) |
-| **3** (38 structures) | Monde normal | Forteresses d'ATi (Castillo, Dark Keep), forts et palais de When Dungeons Arise (Shiraz, Typhon, Illager Fort, Plague Asylum, Keep Kayra), **forteresses** (Strongholds), **monuments océaniques**, **manoirs**, cités antiques et grandes ruines, temple de Snowpoint |
-| **4** (53 structures) | **Nether** | Forteresses du Nether (YUNG's Better Nether Fortresses), tours, châteaux et laboratoires d'Incendium, constructions médiévales du Nether, structures de Repurposed Structures et Nova Structures |
-| **5** (14 structures) | **End** | Ruines, épaves, avant-postes et pyramides de l'End, phares et navires, maisons et sanctuaires de Medieval Buildings (End) |
-| **6** (4 structures) | **End** | Les plus dures : **cités de l'End** (Enderscape), château et pyramide de Medieval Buildings (End), château de Nova Structures |
+<div class="tiers">
+<Tier n="1" dim="over" img="HSfsxuTo/images/8eedce58b5f48085e0cb091ad5358b56d9b698bf.jpeg" gear="minecraft:iron_sword,/ic/iron_chestplate.png"><b>Campements et mines</b> Petits donjons, cabanes, ruines, huttes de sorcière</Tier>
+<Tier n="2" dim="over" img="bii8qPSt/images/c3d7674ac7258f31c72fefe7dfc4ee7a18a56c3b_350.webp" gear="/ic/diamond_sword.png,/ic/diamond_chestplate.png"><b>Châteaux et temples</b> Colisée, monastère, temples, navires de pirates</Tier>
+<Tier n="3" dim="over" img="bii8qPSt/images/569409aee22a86457384775ba56c03cf8ccb289f_350.webp" gear="/ic/netherite_sword.png,minecraft:netherite_chestplate"><b>Forteresses</b> Manoirs, monuments océaniques, cités antiques</Tier>
+<Tier n="4" dim="nether" img="9zKI9xOD/images/19a11f11e902958b133603c7799f96238142446a_350.webp" gear="immersiveores:vibranium_sword,immersiveores:vibranium_chestplate"><b>Le Nether</b> Forteresses, tours, châteaux, laboratoires</Tier>
+<Tier n="5" dim="end" img="bq6nqeOx/images/483b1565fb2ad47cfd97ff34ee520c027526b796.jpeg" gear="immersiveores:vulpus_sword,immersiveores:vulpus_chestplate"><b>L'End</b> Navires, phares, avant-postes, sanctuaires</Tier>
+<Tier n="6" dim="end" img="bq6nqeOx/images/d725b3abc1b99c694c0cd217afc5556d42bd7862.jpeg" gear="immersiveores:enderium_sword,immersiveores:enderium_chestplate"><b>Les plus durs</b> Cités de l'End, château et pyramide</Tier>
+</div>
 
-En dehors des structures, le monde garde une difficulté « aventure » plus douce : biomes désert, glacés, enneigés ou jungle (palier 1), Nether (palier 3 de base), End (palier 4 de base) ; la zone de l'End autour des îles est « héroïque » (palier 5). Le Wither et l'Ender Dragon sont aussi renforcés (palier 3 et 4).
+## Ce qu'un palier ajoute
 
-## Ce que fait un palier
+<div class="nums">
+<div><b>+20 %</b><span>dégâts</span></div>
+<div><b>+25 %</b><span>points de vie</span></div>
+<div><b>+1</b><span>armure</span></div>
+<div><b>↑</b><span>butin amélioré</span></div>
+</div>
 
-Les réglages du serveur :
+<p class="note">Valeurs approximatives, par palier, pour les monstres.</p>
 
-- Les monstres reçoivent des bonus par palier : environ **+20 % de dégâts, +1 d'armure, +25 % de points de vie** (valeurs de base du mod, cumulées selon le palier).
-- Les **générateurs de monstres** (spawners) sont plus nombreux et plus rapides, mais les monstres de donjon ne donnent pas d'expérience en plus.
-- Le **butin** est mis à l'échelle : les armures et armes trouvées dans les coffres de donjon sont améliorées (bonus d'armure et de dégâts).
-- La difficulté **ne dépend pas du nombre de joueurs** : un donjon est aussi dur à un qu'à dix. À plusieurs, c'est donc beaucoup plus simple : le pack est fait pour être joué ensemble.
-- Une **annonce** s'affiche en entrant dans une structure pour vous prévenir du palier.
+## Bons réflexes
 
-## Conseils
+<div class="tiles">
+<Tile i="/ic/bell.png"><b>Une annonce s'affiche</b> Elle donne le palier à l'entrée</Tile>
+<Tile i="/ic/cheer_attack.png"><b>Venez à plusieurs</b> La difficulté ne change pas</Tile>
+<Tile i="minecraft:chest"><b>Coffres personnels</b> Chacun a son propre butin</Tile>
+<Tile i="/ic/potion.png"><b>Soins et nourriture</b> Pour vous et vos Pokémon</Tile>
+<Tile i="/ic/warp_stone.png" h="Confort-et-Voyage"><b>Waystones</b> Les gros donjons sont rares</Tile>
+<Tile i="immersiveores:vibranium_chestplate" h="Minerais-et-Armures"><b>Mieux s'équiper</b> Vibranium, Vulpus, Enderium</Tile>
+</div>
 
-1. **Palier 1 et 2** : l'équipement en fer ou en diamant et un sac à dos bien garni suffisent. Emportez de la nourriture et des soins pour les Pokémon aussi.
-2. **Palier 3** : visez au minimum une armure en nétherite enchantée. Les forteresses et monuments sont de vrais défis.
-3. **Nether (palier 4)** : une armure en **Vibranium** change tout. Voir la [forge des armures](Minerais-et-Armures.md#forger-l-armure).
-4. **End (paliers 5 et 6)** : prévoyez le Vulpus ; l'Enderium se mine dans l'End même.
-5. **Les coffres sont personnels** : avec **Lootr**, chaque joueur a son propre contenu dans les coffres de structures. Vous pouvez donc tous piller le même donjon.
-6. Les gros donjons sont rares : attendez-vous à marcher, la **carte** et les **Waystones** aident ([Confort et voyage](Confort-et-Voyage.md)).
+## Hors des structures
 
-## Et les Pokémon ?
+<div class="scale">
+<div class="dim-over"><Icon id="/bio/grass_block_side.png" :size="44" /><b>Monde normal</b><span>Désert, neige et jungle : palier 1</span></div>
+<div class="dim-nether"><Icon id="/bio/netherrack.png" :size="44" /><b>Nether</b><span>Palier 3</span></div>
+<div class="dim-end"><Icon id="/bio/end_stone.png" :size="44" /><b>End</b><span>Palier 4, puis 5 autour des îles</span></div>
+</div>
 
-Des Pokémon peuvent apparaître près de certaines structures (villages, ruines, temples). Le tableau de chaque espèce, page [Pokémon](Pokemon.md), indique « près de : villages / donjons / structures » quand c'est le cas.
+Le Wither et l'Ender Dragon sont aussi renforcés (paliers 3 et 4).

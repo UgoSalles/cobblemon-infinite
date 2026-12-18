@@ -5,7 +5,7 @@ import data from './recipes.json'
 
 const props = defineProps<{ id: string; size?: number }>()
 const size = computed(() => props.size || 40)
-const it = computed<any>(() => (data.items as any)[props.id] || {})
+const it = computed<any>(() => props.id === 'minecraft:chest' ? { f: 'img/ic/chest.png', n: 'Coffre' } : props.id[0] === "/" ? { f: "img" + props.id } : (data.items as any)[props.id] || {})
 const url = (p: string) => withBase('/' + p)
 const m = computed<any>(() => it.value.m)
 const mat = (a: number[]) => `matrix(${a[5]} ${a[6]} ${a[7]} ${a[8]} ${a[9]} ${a[10]})`
