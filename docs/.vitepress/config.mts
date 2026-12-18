@@ -118,8 +118,8 @@ export default defineConfig({
         "link": "/Objets-CT-Boutiques"
       },
       {
-        "text": "Cartes, arcade et cuisine",
-        "link": "/Cartes-Arcade-Cuisine"
+        "text": "Cartes et cuisine",
+        "link": "/Cartes-et-Cuisine"
       },
       {
         "text": "Téléphone, PokéNav, guides",
@@ -132,12 +132,8 @@ export default defineConfig({
     ]
   },
   {
-    "text": "Serveur",
+    "text": "Le pack",
     "items": [
-      {
-        "text": "Serveur et règles",
-        "link": "/Serveur-et-Regles"
-      },
       {
         "text": "Les mods du pack",
         "link": "/Les-mods"

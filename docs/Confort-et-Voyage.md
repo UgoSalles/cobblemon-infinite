@@ -14,7 +14,6 @@ Les waypoints des Waystones ne sont **pas** recréés automatiquement sur la car
 ## Cartes : Xaero
 
 - **Xaero's Minimap** (en jeu, en haut à droite) et **Xaero's World Map** (carte complète) : waypoints, zones explorées. La minimap ne montre que les Pokémon, avec les icônes du pack **E19**.
-- La **carte web du serveur** (BlueMap) est accessible aux joueurs si l'administrateur l'ouvre ([Serveur et règles](Serveur-et-Regles.md)).
 
 ## Ranger et ne rien perdre
 
@@ -50,7 +49,7 @@ Les **marteaux, excavatrices et paxels** d'[Immersive Ores](Minerais-et-Armures.
 
 ## Cuisine et nourriture
 
-Voir [Cartes, arcade et cuisine](Cartes-Arcade-Cuisine.md).
+Voir [Cartes et cuisine](Cartes-et-Cuisine.md).
 
 ## Écran Accessories
 

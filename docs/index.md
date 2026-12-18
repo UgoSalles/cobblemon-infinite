@@ -62,10 +62,9 @@ Le **livre de quêtes** (bouton en haut à gauche de l'inventaire) vous guide pa
 | Méga-évolution, Tour de combat, raids | [Combat, formes et raids](Combat-Formes-Raids.md) |
 | Attirer un Pokémon précis, chasser un shiny | [Capture, appâts et shiny](Capture-Appats-Shiny.md) |
 | Élevage, expéditions, fossiles | [Élevage, expéditions et fossiles](Elevage-Expeditions-Fossiles.md) |
-| Boutiques, CT, objets, cartes, arcade, cuisine | [Objets, CT et boutiques](Objets-CT-Boutiques.md) · [Cartes, arcade et cuisine](Cartes-Arcade-Cuisine.md) |
+| Boutiques, CT, objets, cartes, cuisine | [Objets, CT et boutiques](Objets-CT-Boutiques.md) · [Cartes et cuisine](Cartes-et-Cuisine.md) |
 | Téléphone, PokéNav, Cobblepedia, JEI | [Téléphone, PokéNav et guides](Telephone-PokeNav-Guides.md) |
 | Voyager, ranger, ne rien perdre | [Confort et voyage](Confort-et-Voyage.md) |
-| Règles du serveur, protections, claims | [Serveur et règles](Serveur-et-Regles.md) |
 | Où trouver un Pokémon (1025 espèces, noms français) | [Pokémon](Pokemon.md) |
 | La liste de tous les mods | [Les mods du pack](Les-mods.md) |
 | Un problème, une question fréquente | [Aide et FAQ](Aide-et-FAQ.md) |

@@ -12,6 +12,8 @@ Le mod **Cobbreeding** ajoute l'élevage de Pokémon : vous obtenez des **œufs*
 
 Posez un **bloc de pâturage** et placez-y vos Pokémon : avec **Pasture Loot**, ils rapportent du **butin selon leur type**, et **SafePastures** les protège pendant qu'ils broutent.
 
+Pour le fabriquer : **5 planches** (de n'importe quel bois), **2 blés**, **1 entonnoir** et **1 PC**.
+
 <Recipe id="cobblemon:pasture" />
 
 </Feature>
@@ -50,24 +52,25 @@ Le tableau s'améliore : cuivre, fer, or, diamant, puis nétherite. Chaque palie
 
 </Feature>
 
-<Feature icon="cobblemon_paleontologist:lab_table" title="La table de laboratoire">
+### La table de laboratoire
 
-C'est le poste de travail du Paléontologue, et le vôtre. Elle lance un petit **mini-jeu de fouille** sur une **concrétion** de fossile, avec des **pinceaux** et des **burins** (fer, diamant, nétherite).
+<Feature icon="cobblemon_paleontologist:lab_table" title="Le poste de fouille">
+
+C'est le poste de travail du Paléontologue, et le vôtre. Elle lance un petit **mini-jeu de fouille** sur une **concrétion** de fossile : on dégage le fossile avec des **pinceaux** et des **burins**.
 
 <Recipe id="cobblemon_paleontologist:lab_table" />
 
 </Feature>
 
+Les outils existent en fer, en diamant et en nétherite : plus le matériau est avancé, plus la fouille est simple.
+
 <RecipeTabs :groups="{ Pinceaux: ['cobblemon_paleontologist:iron_brush', 'cobblemon_paleontologist:diamond_brush', 'cobblemon_paleontologist:netherite_brush'], Burins: ['cobblemon_paleontologist:iron_chisel', 'cobblemon_paleontologist:diamond_chisel', 'cobblemon_paleontologist:netherite_chisel'] }" />
 
 ### Faire revivre un fossile
 
-Il faut deux machines de **Cobblemon** : l'**analyseur de fossiles**, puis le **réservoir de restauration**.
+Il faut **trois blocs** de **Cobblemon**, qui forment ensemble la machine de résurrection : l'**analyseur de fossiles**, le **moniteur de données** et le **réservoir de restauration**. Les fossiles se placent dans l'analyseur ; la machine fait ensuite revenir le Pokémon.
 
-<div class="rtabs-grid">
-<Recipe id="cobblemon:fossil_analyzer" />
-<Recipe id="cobblemon:restoration_tank" />
-</div>
+<RecipeTabs :groups="{ 'Analyseur de fossiles': ['cobblemon:fossil_analyzer'], 'Moniteur de données': ['cobblemon:monitor'], 'Réservoir de restauration': ['cobblemon:restoration_tank'] }" />
 
 Une quête liée se trouve dans le chapitre « Explorateur ».
 

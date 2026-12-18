@@ -24,7 +24,7 @@ Les réglages du serveur :
 - Les monstres reçoivent des bonus par palier : environ **+20 % de dégâts, +1 d'armure, +25 % de points de vie** (valeurs de base du mod, cumulées selon le palier).
 - Les **générateurs de monstres** (spawners) sont plus nombreux et plus rapides, mais les monstres de donjon ne donnent pas d'expérience en plus.
 - Le **butin** est mis à l'échelle : les armures et armes trouvées dans les coffres de donjon sont améliorées (bonus d'armure et de dégâts).
-- La difficulté monte aussi avec le **nombre de joueurs** présents (plafonné) : jouer à plusieurs rend les donjons plus durs.
+- La difficulté **ne dépend pas du nombre de joueurs** : un donjon est aussi dur à un qu'à dix. À plusieurs, c'est donc beaucoup plus simple : le pack est fait pour être joué ensemble.
 - Une **annonce** s'affiche en entrant dans une structure pour vous prévenir du palier.
 
 ## Conseils

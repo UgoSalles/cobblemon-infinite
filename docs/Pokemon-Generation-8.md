@@ -1,6 +1,6 @@
 # Pokémon de Galar (génération 8)
 
-Où et quand trouver chaque Pokémon à l'état sauvage. Les noms sont en français. Voir [Pokémon : mode d'emploi](Pokemon.md) pour la lecture des tableaux.
+Voir [Pokémon : mode d'emploi](Pokemon.md) pour la lecture des tableaux.
 
 | | N° | Pokémon | Où | Quand et comment | Rareté | Niveaux |
 |---|---:|---|---|---|---|---|

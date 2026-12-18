@@ -1,16 +1,8 @@
 # Combat, formes et raids
 
-## Dresseurs et combats
-
-- Les **dresseurs PNJ** se trouvent dans les villages, les arènes, les structures de dresseurs (*Cobblemon Trainer Structures*) et auprès des PNJ améliorés (*Cobblemon Better NPC*, *KantoNPCs*, *Cobblemon NPC Extensions*, *Easy NPC*). Les battre rapporte de l'argent (PokéDollars) et compte pour les quêtes « Dresseur ».
-- Les **combats rapides** contre des Pokémon sauvages donnent aussi des PokéDollars.
-- Le mod **Cobblemon Effectiveness** affiche l'efficacité des types pendant les combats ; **Cobblemon Catch Rate Display** et **Catch Indicator** vous renseignent sur la capture (voir [Capture, appâts et shiny](Capture-Appats-Shiny.md)).
-- Les **Pokémon sauvages ne sont pas agressifs** dans ce pack (*Fight or Flight*) : ils ne vous attaquent pas sans provocation, et rater une capture ne compte pas comme une provocation. Vos propres Pokémon vous défendent si on vous attaque.
-- Votre [niveau maximum](Kanto-et-Arenes.md#niveau-maximum) limite les Pokémon utilisables.
-
 ## Les formes : Méga, Z, Téra, Dynamax
 
-Le mod **Cobblemon: Mega Showdown** (avec **Mega Showdown Item Pack** et **Navas ZA Megas**) ajoute les mécaniques de forme. Le chapitre « **Pouvoirs** » du livre de quêtes vous les ouvre une à une :
+Le mod **Cobblemon: Mega Showdown** (avec **Mega Showdown Item Pack** et **Navas ZA Megas**) ajoute les mécaniques de forme. Le livre de quêtes vous les donne, une à une, dans le chapitre « **Pouvoirs** » ; le chapitre « **Mega Showdown** » explique ensuite comment chaque forme fonctionne et où trouver le reste :
 
 | Objet | Comment l'obtenir (quête) |
 |---|---|
@@ -19,7 +11,7 @@ Le mod **Cobblemon: Mega Showdown** (avec **Mega Showdown Item Pack** et **Navas
 | **Orbe Téra** + des éclats Téra au choix | Battre **30** dresseurs |
 | **Bande Dynamax** + bonbons Dynamax | Battre **40** dresseurs |
 
-Ensuite, des quêtes vous demandent de **Méga-évoluer**, d'utiliser une capacité Z, de **Téracristalliser** et de **Dynamaxer** un Pokémon en combat.
+Ensuite, des quêtes vous demandent de **Méga-évoluer**, de **Téracristalliser** et de **Dynamaxer** un Pokémon en combat.
 
 **Autres sources de Méga-gemmes**  :
 - **Pierre brute** : blocs de cristal de la structure `mega_site` dans le monde normal ; **minerai de Keystone** dans la structure `megaroid`. Le **Bracelet** se fabrique avec un Keystone.

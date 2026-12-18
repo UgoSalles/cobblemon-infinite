@@ -59,7 +59,6 @@
   .vp-doc table { display: block; overflow-x: auto; white-space: normal; }
   .vp-doc td, .vp-doc th { padding: 8px 10px; min-width: 84px; }
 }
-.vp-doc td img { width: 44px; height: 44px; margin: -4px 0; image-rendering: auto; display: block; }
 .vp-doc blockquote {
   border: 0; border-left: 4px solid var(--vp-c-brand-1); border-radius: 0 var(--ci-radius) var(--ci-radius) 0;
   background: var(--vp-c-brand-soft); padding: 12px 18px; color: var(--vp-c-text-1);
@@ -71,12 +70,9 @@
 /* ---- Icônes Minecraft ---- */
 .mc-icon { display: inline-flex; align-items: center; justify-content: center; width: var(--sz); height: var(--sz); vertical-align: middle; flex: none; }
 .mc-icon img { width: 100%; height: 100%; object-fit: cover; object-position: 0 0; aspect-ratio: 1; image-rendering: pixelated; border-radius: 0; margin: 0; background: none; display: block; }
+.mc-iso { width: 100%; height: 100%; display: block; overflow: visible; }
+.mc-iso image { image-rendering: pixelated; }
 .mc-unknown { font-size: calc(var(--sz) * 0.6); color: var(--vp-c-text-3); }
-.mc-cube { --s: calc(var(--sz) * 0.5); position: relative; width: var(--s); height: var(--s); transform-style: preserve-3d; transform: rotateX(-30deg) rotateY(45deg); display: block; margin-top: calc(var(--sz) * 0.04); }
-.mc-cube i { position: absolute; inset: 0; background-size: 100% auto; background-position: 0 0; image-rendering: pixelated; backface-visibility: hidden; }
-.mc-cube .top { transform: rotateX(90deg) translateZ(calc(var(--s) / 2)); filter: brightness(1.05); }
-.mc-cube .left { transform: translateZ(calc(var(--s) / 2)); filter: brightness(0.82); }
-.mc-cube .right { transform: rotateY(90deg) translateZ(calc(var(--s) / 2)); filter: brightness(0.62); }
 .mc-item { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; vertical-align: middle; font-weight: 600; }
 .vp-doc td .mc-item { white-space: normal; }
 
@@ -142,3 +138,13 @@
 .balls .mc-item { padding: 6px 10px; border: 1px solid var(--ci-line); border-radius: 10px; background: var(--ci-card); font-weight: 600; font-size: 0.9em; }
 @media (max-width: 959px) { .VPHero .image-src { max-width: 230px; max-height: 230px; } }
 @media (max-width: 639px) { .VPHero .image-src { max-width: 190px; max-height: 190px; } }
+
+/* Sprites dans les tableaux : jamais écrasés */
+.vp-doc td:first-child:has(img), .vp-doc th:first-child { width: 64px; min-width: 64px; padding-left: 6px; padding-right: 6px; }
+.vp-doc td img { width: 56px; min-width: 56px; height: 56px; max-width: none; margin: -6px 0; object-fit: contain; image-rendering: auto; display: block; flex: none; }
+/* Capacités du téléphone */
+.perks { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; margin: 14px 0 24px; }
+.perk { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border: 1px solid var(--ci-line); border-radius: var(--ci-radius); background: var(--ci-card); box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06); transition: transform .15s ease, border-color .15s ease; }
+.perk:hover { transform: translateY(-2px); border-color: var(--vp-c-brand-1); }
+.perk b { display: block; font-size: 1.02em; line-height: 1.25; }
+.perk span { display: block; font-size: 0.86em; color: var(--vp-c-text-2); line-height: 1.4; margin-top: 3px; }

@@ -1,4 +1,4 @@
-# Cartes, arcade et cuisine
+# Cartes et cuisine
 
 ## Cartes Pokémon à collectionner (Cobblemon Cards)
 
@@ -17,21 +17,6 @@ Un jeu de **cartes Pokémon** : 6 raretés (commune à mythique), cartes **shiny
 </div>
 
 <RecipeTabs :groups="{ Classeur: ['cobblemon-cards:leather_binder', 'cobblemon-cards:iron_binder', 'cobblemon-cards:gold_binder', 'cobblemon-cards:diamond_binder'], 'Meuble à cartes': ['cobblemon-cards:card_cabinet'], Recycleur: ['cobblemon-cards:card_recycler'], 'Station de notation': ['cobblemon-cards:grading_station'] }" />
-
-## Salle d'arcade (Cobblemon MiniGames)
-
-<Feature img="https://cdn.modrinth.com/data/KVNtCTpr/images/57b414c2520c34c237897f52fb2dcf63df5ad210.png" caption="Une machine d'arcade en jeu" title="La salle d'arcade">
-
-Une salle de jeux façon Pokémon Émeraude : roulette, machine à sous, Voltorb Flip, Blackjack, Snake, Flappy Bird, courses (Derby) et **quatre tables de Pinball**.
-
-- Les **machines** se fabriquent (planches, fer, verre, colorants : voir JEI). La **Machine MiniGames** donne accès à tous les jeux.
-- **Les pièces :** une **Pièce d'arcade** se fabrique avec une **Pièce relique** de Cobblemon entourée de pépites de fer ; le **Coin Case** en cuir les range. Les jeux paient en pièces.
-- **La boutique :** la **Machine boutique** échange vos pièces contre des objets variés. La boutique des mini-jeux **ne vend ni Master Ball, ni légendaires, ni objets Méga**.
-- Un passe-temps : le pack se joue très bien sans l'arcade.
-
-</Feature>
-
-<RecipeTabs :groups="{ 'Pièce d\'arcade': ['cobblemonminigames:arcade_coin'], 'Machine MiniGames': ['cobblemonminigames:arcade_block'], 'Machine boutique': ['cobblemonminigames:shop_machine'], Roulette: ['cobblemonminigames:roulette_machine'], 'Machine à sous': ['cobblemonminigames:slotmachine_machine'] }" />
 
 ## Cuisine et agriculture
 

@@ -4,11 +4,23 @@
 
 <Feature img="https://cdn.modrinth.com/data/n2f1HbK8/images/8545858b7a303bbd810e0f94df5628f38e9d221f.gif" caption="Le téléphone, ici en rouge" title="Un téléphone dans la poche">
 
-Il **soigne votre équipe**, ouvre votre **PC** et votre **coffre de l'Ender** où que vous soyez, avec aussi un calendrier, des notes et un réseau social entre joueurs. Il existe en 16 couleurs, selon l'apricorne utilisée.
+Le **couteau suisse** de l'aventurier. Il existe en 16 couleurs, selon l'apricorne utilisée pour le fabriquer.
 
 <Recipe id="cobblemon_smartphone:red_smartphone" />
 
 </Feature>
+
+### Ce qu'il sait faire
+
+<div class="perks">
+<div class="perk"><Icon id="cobblemon:healing_machine" :size="46" /><div><b>Il soigne votre équipe</b><span>Un appui et tous vos Pokémon sont remis sur pied, où que vous soyez : plus besoin de rentrer au Pokécentre.</span></div></div>
+<div class="perk"><Icon id="cobblemon:pc" :size="46" /><div><b>Il ouvre votre PC</b><span>Votre boîte de stockage dans la poche : changez d'équipe en pleine aventure.</span></div></div>
+<div class="perk"><Icon id="minecraft:ender_eye" :size="46" /><div><b>Il ouvre votre coffre de l'Ender</b><span>Vos objets précieux à portée de main, sans retourner à la base.</span></div></div>
+<div class="perk"><Icon id="cobblemon:pokedex_red" :size="46" /><div><b>PokeInfo</b><span>Une fiche pour chaque Pokémon : suivi, biomes, informations.</span></div></div>
+<div class="perk"><Icon id="minecraft:clock" :size="46" /><div><b>Calendrier et notes</b><span>Gardez vos rendez-vous et vos listes dans le téléphone.</span></div></div>
+<div class="perk"><Icon id="minecraft:name_tag" :size="46" /><div><b>Réseau social</b><span>Un réseau entre joueurs pour rester en contact.</span></div></div>
+<div class="perk"><Icon id="minecraft:amethyst_shard" :size="46" /><div><b>Un Rotom pour compagnon</b><span>Un Rotom vivant vous accompagne dans l'application.</span></div></div>
+</div>
 
 <div class="shots">
 <figure><img src="https://cdn.modrinth.com/data/n2f1HbK8/images/038a1e796de2af26edfcf96120d1289e21f93daa.gif" alt="L'application PokeInfo" loading="lazy" /><figcaption>L'application PokeInfo</figcaption></figure>

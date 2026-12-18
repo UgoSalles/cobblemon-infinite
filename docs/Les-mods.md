@@ -24,7 +24,6 @@ Le pack **Cobblemon Infinite** (édition longue) rassemble environ **190 mods**.
 <div class="modc"><img src="https://cdn.modrinth.com/data/ifw9j2BM/e45dc660ea7edc3c05d435f8014a86c252a2e61b_96.webp" alt="" loading="lazy" /><div><b>KantoNPCs</b><span>Des PNJ de Kanto avec dialogues, combats de dresseurs, boutiques, échanges et tuteurs de capacités.</span></div></div>
 <div class="modc"><img src="https://cdn.modrinth.com/data/CgGEe1h3/1b98ef83f41e2ad561bbc516d6db7567b06f3d70_96.webp" alt="" loading="lazy" /><div><b>Easy NPC</b><span>Fait vivre les PNJ du monde : ils parlent, proposent des choix et donnent des quêtes.</span></div></div>
 <div class="modc"><img src="https://cdn.modrinth.com/data/1AYwVfn9/df7d5afbab1051671ede9e891a20d6fe7080231a.png" alt="" loading="lazy" /><div><b>Cobblemon Move Tutor</b><span>Le <strong>tuteur de capacités</strong>. Voir <a href="Objets-CT-Boutiques#le-tuteur-de-capacites">Objets</a>.</span></div></div>
-<div class="modc"><img src="https://cdn.modrinth.com/data/KVNtCTpr/9f93e26800ad680c58d50bc33e32014a4aae1f71_96.webp" alt="" loading="lazy" /><div><b>Cobblemon MiniGames</b><span>La <strong>salle d'arcade</strong> : roulette, machines à sous, jeux de réflexe. Voir <a href="Cartes-Arcade-Cuisine">Cartes, arcade</a>.</span></div></div>
 <div class="modc"><img src="https://cdn.modrinth.com/data/NHRD1VOt/dfce3d79cc92a89dda75eb9820a40a2740e04934_96.webp" alt="" loading="lazy" /><div><b>Cobblemon Villager Overhaul</b><span>Les villageois commercent en PokéDollars à la place des émeraudes.</span></div></div>
 </div>
 
@@ -107,7 +106,7 @@ Le pack **Cobblemon Infinite** (édition longue) rassemble environ **190 mods**.
 ## Cuisine et agriculture
 
 <div class="mods">
-<div class="modc"><img src="https://cdn.modrinth.com/data/R2OftAxM/8e7aa38ab94d94bb0a2894a218b69beb49002b34.png" alt="" loading="lazy" /><div><b>Farmer's Delight</b><span>Cuisine, cultures et plats qui rassasient durablement. Voir <a href="Cartes-Arcade-Cuisine">Cuisine</a>.</span></div></div>
+<div class="modc"><img src="https://cdn.modrinth.com/data/R2OftAxM/8e7aa38ab94d94bb0a2894a218b69beb49002b34.png" alt="" loading="lazy" /><div><b>Farmer's Delight</b><span>Cuisine, cultures et plats qui rassasient durablement. Voir <a href="Cartes-et-Cuisine">Cuisine</a>.</span></div></div>
 <div class="modc"><img src="https://cdn.modrinth.com/data/LTTvOp5L/ea2f931c89c74b97d60df0a8048bea679a8123a8.gif" alt="" loading="lazy" /><div><b>Storage Delight</b><span>Des meubles de rangement pour la cuisine.</span></div></div>
 <div class="modc"><img src="https://cdn.modrinth.com/data/LSnXhPa7/86f2170ff006584464af55a855820e9de7e4d811.png" alt="" loading="lazy" /><div><b>Cobblemon x Farmer's Delight Tweaks</b><span>Relie Cobblemon à Farmer's Delight.</span></div></div>
 <div class="modc"><img src="https://cdn.modrinth.com/data/bjRBtiXu/fc6672ec5c19a3d9cac8a1f8cdee65ab9914ffeb_96.webp" alt="" loading="lazy" /><div><b>CobbleCrops</b><span>Des cultures de Cobblemon qui se cultivent comme dans Minecraft.</span></div></div>

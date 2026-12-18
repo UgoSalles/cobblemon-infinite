@@ -17,7 +17,7 @@ Un onglet par catégorie :
 - **Appâts et baies** ;
 - **Déplacement** (parchemins et pierres Waystones) ;
 - **Nourriture** (Farmer's Delight) ;
-- **Cartes** (boosters de cartes Pokémon, voir [Cartes, arcade et cuisine](Cartes-Arcade-Cuisine.md)).
+- **Cartes** (boosters de cartes Pokémon, voir [Cartes et cuisine](Cartes-et-Cuisine.md)).
 
 **Comment gagner des PokéDollars ?** En battant des dresseurs, des Pokémon sauvages et en combat rapide.
 
