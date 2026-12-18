@@ -12,12 +12,6 @@ export default defineConfig({
     logo: '/favicon.png',
     footer: { message: 'Guide non officiel du modpack Cobblemon Infinite. Pokémon est une marque de Nintendo / Creatures Inc. / GAME FREAK inc.' },
     nav: [
-      { text: 'Accueil', link: '/' },
-      { text: 'Premiers pas', link: '/Premiers-pas' },
-      { text: 'Où trouver chaque Pokémon', link: '/Pokemon' },
-      { text: 'Légendaires', link: '/Legendaires' }
-    ],
-    sidebar: [
   {
     "text": "Accueil",
     "link": "/"
@@ -26,19 +20,19 @@ export default defineConfig({
     "text": "Aventure",
     "items": [
       {
-        "text": "Premiers pas",
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon/item/poke_balls/poke_ball.png\" alt=\"\" />Premiers pas",
         "link": "/Premiers-pas"
       },
       {
-        "text": "Kanto et arènes",
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemonpokemonbadges/item/boulder_badge.png\" alt=\"\" />Kanto et arènes",
         "link": "/Kanto-et-Arenes"
       },
       {
-        "text": "Combat, formes et raids",
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon/item/held_items/ability_shield.png\" alt=\"\" />Combat, formes et raids",
         "link": "/Combat-Formes-Raids"
       },
       {
-        "text": "Légendaires",
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon/item/poke_balls/beast_ball.png\" alt=\"\" />Légendaires",
         "link": "/Legendaires"
       }
     ]
@@ -47,11 +41,11 @@ export default defineConfig({
     "text": "Monde et équipement",
     "items": [
       {
-        "text": "Donjons et difficulté",
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/minecraft/item/iron_sword.png\" alt=\"\" />Donjons et difficulté",
         "link": "/Donjons-et-Difficulte"
       },
       {
-        "text": "Minerais et armures",
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/immersiveores/item/vibranium_ingot.png\" alt=\"\" />Minerais et armures",
         "link": "/Minerais-et-Armures"
       }
     ]
@@ -60,15 +54,15 @@ export default defineConfig({
     "text": "Pokémon",
     "items": [
       {
-        "text": "Capture, appâts et shiny",
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon/item/poke_balls/great_ball.png\" alt=\"\" />Capture, appâts et shiny",
         "link": "/Capture-Appats-Shiny"
       },
       {
-        "text": "Élevage, expéditions, fossiles",
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon/item/berries/eggant_berry.png\" alt=\"\" />Élevage, expéditions, fossiles",
         "link": "/Elevage-Expeditions-Fossiles"
       },
       {
-        "text": "Où trouver chaque Pokémon",
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon/item/poke_balls/ultra_ball.png\" alt=\"\" />Où trouver chaque Pokémon",
         "link": "/Pokemon"
       },
       {
@@ -113,19 +107,19 @@ export default defineConfig({
     "text": "Objets et confort",
     "items": [
       {
-        "text": "Objets, CT et boutiques",
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon/item/poke_balls/master_ball.png\" alt=\"\" />Objets, CT et boutiques",
         "link": "/Objets-CT-Boutiques"
       },
       {
-        "text": "Cartes et cuisine",
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon/item/poke_balls/luxury_ball.png\" alt=\"\" />Cartes et cuisine",
         "link": "/Cartes-et-Cuisine"
       },
       {
-        "text": "Téléphone, PokéNav, guides",
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon_smartphone/item/black_smartphone.png\" alt=\"\" />Téléphone, PokéNav, guides",
         "link": "/Telephone-PokeNav-Guides"
       },
       {
-        "text": "Confort et voyage",
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/minecraft/item/iron_pickaxe.png\" alt=\"\" />Confort et voyage",
         "link": "/Confort-et-Voyage"
       }
     ]
@@ -134,15 +128,146 @@ export default defineConfig({
     "text": "Le pack",
     "items": [
       {
-        "text": "Règles du serveur",
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon/item/poke_balls/premier_ball.png\" alt=\"\" />Règles du serveur",
         "link": "/Regles"
       },
       {
-        "text": "Les mods du pack",
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon/item/black_apricorn.png\" alt=\"\" />Les mods du pack",
         "link": "/Les-mods"
       },
       {
-        "text": "Aide et FAQ",
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon/item/poke_balls/heal_ball.png\" alt=\"\" />Aide et FAQ",
+        "link": "/Aide-et-FAQ"
+      }
+    ]
+  }
+],
+    sidebar: [
+  {
+    "text": "Accueil",
+    "link": "/"
+  },
+  {
+    "text": "Aventure",
+    "items": [
+      {
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon/item/poke_balls/poke_ball.png\" alt=\"\" />Premiers pas",
+        "link": "/Premiers-pas"
+      },
+      {
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemonpokemonbadges/item/boulder_badge.png\" alt=\"\" />Kanto et arènes",
+        "link": "/Kanto-et-Arenes"
+      },
+      {
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon/item/held_items/ability_shield.png\" alt=\"\" />Combat, formes et raids",
+        "link": "/Combat-Formes-Raids"
+      },
+      {
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon/item/poke_balls/beast_ball.png\" alt=\"\" />Légendaires",
+        "link": "/Legendaires"
+      }
+    ]
+  },
+  {
+    "text": "Monde et équipement",
+    "items": [
+      {
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/minecraft/item/iron_sword.png\" alt=\"\" />Donjons et difficulté",
+        "link": "/Donjons-et-Difficulte"
+      },
+      {
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/immersiveores/item/vibranium_ingot.png\" alt=\"\" />Minerais et armures",
+        "link": "/Minerais-et-Armures"
+      }
+    ]
+  },
+  {
+    "text": "Pokémon",
+    "items": [
+      {
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon/item/poke_balls/great_ball.png\" alt=\"\" />Capture, appâts et shiny",
+        "link": "/Capture-Appats-Shiny"
+      },
+      {
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon/item/berries/eggant_berry.png\" alt=\"\" />Élevage, expéditions, fossiles",
+        "link": "/Elevage-Expeditions-Fossiles"
+      },
+      {
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon/item/poke_balls/ultra_ball.png\" alt=\"\" />Où trouver chaque Pokémon",
+        "link": "/Pokemon"
+      },
+      {
+        "text": "Génération 1",
+        "link": "/Pokemon-Generation-1"
+      },
+      {
+        "text": "Génération 2",
+        "link": "/Pokemon-Generation-2"
+      },
+      {
+        "text": "Génération 3",
+        "link": "/Pokemon-Generation-3"
+      },
+      {
+        "text": "Génération 4",
+        "link": "/Pokemon-Generation-4"
+      },
+      {
+        "text": "Génération 5",
+        "link": "/Pokemon-Generation-5"
+      },
+      {
+        "text": "Génération 6",
+        "link": "/Pokemon-Generation-6"
+      },
+      {
+        "text": "Génération 7",
+        "link": "/Pokemon-Generation-7"
+      },
+      {
+        "text": "Génération 8",
+        "link": "/Pokemon-Generation-8"
+      },
+      {
+        "text": "Génération 9",
+        "link": "/Pokemon-Generation-9"
+      }
+    ]
+  },
+  {
+    "text": "Objets et confort",
+    "items": [
+      {
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon/item/poke_balls/master_ball.png\" alt=\"\" />Objets, CT et boutiques",
+        "link": "/Objets-CT-Boutiques"
+      },
+      {
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon/item/poke_balls/luxury_ball.png\" alt=\"\" />Cartes et cuisine",
+        "link": "/Cartes-et-Cuisine"
+      },
+      {
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon_smartphone/item/black_smartphone.png\" alt=\"\" />Téléphone, PokéNav, guides",
+        "link": "/Telephone-PokeNav-Guides"
+      },
+      {
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/minecraft/item/iron_pickaxe.png\" alt=\"\" />Confort et voyage",
+        "link": "/Confort-et-Voyage"
+      }
+    ]
+  },
+  {
+    "text": "Le pack",
+    "items": [
+      {
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon/item/poke_balls/premier_ball.png\" alt=\"\" />Règles du serveur",
+        "link": "/Regles"
+      },
+      {
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon/item/black_apricorn.png\" alt=\"\" />Les mods du pack",
+        "link": "/Les-mods"
+      },
+      {
+        "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon/item/poke_balls/heal_ball.png\" alt=\"\" />Aide et FAQ",
         "link": "/Aide-et-FAQ"
       }
     ]

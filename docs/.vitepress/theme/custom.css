@@ -140,7 +140,7 @@
 @media (max-width: 639px) { .VPHero .image-src { max-width: 190px; max-height: 190px; } }
 
 /* Sprites dans les tableaux : jamais écrasés */
-.vp-doc td:first-child:has(img), .vp-doc th:first-child { width: 64px; min-width: 64px; padding-left: 6px; padding-right: 6px; }
+.vp-doc td:first-child:has(img), .vp-doc table:has(td:first-child img) th:first-child { width: 64px; min-width: 64px; padding-left: 6px; padding-right: 6px; }
 .vp-doc td img { width: 56px; min-width: 56px; height: 56px; max-width: none; margin: -6px 0; object-fit: contain; image-rendering: auto; display: block; flex: none; }
 /* Capacités du téléphone */
 .perks { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; margin: 14px 0 24px; }
