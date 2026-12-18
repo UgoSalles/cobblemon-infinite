@@ -135,6 +135,10 @@ export default defineConfig({
     "text": "Le pack",
     "items": [
       {
+        "text": "Règles du serveur",
+        "link": "/Regles"
+      },
+      {
         "text": "Les mods du pack",
         "link": "/Les-mods"
       },

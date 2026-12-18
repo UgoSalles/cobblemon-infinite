@@ -23,7 +23,7 @@ Les waypoints des Waystones ne sont **pas** recréés automatiquement sur la car
 
 ## Récolte rapide
 
-<Feature icon="minecraft:diamond_pickaxe" title="La touche Ultimine">
+<Feature icon="minecraft:iron_pickaxe" title="La touche Ultimine">
 
 **FTB Ultimine** casse **d'un coup** une veine de minerai, un arbre ou une zone entière.
 

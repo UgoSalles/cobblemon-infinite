@@ -39,6 +39,7 @@ Chapitres du livre (15) : Bienvenue, Premiers pas, Kanto (le grand voyage, puis 
 | **Shiny** | Un Pokémon sauvage sur **4096** est chromatique. Voir [Capture, appâts et shiny](Capture-Appats-Shiny.md). |
 | **Légendaires** | Ils se méritent : monuments à énigmes ou apparition ultra-rare. Voir [Légendaires](Legendaires.md). |
 | **Boutiques** | On paie en **PokéDollars**, jamais en émeraudes. Voir [Objets, CT et boutiques](Objets-CT-Boutiques.md). |
+| **Respect** | On ne vole pas les autres et on ne casse rien dans les villes de Kanto. Voir [Règles du serveur](Regles.md). |
 | **Langue** | Tout est en français : les 1025 Pokémon, les capacités, les quêtes, les menus. |
 
 ## Touches utiles

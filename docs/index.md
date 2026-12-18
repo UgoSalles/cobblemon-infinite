@@ -67,6 +67,7 @@ Le **livre de quêtes** (bouton en haut à gauche de l'inventaire) vous guide pa
 | Voyager, ranger, ne rien perdre | [Confort et voyage](Confort-et-Voyage.md) |
 | Où trouver un Pokémon (1025 espèces, noms français) | [Pokémon](Pokemon.md) |
 | La liste de tous les mods | [Les mods du pack](Les-mods.md) |
+| Les règles du serveur (deux, simples) | [Règles du serveur](Regles.md) |
 | Un problème, une question fréquente | [Aide et FAQ](Aide-et-FAQ.md) |
 
 
