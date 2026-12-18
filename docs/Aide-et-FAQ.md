@@ -18,16 +18,16 @@ Les champions se battent **dans l'ordre**. Reprenez la route du livre de quêtes
 Page [Pokémon](Pokemon.md) : choisissez la génération, lisez biome, moment et niveaux. Sur place, le **PokéNav** donne les chances exactes.
 
 **Je cherche un légendaire.**
-[Tableau des légendaires](Legendaires-Tableau.md) : rituel de monument ou apparition ultra-rare. Voir [Légendaires](Legendaires.md).
+[Légendaires](Legendaires.md) : la liste complète, monuments et apparitions sauvages. Voir [Légendaires](Legendaires.md).
 
 **Où trouver du Vibranium, du Vulpus, de l'Enderium ?**
 [Minerais et armures](Minerais-et-Armures.md) : Vibranium sous Y = 0 (monde normal), Vulpus dans le Nether, Enderium dans l'End.
 
 **Je ne peux pas casser de bloc dans un monument.**
-C'est voulu : les monuments sont protégés pour que chaque joueur puisse faire les énigmes. Voir [Légendaires](Legendaires.md#protection-des-monuments).
+C'est voulu : les monuments sont protégés pour que chaque joueur puisse faire les énigmes. Voir [Légendaires](Legendaires.md).
 
 **Mon rituel a échoué et mon objet-clé a disparu.**
-Le **Médaillon du renouveau** (4 fragments des coffres de monuments) efface votre marque et permet de recommencer. Le comportement exact d'un rituel raté n'est pas encore testé : signalez ce qui vous arrive.
+Le **Médaillon du renouveau** (4 fragments des coffres de monuments) efface votre marque et permet de recommencer.
 
 **Il n'y a presque pas de Pokémon autour de moi.**
 La densité est réglée à 0,6, et certains Pokémon dépendent de l'heure, de la météo ou d'une structure. Changez de biome, ou tentez un **Poké Bait**.

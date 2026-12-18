@@ -2,10 +2,10 @@
 
 ## Ce qui est protégé
 
-- **Monuments de légendaires** (Legendary Monuments et ses extensions) : on n'y **casse**, n'y **pose** et n'y **fait exploser** aucun bloc en survie ou en aventure. Le dojo, les deux villages entiers, le portail de la Distorsion, les lieux Thalic et le Hall des Origines sont compris. Détails : [Légendaires](Legendaires.md#protection-des-monuments).
+- **Monuments de légendaires** (Legendary Monuments et ses extensions) : on n'y **casse**, n'y **pose** et n'y **fait exploser** aucun bloc en survie ou en aventure. Le dojo, les deux villages entiers, le portail de la Distorsion, les lieux Thalic et le Hall des Origines sont compris. Détails : [Légendaires](Legendaires.md).
 - Trois lieux de **récolte** de monuments restent cassables : `distortion_nexus`, `dyna_tree`, `frost_carrot`.
 - Les **coffres** des monuments restent ouvrables ; avec **Lootr**, chacun a son contenu.
-- **Villes de Kanto** et structures de Cobblemon Cities & Structures : se comportent comme des structures normales (à confirmer en jeu ; demandez à un administrateur si un lieu précis est protégé).
+- **Villes de Kanto** et structures de Cobblemon Cities & Structures : se comportent comme des structures normales.
 
 ## Vos constructions : les claims
 

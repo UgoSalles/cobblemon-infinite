@@ -1,98 +1,157 @@
 # Légendaires
 
-Dans Cobblemon Infinite, les légendaires **se méritent**. Il y a deux voies :
+Les légendaires sont les Pokémon les plus rares du pack. **Cette page ne dit pas tout** : une part de mystère fait partie de l'aventure.
 
-1. **Les monuments** (mod *Legendary Monuments* et ses extensions) : énigmes, objets à trouver, rituel d'invocation. **55 Pokémon** s'obtiennent ainsi, et *uniquement* ainsi.
-2. **La nature** : **65 légendaires, fabuleux, Ultra-Chimères et paradoxes** apparaissent à l'état sauvage, **ultra-rares**, dans des biomes précis.
+::: tip Legendary Monuments
+Beaucoup de légendaires dorment dans des **monuments**, ajoutés par le mod **Legendary Monuments**. Où les trouver, comment les réveiller, ce qu'ils demandent : tout est expliqué sur **[le wiki du mod](https://legendarymonuments.com/)**.
+:::
 
-Le **[tableau complet](Legendaires-Tableau.md)** indique, pour chacun des 125 Pokémon, la voie à suivre.
+## Les légendaires des monuments (53)
 
-> Dans le chat, l'apparition d'un légendaire ou d'un shiny est **annoncée** à tous.
+Ils n'apparaissent pas dans la nature : ils se méritent, dans un monument.
 
-## L'Arc Phone, votre guide
+<div class="mons">
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/144.png" alt="Artikodin" loading="lazy" /><b>Artikodin</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/145.png" alt="Électhor" loading="lazy" /><b>Électhor</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/146.png" alt="Sulfura" loading="lazy" /><b>Sulfura</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/151.png" alt="Mew" loading="lazy" /><b>Mew</b><small>Fabuleux</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/243.png" alt="Raikou" loading="lazy" /><b>Raikou</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/244.png" alt="Entei" loading="lazy" /><b>Entei</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/245.png" alt="Suicune" loading="lazy" /><b>Suicune</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/249.png" alt="Lugia" loading="lazy" /><b>Lugia</b><small>Légendaire majeur</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/250.png" alt="Ho-Oh" loading="lazy" /><b>Ho-Oh</b><small>Légendaire majeur</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/251.png" alt="Celebi" loading="lazy" /><b>Celebi</b><small>Fabuleux</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/377.png" alt="Regirock" loading="lazy" /><b>Regirock</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/378.png" alt="Regice" loading="lazy" /><b>Regice</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/379.png" alt="Registeel" loading="lazy" /><b>Registeel</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/380.png" alt="Latias" loading="lazy" /><b>Latias</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/381.png" alt="Latios" loading="lazy" /><b>Latios</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/480.png" alt="Créhelf" loading="lazy" /><b>Créhelf</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/481.png" alt="Créfollet" loading="lazy" /><b>Créfollet</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/482.png" alt="Créfadet" loading="lazy" /><b>Créfadet</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/483.png" alt="Dialga" loading="lazy" /><b>Dialga</b><small>Légendaire majeur</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/484.png" alt="Palkia" loading="lazy" /><b>Palkia</b><small>Légendaire majeur</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/485.png" alt="Heatran" loading="lazy" /><b>Heatran</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/486.png" alt="Regigigas" loading="lazy" /><b>Regigigas</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/487.png" alt="Giratina" loading="lazy" /><b>Giratina</b><small>Légendaire majeur</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/488.png" alt="Cresselia" loading="lazy" /><b>Cresselia</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/491.png" alt="Darkrai" loading="lazy" /><b>Darkrai</b><small>Fabuleux</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/493.png" alt="Arceus" loading="lazy" /><b>Arceus</b><small>Fabuleux</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/494.png" alt="Victini" loading="lazy" /><b>Victini</b><small>Fabuleux</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/638.png" alt="Cobaltium" loading="lazy" /><b>Cobaltium</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/639.png" alt="Terrakium" loading="lazy" /><b>Terrakium</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/640.png" alt="Viridium" loading="lazy" /><b>Viridium</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/643.png" alt="Reshiram" loading="lazy" /><b>Reshiram</b><small>Légendaire majeur</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/644.png" alt="Zekrom" loading="lazy" /><b>Zekrom</b><small>Légendaire majeur</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/646.png" alt="Kyurem" loading="lazy" /><b>Kyurem</b><small>Légendaire majeur</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/647.png" alt="Keldeo" loading="lazy" /><b>Keldeo</b><small>Fabuleux</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/648.png" alt="Meloetta" loading="lazy" /><b>Meloetta</b><small>Fabuleux</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/716.png" alt="Xerneas" loading="lazy" /><b>Xerneas</b><small>Légendaire majeur</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/717.png" alt="Yveltal" loading="lazy" /><b>Yveltal</b><small>Légendaire majeur</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/720.png" alt="Hoopa" loading="lazy" /><b>Hoopa</b><small>Fabuleux</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/789.png" alt="Cosmog" loading="lazy" /><b>Cosmog</b><small>Légendaire majeur</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/802.png" alt="Marshadow" loading="lazy" /><b>Marshadow</b><small>Fabuleux</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/888.png" alt="Zacian" loading="lazy" /><b>Zacian</b><small>Légendaire majeur</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/889.png" alt="Zamazenta" loading="lazy" /><b>Zamazenta</b><small>Légendaire majeur</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/890.png" alt="Éthernatos" loading="lazy" /><b>Éthernatos</b><small>Légendaire majeur</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/894.png" alt="Regieleki" loading="lazy" /><b>Regieleki</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/895.png" alt="Regidrago" loading="lazy" /><b>Regidrago</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/896.png" alt="Blizzeval" loading="lazy" /><b>Blizzeval</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/897.png" alt="Spectreval" loading="lazy" /><b>Spectreval</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/898.png" alt="Sylveroy" loading="lazy" /><b>Sylveroy</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/905.png" alt="Amovénus" loading="lazy" /><b>Amovénus</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/1001.png" alt="Chongjian" loading="lazy" /><b>Chongjian</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/1002.png" alt="Baojian" loading="lazy" /><b>Baojian</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/1003.png" alt="Dinglu" loading="lazy" /><b>Dinglu</b><small>Légendaire</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/1004.png" alt="Yuyu" loading="lazy" /><b>Yuyu</b><small>Légendaire</small></div>
+</div>
 
-La quête « **Un appel légendaire** » (chapitre Légendaires) vous donne l'**Arc Phone** (en plus de 5 Poké Balls et 3 bonbons d'expérience S). Si vous le perdez, il se refait à l'établi : Fer · Or · Fer / Or · Cristal de l'End · Or / Fer · écran de Pokédex · Fer.
+::: tip Pour les rencontrer
+Rendez-vous sur le [wiki de Legendary Monuments](https://legendarymonuments.com/) : monuments, énigmes, rituels, tout y est.
+:::
 
-C'est votre outil pour tout ce chapitre : suivi des légendaires, objets-clés, **Wiki intégré** (l'application *Wiki* détaille chaque rituel), PC, soins, améliorations (application *System Upgrades*, achetables avec les trophées). Les distances indiquées par le mod sont **augmentées** dans ce pack (structures plus espacées) : attendez-vous à chercher plus loin.
+## Les légendaires sauvages (65)
 
-## Le principe d'un rituel
+Ceux-là apparaissent dans la nature, **très rarement**. Voici les biomes où les chercher.
 
-1. **Trouver le monument** (structure) dans le bon biome.
-2. **Résoudre son énigme** et récupérer l'**objet-clé** (souvent à fabriquer à partir de morceaux trouvés dans les coffres).
-3. **Placer l'objet-clé sur le piédestal**, et affronter le légendaire invoqué.
+<div class="mons wide">
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/150.png" alt="Mewtwo" loading="lazy" /><b>Mewtwo</b><small>Légendaire majeur · Ultra-rare<br>Abysses (Deep Dark), Biomes sinistres, Grottes</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/382.png" alt="Kyogre" loading="lazy" /><b>Kyogre</b><small>Légendaire majeur · Ultra-rare<br>Océans, Océans gelés, Océans profonds</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/383.png" alt="Groudon" loading="lazy" /><b>Groudon</b><small>Légendaire majeur · Ultra-rare<br>Badlands, Déserts, Zones arides, Zones thermales, Zones volcaniques</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/384.png" alt="Rayquaza" loading="lazy" /><b>Rayquaza</b><small>Légendaire majeur · Ultra-rare<br>Hautes terres, Hauteurs (îles du ciel), L'End</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/385.png" alt="Jirachi" loading="lazy" /><b>Jirachi</b><small>Fabuleux · Ultra-rare<br>Champignons, Lieux magiques, Mirage island</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/386.png" alt="Deoxys" loading="lazy" /><b>Deoxys</b><small>Fabuleux · Ultra-rare<br>L'End</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/489.png" alt="Phione" loading="lazy" /><b>Phione</b><small>Fabuleux · Ultra-rare<br>Océans</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/490.png" alt="Manaphy" loading="lazy" /><b>Manaphy</b><small>Fabuleux · Ultra-rare<br>Océans, Océans profonds</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/492.png" alt="Shaymin" loading="lazy" /><b>Shaymin</b><small>Fabuleux · Ultra-rare<br>Hautes terres, Prairies fleuries</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/641.png" alt="Boréas" loading="lazy" /><b>Boréas</b><small>Légendaire · Ultra-rare<br>Bambouseraies, Jungle</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/642.png" alt="Fulguris" loading="lazy" /><b>Fulguris</b><small>Légendaire · Ultra-rare<br>Badlands, Montagnes, Plaines</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/645.png" alt="Démétéros" loading="lazy" /><b>Démétéros</b><small>Légendaire · Ultra-rare<br>Déserts, Prairies fleuries, Savane</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/649.png" alt="Genesect" loading="lazy" /><b>Genesect</b><small>Fabuleux · Ultra-rare<br>L'End</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/718.png" alt="Zygarde" loading="lazy" /><b>Zygarde</b><small>Légendaire majeur · Ultra-rare<br>Abysses (Deep Dark), Forêts, Grottes, Marais</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/719.png" alt="Diancie" loading="lazy" /><b>Diancie</b><small>Fabuleux · Rare / Ultra-rare<br>Partout dans le monde normal</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/721.png" alt="Volcanion" loading="lazy" /><b>Volcanion</b><small>Fabuleux · Ultra-rare<br>Glaciers, Nether (partout), Zones volcaniques</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/772.png" alt="Type:0" loading="lazy" /><b>Type:0</b><small>Légendaire · Ultra-rare<br>Abysses (Deep Dark), L'End</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/785.png" alt="Tokorico" loading="lazy" /><b>Tokorico</b><small>Légendaire · Ultra-rare<br>Îles tropicales, Jungle, Plages</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/786.png" alt="Tokopiyon" loading="lazy" /><b>Tokopiyon</b><small>Légendaire · Ultra-rare<br>Îles tropicales, Jungle, Plages</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/787.png" alt="Tokotoro" loading="lazy" /><b>Tokotoro</b><small>Légendaire · Ultra-rare<br>Îles tropicales, Jungle, Plages</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/788.png" alt="Tokopisco" loading="lazy" /><b>Tokopisco</b><small>Légendaire · Ultra-rare<br>Îles tropicales, Jungle, Plages</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/791.png" alt="Solgaleo" loading="lazy" /><b>Solgaleo</b><small>Légendaire majeur · Ultra-rare<br>Plateaux</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/792.png" alt="Lunala" loading="lazy" /><b>Lunala</b><small>Légendaire majeur · Ultra-rare<br>Collines</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/793.png" alt="Zéroïd" loading="lazy" /><b>Zéroïd</b><small>ultra_beast · Ultra-rare<br>L'End</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/794.png" alt="Mouscoto" loading="lazy" /><b>Mouscoto</b><small>ultra_beast · Ultra-rare<br>Marais</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/795.png" alt="Cancrelove" loading="lazy" /><b>Cancrelove</b><small>ultra_beast · Ultra-rare<br>Déserts, L'End</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/796.png" alt="Câblifère" loading="lazy" /><b>Câblifère</b><small>ultra_beast · Ultra-rare<br>L'End, Marais</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/797.png" alt="Bamboiselle" loading="lazy" /><b>Bamboiselle</b><small>ultra_beast · Ultra-rare<br>Bambouseraies, L'End</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/798.png" alt="Katagami" loading="lazy" /><b>Katagami</b><small>ultra_beast · Ultra-rare<br>Bambouseraies</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/799.png" alt="Engloutyran" loading="lazy" /><b>Engloutyran</b><small>ultra_beast · Rare<br>L'End</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/800.png" alt="Necrozma" loading="lazy" /><b>Necrozma</b><small>Légendaire majeur · Ultra-rare<br>Abysses (Deep Dark), L'End</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/801.png" alt="Magearna" loading="lazy" /><b>Magearna</b><small>Fabuleux · Ultra-rare<br>Abysses (Deep Dark), L'End</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/803.png" alt="Vémini" loading="lazy" /><b>Vémini</b><small>ultra_beast · Ultra-rare<br>L'End</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/805.png" alt="Ama-Ama" loading="lazy" /><b>Ama-Ama</b><small>ultra_beast · Ultra-rare<br>L'End, Sommets</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/806.png" alt="Pierroteknik" loading="lazy" /><b>Pierroteknik</b><small>ultra_beast · Ultra-rare<br>Biomes sinistres</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/807.png" alt="Zeraora" loading="lazy" /><b>Zeraora</b><small>Fabuleux · Ultra-rare<br>Savane</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/893.png" alt="Zarude" loading="lazy" /><b>Zarude</b><small>Fabuleux · Ultra-rare<br>Jungle</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/984.png" alt="Fort-Ivoire" loading="lazy" /><b>Fort-Ivoire</b><small>Paradoxe · Rare<br>Zones arides</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/985.png" alt="Hurle-Queue" loading="lazy" /><b>Hurle-Queue</b><small>Paradoxe · Ultra-rare<br>Grottes de pierre pointue, Lieux magiques</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/986.png" alt="Fongus-Furie" loading="lazy" /><b>Fongus-Furie</b><small>Paradoxe · Rare<br>Jungle</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/987.png" alt="Flotte-Mèche" loading="lazy" /><b>Flotte-Mèche</b><small>Paradoxe · Ultra-rare<br>Grottes de pierre pointue, Montagnes</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/988.png" alt="Rampe-Ailes" loading="lazy" /><b>Rampe-Ailes</b><small>Paradoxe · Rare<br>Badlands, Jungle, Nether (forêt carmin), Zones arides</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/989.png" alt="Pelage-Sablé" loading="lazy" /><b>Pelage-Sablé</b><small>Paradoxe · Rare<br>Abysses (Deep Dark), Grottes de pierre pointue</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/990.png" alt="Roue-de-Fer" loading="lazy" /><b>Roue-de-Fer</b><small>Paradoxe · Rare<br>Badlands, Montagnes, Zones arides</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/991.png" alt="Hotte-de-Fer" loading="lazy" /><b>Hotte-de-Fer</b><small>Paradoxe · Rare<br>Biomes glacés, Glaciers, Toundra</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/992.png" alt="Paume-de-Fer" loading="lazy" /><b>Paume-de-Fer</b><small>Paradoxe · Rare<br>Montagnes</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/993.png" alt="Têtes-de-Fer" loading="lazy" /><b>Têtes-de-Fer</b><small>Paradoxe · Ultra-rare<br>Abysses (Deep Dark)</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/994.png" alt="Mite-de-Fer" loading="lazy" /><b>Mite-de-Fer</b><small>Paradoxe · Rare<br>Collines</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/995.png" alt="Épine-de-Fer" loading="lazy" /><b>Épine-de-Fer</b><small>Paradoxe · Rare<br>Montagnes</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/1005.png" alt="Rugit-Lune" loading="lazy" /><b>Rugit-Lune</b><small>Paradoxe · Ultra-rare<br>Montagnes</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/1006.png" alt="Garde-de-Fer" loading="lazy" /><b>Garde-de-Fer</b><small>Paradoxe · Rare<br>Grottes de pierre pointue, Plaines</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/1007.png" alt="Koraidon" loading="lazy" /><b>Koraidon</b><small>Légendaire majeur · Ultra-rare<br>Badlands, Montagnes, Plateaux, Savane</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/1008.png" alt="Miraidon" loading="lazy" /><b>Miraidon</b><small>Légendaire majeur · Ultra-rare<br>Abysses (Deep Dark)</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/1009.png" alt="Serpente-Eau" loading="lazy" /><b>Serpente-Eau</b><small>Paradoxe · Ultra-rare<br>Abysses (Deep Dark)</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/1010.png" alt="Vert-de-Fer" loading="lazy" /><b>Vert-de-Fer</b><small>Paradoxe · Ultra-rare<br>Forêts</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/1014.png" alt="Félicanis" loading="lazy" /><b>Félicanis</b><small>Légendaire · Ultra-rare<br>Savane</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/1015.png" alt="Fortusimia" loading="lazy" /><b>Fortusimia</b><small>Légendaire · Ultra-rare<br>Jungle</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/1016.png" alt="Favianos" loading="lazy" /><b>Favianos</b><small>Légendaire · Ultra-rare<br>Sommets</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/1017.png" alt="Ogerpon" loading="lazy" /><b>Ogerpon</b><small>Légendaire · Ultra-rare<br>Bambouseraies, Jungle, Prairies fleuries</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/1020.png" alt="Feu-Perçant" loading="lazy" /><b>Feu-Perçant</b><small>Paradoxe · Ultra-rare<br>Zones volcaniques</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/1021.png" alt="Ire-Foudre" loading="lazy" /><b>Ire-Foudre</b><small>Paradoxe · Ultra-rare<br>Plaines</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/1022.png" alt="Roc-de-Fer" loading="lazy" /><b>Roc-de-Fer</b><small>Paradoxe · Ultra-rare<br>Forêts, Montagnes</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/1023.png" alt="Chef-de-Fer" loading="lazy" /><b>Chef-de-Fer</b><small>Paradoxe · Ultra-rare<br>Forêts, Grottes luxuriantes</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/1024.png" alt="Terapagos" loading="lazy" /><b>Terapagos</b><small>Légendaire majeur · Ultra-rare<br>Grottes, Jungle, Lieux magiques, Montagnes, Rivières</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/1025.png" alt="Pêchaminus" loading="lazy" /><b>Pêchaminus</b><small>Fabuleux · Ultra-rare<br>Biomes sinistres, Marais</small></div>
+</div>
 
-Chaque joueur peut vivre **au moins une invocation** de chaque légendaire. Un piédestal ne se réutilise pas indéfiniment, mais le **Médaillon du renouveau** (à reconstituer avec **4 fragments** trouvés dans les coffres des monuments) efface votre « marque » et vous laisse recommencer. Il n'y a pas de limite au nombre de tentatives avec le médaillon.
+## Cas particuliers (7)
 
-> **À confirmer en jeu**, notamment sur serveur : si un rituel raté consomme l'objet-clé. Le fonctionnement décrit vient de la configuration du mod, laissée telle quelle (« les légendaires auront un côté plus mystique »).
+<div class="mons wide">
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/773.png" alt="Silvallié" loading="lazy" /><b>Silvallié</b><small>Légendaire<br>Évolution de Type : 0</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/790.png" alt="Cosmovum" loading="lazy" /><b>Cosmovum</b><small>Légendaire majeur<br>Évolution de Cosmog</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/804.png" alt="Mandrillon" loading="lazy" /><b>Mandrillon</b><small>ultra_beast<br>Évolution de Vémini</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/808.png" alt="Meltan" loading="lazy" /><b>Meltan</b><small>Fabuleux<br>boîte de Meltan (Monument)</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/809.png" alt="Melmetal" loading="lazy" /><b>Melmetal</b><small>Fabuleux<br>Évolution de Meltan</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/891.png" alt="Wushours" loading="lazy" /><b>Wushours</b><small>Légendaire<br>tour du dojo (Kubfu), qui évolue en Wushours puis Shifours</small></div>
+<div class="mon"><img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/892.png" alt="Shifours" loading="lazy" /><b>Shifours</b><small>Légendaire<br>Évolution de Wushours</small></div>
+</div>
 
-## Les monuments, un par un
-
-Toutes les structures sont lues dans les fichiers du pack. Les distances sont des maxima : « au plus un par zone d'environ N blocs ».
-
-### Oiseaux, bêtes et Kanto / Johto
-
-| Légendaire | Ce qu'il faut | Où |
-|---|---|---|
-| **Mew** | Touffe de poils de Mew (origine expliquée dans le Wiki de l'Arc Phone) | — |
-| **Raikou, Entei, Suicune** | Une *friandise* : baies spécifiques + Boîte de friandises au centre (Raikou : Salac, Wacan, Petaya, Nanab ; Entei : Liechi, Occa, Lansat, Framby-Razz ; Suicune : Apicot, Passho, Ganlon, Wepear). La Boîte de friandises Poké se trouve dans le monde. | — |
-| **Ho-Oh** | Plume arc-en-ciel (Plume rouge + bleue + jaune), Piédestal de Ho-Oh | — |
-| **Celebi** | Sanctuaire d'Ilex (objet-clé) | — |
-| **Latias / Latios** | Friandise de Latias (Apicot, Payapa, Haban, Wepear) ou de Latios (Petaya, Payapa, Haban, Wepear), Boîte de friandises au centre | — |
-| **Heatran** | Pierre de magma : 6 blocs de magma + 2 débris de netherite | Grotte de Heatran dans le **Nether** (une par ~3 300 × 3 300 blocs) |
-| **Artikodin, Électhor, Sulfura, Lugia, Regirock, Regice, Registeel, Créhelf, Créfollet, Créfadet, Regigigas, Regieleki, Regidrago, Sylveroy, Arceus…** | Rituels d'autres monuments (dont les extensions « Legends Untold » et « Monuments of Hoen ») : voir l'application Wiki de l'Arc Phone | — |
-| **Groudon, Kyogre, Rayquaza, Mewtwo** | Pas de rituel : ils apparaissent à l'état sauvage, ultra-rares ([tableau](Legendaires-Tableau.md)) | — |
-
-### Sinnoh
-
-| Légendaire | Ce qu'il faut | Où |
-|---|---|---|
-| **Lacs : Uxie, Mesprit, Azelf** | Réussir l'épreuve de chacun des trois gardiens, pour obtenir Griffe d'Uxie, Plume de Mesprit, Croc d'Azelf | Trois lacs : Valor (forêt sombre), Vérité (plaine à tournesols), Acuité (taïga enneigée) ; ~1 300 blocs entre deux |
-| **Chaîne rouge** | Griffe + Croc + Plume | assemblage sans forme |
-| **Dialga** | Globe du temps | Pilier de la Lance, **montagnes** (~3 500 blocs) |
-| **Palkia** | Globe de l'espace | Pilier de la Lance, montagnes |
-| **Giratina** | Globe antimatière | Île de Giratina, dans le **Monde de la distorsion** (portail : 8 « Origine brute » autour d'un lingot de fer ; des portails existent aussi dans le monde normal, ~1 par 240 blocs) |
-| **Arceus** | Flûte azur : Globe de l'espace + Globe du temps + Globe antimatière + Flûte Celestica | Hall des Origines |
-| **Cresselia** | Sifflet de pleine lune : 5 Plumes lunaires (obtenues par « un doux rêve ») | — |
-| **Darkrai** | Sifflet de nouvelle lune : 5 Essences de cauchemar | — |
-
-### Unys, Kalos, Alola, Galar, Paldea
-
-| Légendaire | Ce qu'il faut | Où |
-|---|---|---|
-| **Reshiram / Zekrom** | Pierre de lumière / d'obscurité : 9 éclats chacune | — |
-| **Kyurem** | Bouteille d'idéaux | Grotte de Kyurem, **biomes enneigés** (~4 300 blocs) |
-| **Keldeo** | Curry de la justice (cuisiné avec des Épices spéciales) | — |
-| **Xerneas** | Bocal d'essence d'aurore | Arbre de vie (~2 400 blocs) |
-| **Yveltal** | Bocal d'âme | Cocon d'Yveltal, « plaine de la mort » (~800 blocs) |
-| **Hoopa** | Piédestal de Hoopa | Pyramide de Hoopa, **îles extérieures de l'End** (~6 100 blocs) |
-| **Cosmog** (puis Cosmovum, Solgaleo, Lunala) | Sac cosmique : obsidienne ×4, éclats d'améthyste ×2, Joyau Psy, Bonbon étoile, Ultra Ball | — |
-| **Zacian / Zamazenta** | Piédestaux dans la salle du trône | Salle du trône des héros chevaleresques, **plaines** (~2 400 blocs) |
-| **Blizzeval / Spectreval** (Glastrier / Spectrier) | Carotte de glace | Structure « carotte de givre », dans les **igloos** |
-| **Calyrex** | (Blizzeval ou Spectreval d'abord) | Sanctuaire de la couronne, **toundra** (~3 200 blocs) |
-| **Éthernatos** | — | Cocon d'Eternatus, **îles extérieures de l'End** (~4 500 blocs) |
-| **Kubfu** (puis Wushours, Shifours) | Défi d'une tour du dojo (Ténèbres ou Eau) : des dresseurs gardent Kubfu | Tours du dojo |
-| **Meltan** (puis Melmetal) | Boîte de Meltan : bloc de redstone, lingot de golem, bloc de lapis, 5 lingots de fer, 1 lingot de netherite | — |
-| **Victini** | Serrure de Victini | Île de la Liberté, en **haute mer** |
-| **Marshadow, Meloetta, Amovénus** (Enamorus) | Capuchon d'ombre ; Disque du premier chant (9 fragments) ; Lettre d'amour (papier + 3 essences) | — |
-| **Épées de la justice** (Terrakium, Cobaltium, Viridium) | Empreintes d'une épée de la justice | — |
-| **Les Quatre Fléaux** (Chongjian, Baojian, Dinglu, Yuyu) | Un **Pieu sinistre** (quatre sanctuaires dans le Nether) | Sanctuaires du feu (terres désolées), de glace (deltas de basalte), de la plante (forêts fongiques), de la terre (vallée de sable des âmes) |
-
-> Le contenu exact de chaque rituel (objets, ordre, pièges) est dans l'**application Wiki de l'Arc Phone**, plus précise que ce résumé. Les quêtes du chapitre « Légendaires : les monuments » se valident toutes seules par les succès du mod.
-
-## Les légendaires sauvages
-
-Les 65 espèces « hors monuments » apparaissent **naturellement, de façon ultra-rare**, grâce à *Complete Cobblemon Collection* et *Steamon Wilds*. Chaque espèce a ses biomes, son moment, ses niveaux : voir la page de sa génération ([Pokémon](Pokemon.md)), ou le [tableau des légendaires](Legendaires-Tableau.md) qui renvoie vers la bonne page. Le chapitre de quêtes « Légendaires : hors monuments » liste ces espèces avec leurs lieux.
-
-- Le **PokéNav** vous dit en direct si un légendaire peut apparaître là où vous êtes.
-- Les **appâts** et la **Master Ball** ne sont pas la solution : les Master Balls ne se vendent pas, elles se gagnent (champions, Tour de combat) ; voir [Objets, CT et boutiques](Objets-CT-Boutiques.md).
-- Les légendaires du Nether, de l'End ou des profondeurs demandent un bon équipement : [Minerais et armures](Minerais-et-Armures.md).
-
-## Protection des monuments
-
-**Personne ne peut casser, poser ni faire exploser un bloc dans les monuments** en survie ou en aventure, afin que les énigmes restent faisables pour tous les joueurs qui suivent. Un « bloc de sanctuaire » caché dans chaque pièce crée la zone protégée (325 pièces protégées).
-
-- Trois lieux de **récolte** restent cassables : `distortion_nexus` (minerais), `dyna_tree` (fruits) et `frost_carrot` (carottes).
-- Les **coffres** restent ouvrables et peuvent être vidés (Lootr donne à chacun son contenu).
-- Vous verrez parfois des blocs de protection dans les murs : ils sont incassables eux aussi.
-- On ne peut pas non plus **poser** de blocs dans ces zones, ni cultiver dans les fermes des deux villages du pack.
-- **À confirmer en jeu** : quelques très petits éléments (fleurs, lampadaires, chemins étroits) n'ont pas leur propre bloc de protection et comptent sur les pièces voisines. Si vous trouvez un endroit non protégé, signalez-le.
+Plus de détails sur les rituels : le [wiki de Legendary Monuments](https://legendarymonuments.com/).

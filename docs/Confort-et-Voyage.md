@@ -24,21 +24,33 @@ Les waypoints des Waystones ne sont **pas** recréés automatiquement sur la car
 
 ## Récolte rapide
 
-- **FTB Ultimine** : maintenez la touche Ultimine (par défaut l'accent grave `` ` ``, soit `²` sur un clavier AZERTY ; réglable dans Options > Contrôles) pour casser **d'un coup** une veine, un arbre ou une zone. Changez de forme avec les flèches haut/bas en gardant la touche enfoncée (**Maj** en plus pour afficher le menu des formes). Limite : **128 blocs** ; chaque bloc cassé donne de la fatigue.
-- **Server Tree Feller** : casser une bûche **abat l'arbre entier**, sans rien installer chez le joueur. Les constructions restent protégées.
-- Les **marteaux, excavatrices et paxels** d'Immersive Ores cassent des zones ([Minerais et armures](Minerais-et-Armures.md)).
-- À confirmer en jeu : l'abattage automatique d'arbre avec Ultimine (risque de double casse) et le comportement sur les blocs protégés.
+<Feature icon="minecraft:diamond_pickaxe" title="La touche Ultimine">
 
-## Voir et savoir
+**FTB Ultimine** casse **d'un coup** une veine de minerai, un arbre ou une zone entière.
 
-- **Jade** : infobulle sur ce que vous visez.
-- **AppleSkin** : la jauge de faim affiche ce que la nourriture va restaurer.
-- **Just Zoom** : une touche de zoom.
-- **Dynamic FPS** et **Entity Culling** allègent le jeu quand la fenêtre est inactive ou quand rien n'est visible.
+1. **Maintenez** la touche Ultimine : par défaut l'accent grave ``` ` ```, soit `²` sur un clavier AZERTY (réglable dans Options > Contrôles).
+2. Visez un bloc : toute la veine ou l'arbre se surligne.
+3. Cassez-le normalement : tout part d'un coup.
+
+Gardez la touche enfoncée et utilisez les **flèches haut/bas** pour changer de forme (**Maj** en plus affiche le menu des formes). La limite est de **128 blocs** ; chaque bloc cassé donne un peu de fatigue.
+
+</Feature>
+
+Les **marteaux, excavatrices et paxels** d'[Immersive Ores](Minerais-et-Armures.md) cassent aussi des zones.
+
+## À l'écran : infobulles, faim et zoom
+
+<div class="mods">
+<div class="modc"><img src="https://cdn.modrinth.com/data/nvQzSEkH/b04217bc2b7dc524c4d12f81ff42cc1cefb9b0fc_96.webp" alt="" loading="lazy" /><div><b>Jade</b><span>En visant un bloc, un objet ou une créature, une infobulle indique son nom et le mod qui l'ajoute, avec des détails utiles : vie d'une créature, outil adapté pour casser un bloc, croissance d'une culture.</span></div></div>
+<div class="modc"><img src="https://cdn.modrinth.com/data/EsAfCjCV/icon.png" alt="" loading="lazy" /><div><b>AppleSkin</b><span>Sur la jauge de faim, on voit d'avance combien de faim et de saturation un aliment va rendre avant de le manger.</span></div></div>
+<div class="modc"><img src="https://cdn.modrinth.com/data/iAiqcykM/1ea49f93020b6bd030f73dd39efc52b396d4dc8b.png" alt="" loading="lazy" /><div><b>Just Zoom</b><span>Une touche de zoom pour regarder au loin, réglable dans les contrôles.</span></div></div>
+<div class="modc"><img src="https://cdn.modrinth.com/data/LQ3K71Q1/5056368d0d87c1a9f3efead0cb48ab39a4ea87bf_96.webp" alt="" loading="lazy" /><div><b>Dynamic FPS</b><span>Réduit la consommation du jeu quand la fenêtre est en arrière-plan ou inactive, pour garder un PC silencieux.</span></div></div>
+<div class="modc"><img src="https://cdn.modrinth.com/data/NNAgCjsB/7873452d6cede4daed12da3d7d8c193ab88b4fd6_96.webp" alt="" loading="lazy" /><div><b>Entity Culling</b><span>Ne dessine pas les créatures cachées derrière un mur : plus d'images par seconde.</span></div></div>
+</div>
 
 ## Cuisine et nourriture
 
-[Cartes, arcade et cuisine](Cartes-Arcade-Cuisine.md).
+Voir [Cartes, arcade et cuisine](Cartes-Arcade-Cuisine.md).
 
 ## Écran Accessories
 

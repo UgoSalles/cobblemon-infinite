@@ -1,94 +1,80 @@
 # Minerais et armures
 
-Le mod **Immersive Ores** (1.2.1) ajoute trois minerais, **un par dimension**, et toute une gamme d'armes, d'outils et d'armures plus puissants que la nétherite. Au début, ce sera difficile. Mais il suffit de miner un peu : on ne joue pas qu'aux Pokémon, on fait aussi du Minecraft !
+Le mod **Immersive Ores** ajoute trois minerais, **un par dimension**, et toute une gamme d'armes, d'outils et d'armures plus puissants que la nétherite. Au début, ce sera difficile. Mais il suffit de miner un peu : on ne joue pas qu'aux Pokémon, on fait aussi du Minecraft !
 
-> Tout ce qui suit est **lu dans les fichiers du mod et dans le pack** (recettes, génération, textes). Les points marqués « à confirmer » n'ont pas été testés en jeu. Cette gamme n'existe que dans l'édition « Infinite ».
+::: info Édition « Infinite »
+Cette gamme n'existe que dans l'édition longue du pack.
+:::
 
 ## Les trois minerais
 
-| Minerai | Dimension | Hauteur | Pour le casser | Génération |
-|---|---|---|---|---|
-| **Vibranium** | Monde normal | **sous Y = 0** (de -60 à 0), dans la roche profonde (deepslate) uniquement | pioche en **nétherite** ou mieux | 7 veines de 5 blocs par tronçon de monde |
-| **Vulpus** | Nether | de Y = 0 à 125 (toutes hauteurs utiles) | pioche en **Vibranium** ou mieux | 6 veines par tronçon |
-| **Enderium** | End | de Y = 0 à 125 | pioche en **Vulpus** | 5 veines par tronçon |
+| Minerai | Dimension | Hauteur | Pour le casser |
+|---|---|---|---|
+| <Item id="immersiveores:vibranium_ore" label="Vibranium" /> | Monde normal | **sous Y = 0** (de -60 à 0), dans la roche profonde uniquement | pioche en **nétherite** ou mieux |
+| <Item id="immersiveores:vulpus_ore" label="Vulpus" /> | Nether | de Y = 0 à 125 | pioche en **Vibranium** ou mieux |
+| <Item id="immersiveores:enderium_ore" label="Enderium" /> | End | de Y = 0 à 125 | pioche en **Vulpus** |
 
-Des **géodes** rares existent aussi pour chacun des trois minerais.
+Des **géodes** rares existent aussi pour chacun des trois minerais. Pour miner plus vite, voyez la [récolte rapide](Confort-et-Voyage.md#recolte-rapide).
 
-**Obtenir des lingots :** le minerai donne du **minerai brut** (avec Toucher de soie, le bloc de minerai). On le fond (four) en lingot ; neuf pépites donnent un lingot, neuf lingots un bloc, et inversement.
+## De la roche au lingot
 
-> **Astuce :** une fois les minerais repérés, la [récolte rapide](Confort-et-Voyage.md#recolte-rapide) (Ultimine) fait gagner beaucoup de temps sur les veines.
+Le minerai donne du **minerai brut** (le bloc de minerai avec Toucher de soie). Fondez-le au four ou au haut fourneau pour obtenir un lingot. Neuf pépites font un lingot, neuf lingots un bloc, et inversement.
 
-## La chaîne d'armures
+<RecipeTabs :groups="{ Vibranium: ['minecraft:vibranium_ingot_from_smelting_raw_vibranium', 'minecraft:vibranium_ingot_from_blasting_raw_vibranium', 'minecraft:vibranium_ingot_from_smelting_vibranium_ore', 'immersiveores:vibranium_block', 'immersiveores:vibranium_ingot', 'immersiveores:vibranium_ingot_craft', 'immersiveores:vibranium_nugget'], Vulpus: ['minecraft:vulpus_ingot_from_smelting_raw_vulpus', 'minecraft:vulpus_ingot_from_blasting_raw_vulpus', 'minecraft:vulpus_ingot_from_smelting_vulpus_ore', 'immersiveores:vulpus_block', 'immersiveores:vulpus_ingot', 'immersiveores:vulpus_ingot_craft', 'immersiveores:vulpus_nugget'], Enderium: ['minecraft:enderium_ingot_from_smelting_raw_enderium', 'minecraft:enderium_ingot_from_blasting_raw_enderium', 'minecraft:enderium_ingot_from_smelting_enderium_ore', 'immersiveores:enderium_block', 'immersiveores:enderium_ingot', 'immersiveores:enderium_ingot_craft', 'immersiveores:enderium_nugget'] }" />
 
-Chaque armure se fabrique **à l'établi** avec la **même pièce du palier précédent au centre**, entourée de lingots du nouveau minerai :
+## Forger l'armure
 
-```
-Casque : lingot lingot lingot        Plastron : lingot [pièce] lingot
-         lingot [pièce] lingot                   lingot lingot lingot
-                                                 lingot lingot lingot
-Jambières : lingot lingot lingot     Bottes :   (vide)
-            lingot [pièce] lingot               lingot (vide) lingot
-            lingot (vide) lingot                lingot [pièce] lingot
-```
+Chaque armure se fabrique **à l'établi** à partir de la **pièce correspondante du palier précédent**, entourée de lingots du nouveau minerai :
 
 **Nétherite › Vibranium › Vulpus › Enderium**
 
-| Armure | Pièce au centre | Lingots | Points d'armure (ensemble complet) |
-|---|---|---|---|
-| Vibranium | pièce en nétherite | Vibranium | **33** |
-| Vulpus | pièce en Vibranium | Vulpus | **46** |
-| Enderium | pièce en Vulpus | Enderium | **60** |
-| *(nétherite, pour comparer)* | | | *20* |
+<RecipeTabs :groups="{ Vibranium: ['immersiveores:vibranium_helmet', 'immersiveores:vibranium_chestplate', 'immersiveores:vibranium_leggings', 'immersiveores:vibranium_boots'], Vulpus: ['immersiveores:vulpus_helmet', 'immersiveores:vulpus_chestplate', 'immersiveores:vulpus_leggings', 'immersiveores:vulpus_boots'], Enderium: ['immersiveores:enderium_helmet', 'immersiveores:enderium_chestplate', 'immersiveores:enderium_leggings', 'immersiveores:enderium_boots'] }" />
 
-### Enchantements conservés (à confirmer)
-
-Le code du mod **copie les enchantements, le nom et l'ornement** de la pièce du palier précédent sur la nouvelle pièce (lu dans le code, **non testé en jeu**). Vous n'avez donc normalement pas besoin de réenchanter l'armure à chaque palier : chaque palier vous rend plus fort pour le suivant. **Les armes et outils ne suivent pas cette règle** : ils se fabriquent avec des lingots et des bâtons, sans pièce précédente, et sont à réenchanter.
+| Armure | Pièce à fournir | Points d'armure (ensemble complet) |
+|---|---|---|
+| <Item id="immersiveores:vibranium_chestplate" label="Vibranium" /> | pièce en nétherite | **33** |
+| <Item id="immersiveores:vulpus_chestplate" label="Vulpus" /> | pièce en Vibranium | **46** |
+| <Item id="immersiveores:enderium_chestplate" label="Enderium" /> | pièce en Vulpus | **60** |
+| <Item id="minecraft:netherite_chestplate" label="Nétherite (pour comparer)" /> | | 20 |
 
 ### Effets des armures
 
-D'après les infobulles et le code du mod (appuyer sur **Maj** dans l'infobulle pour le détail) :
+Maintenez **Maj** sur l'infobulle d'une pièce pour voir ses effets en jeu.
 
 | Effet | Vibranium | Vulpus | Enderium |
 |---|---|---|---|
 | Vitesse | I | II | III |
 | Saut | I | II | III |
-| Vision nocturne | oui | oui | oui |
-| Marche sur la neige poudreuse | oui | oui | oui |
-| Immunité au feu pour le joueur | | oui | oui |
-| Immunité aux dégâts de chute | | oui | oui |
-| Les piglins ne sont pas hostiles | | oui | oui |
-| Ne jamais perdre la faim | | oui | oui |
-| Les Endermen ne sont pas hostiles | | | oui |
-| **Voler** | | | oui |
+| Vision nocturne | ✔ | ✔ | ✔ |
+| Marche sur la neige poudreuse | ✔ | ✔ | ✔ |
+| Immunité au feu pour le joueur | | ✔ | ✔ |
+| Immunité aux dégâts de chute | | ✔ | ✔ |
+| Les piglins ne sont pas hostiles | | ✔ | ✔ |
+| Ne jamais perdre la faim | | ✔ | ✔ |
+| Les Endermen ne sont pas hostiles | | | ✔ |
+| **Voler** | | | ✔ |
 
-Les armures, armes et outils du mod sont aussi annoncés **incassables** et **insensibles au feu** (infobulle du mod).
-
-> **À savoir :** l'armure d'Enderium permet de **voler** (option du mod activée dans ce pack). Si cet effet est modifié sur le serveur, cette page sera mise à jour.
+Armes, outils et armures du mod sont **incassables** et **insensibles au feu**.
 
 ## Armes et outils
 
-Pour chaque minerai : épée, pioche, hache, pelle, houe, arc, ainsi que **trois outils spéciaux** :
+Pour chaque minerai : épée, pioche, hache, pelle, houe, arc, bâton, armure de cheval, et **trois outils spéciaux** :
 
-| Outil | Recette (ingots, blocs et bâtons du même métal) | Rôle |
-|---|---|---|
-| **Marteau** | 2 blocs + 1 lingot en haut, 2 bâtons | casse une zone (3×3, 5×5 ou 7×7 selon les infobulles) |
-| **Excavatrice** | 1 lingot, 2 blocs + 1 bâton, 1 bâton | casse une zone (surtout pour déblayer) |
-| **Paxel** | pioche + pelle + hache, 2 bâtons | un outil à tout faire |
+| Outil | Rôle |
+|---|---|
+| <Item id="immersiveores:vibranium_hammer" label="Marteau" /> | casse une **grande zone** d'un coup (de 3×3 à 7×7 selon le métal) |
+| <Item id="immersiveores:vibranium_excavator" label="Excavatrice" /> | casse une zone, idéale pour déblayer |
+| <Item id="immersiveores:vibranium_paxel" label="Paxel" /> | pioche, pelle et hache en un seul outil |
 
-- Les **bâtons** du métal se fabriquent avec deux lingots.
-- **Épées** de Vulpus et d'Enderium : elles **mettent le feu** aux monstres touchés.
-- **Arcs** : tir de plusieurs flèches à la fois (2, puis des flèches enflammées aux paliers supérieurs).
-- Les **armures de cheval** existent pour les trois métaux (4 lingots, de la laine, etc., voir JEI).
-- Les recettes complètes sont dans **JEI** : survolez le lingot et appuyez sur **U**.
+Les **épées** de Vulpus et d'Enderium enflamment les monstres touchés. Les **arcs** tirent plusieurs flèches à la fois (2, puis des flèches enflammées aux paliers supérieurs).
 
-> Le pack ne contient plus de **Simplest Hammers** : Immersive Ores a ses propres marteaux et excavatrices.
-> Les marteaux et excavatrices ne cassent pas les blocs **protégés** des monuments ni des villages ; à confirmer en jeu avec les protections du serveur ([Serveur et règles](Serveur-et-Regles.md)).
+<RecipeTabs :groups="{ Vibranium: ['immersiveores:vibranium_sword', 'immersiveores:vibranium_pickaxe', 'immersiveores:vibranium_axe', 'immersiveores:vibranium_shovel', 'immersiveores:vibranium_hoe', 'immersiveores:vibranium_bow', 'immersiveores:vibranium_hammer', 'immersiveores:vibranium_excavator', 'immersiveores:vibranium_paxel', 'immersiveores:vibranium_stick', 'immersiveores:vibranium_horse_armor'], Vulpus: ['immersiveores:vulpus_sword', 'immersiveores:vulpus_pickaxe', 'immersiveores:vulpus_axe', 'immersiveores:vulpus_shovel', 'immersiveores:vulpus_hoe', 'immersiveores:vulpus_bow', 'immersiveores:vulpus_hammer', 'immersiveores:vulpus_excavator', 'immersiveores:vulpus_paxel', 'immersiveores:vulpus_stick', 'immersiveores:vulpus_horse_armor'], Enderium: ['immersiveores:enderium_sword', 'immersiveores:enderium_pickaxe', 'immersiveores:enderium_axe', 'immersiveores:enderium_shovel', 'immersiveores:enderium_hoe', 'immersiveores:enderium_bow', 'immersiveores:enderium_hammer', 'immersiveores:enderium_excavator', 'immersiveores:enderium_paxel', 'immersiveores:enderium_stick', 'immersiveores:enderium_horse_armor'] }" />
 
 ## Déroulé conseillé
 
-1. **Monde normal** : descendez sous Y = 0 (mines, grottes profondes), minez le Vibranium avec une pioche en nétherite.
+1. **Monde normal** : descendez sous Y = 0 (mines, grottes profondes) et minez le <Item id="immersiveores:vibranium_ore" label="Vibranium" /> avec une pioche en nétherite.
 2. Forgez l'armure en **Vibranium** à partir de votre nétherite.
-3. **Nether** : le Vulpus (pioche Vibranium), puis l'armure en **Vulpus**.
-4. **End** : l'Enderium (pioche Vulpus), puis l'armure en **Enderium**.
+3. **Nether** : le <Item id="immersiveores:vulpus_ore" label="Vulpus" /> (pioche Vibranium), puis l'armure en **Vulpus**.
+4. **End** : l'<Item id="immersiveores:enderium_ore" label="Enderium" /> (pioche Vulpus), puis l'armure en **Enderium**.
 
 Voir aussi : [Donjons et difficulté](Donjons-et-Difficulte.md).

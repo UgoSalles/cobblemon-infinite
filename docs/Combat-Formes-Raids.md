@@ -21,7 +21,7 @@ Le mod **Cobblemon: Mega Showdown** (avec **Mega Showdown Item Pack** et **Navas
 
 Ensuite, des quêtes vous demandent de **Méga-évoluer**, d'utiliser une capacité Z, de **Téracristalliser** et de **Dynamaxer** un Pokémon en combat.
 
-**Autres sources de Méga-gemmes** (lues dans les fichiers du pack, non testées en jeu) :
+**Autres sources de Méga-gemmes**  :
 - **Pierre brute** : blocs de cristal de la structure `mega_site` dans le monde normal ; **minerai de Keystone** dans la structure `megaroid`. Le **Bracelet** se fabrique avec un Keystone.
 - Chaque méga-gemme se fabrique avec une pierre brute + gemmes de type + diamant + un objet propre à l'espèce.
 - Coffres des structures de niveau 3 et 4, et boutique de la Tour de combat (pierre brute à **15 points BP**).

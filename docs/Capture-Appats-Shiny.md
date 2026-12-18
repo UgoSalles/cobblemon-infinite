@@ -8,6 +8,39 @@
 - Un Pokémon plus fort que votre [niveau maximum](Kanto-et-Arenes.md#niveau-maximum) peut être capturé : il va dans le **PC** et sera utilisable plus tard.
 - Pour ouvrir votre PC n'importe où : le [téléphone](Telephone-PokeNav-Guides.md).
 
+### Les Poké Balls
+
+Plus la Ball est performante, plus elle capture facilement. Certaines ont des effets propres (de nuit, sous l'eau, selon le niveau, selon l'amitié…).
+
+<div class="balls">
+<Item id="cobblemon:poke_ball" />
+<Item id="cobblemon:great_ball" />
+<Item id="cobblemon:ultra_ball" />
+<Item id="cobblemon:master_ball" />
+<Item id="cobblemon:premier_ball" />
+<Item id="cobblemon:luxury_ball" />
+<Item id="cobblemon:heal_ball" />
+<Item id="cobblemon:net_ball" />
+<Item id="cobblemon:nest_ball" />
+<Item id="cobblemon:dive_ball" />
+<Item id="cobblemon:dusk_ball" />
+<Item id="cobblemon:timer_ball" />
+<Item id="cobblemon:quick_ball" />
+<Item id="cobblemon:repeat_ball" />
+<Item id="cobblemon:fast_ball" />
+<Item id="cobblemon:friend_ball" />
+<Item id="cobblemon:level_ball" />
+<Item id="cobblemon:love_ball" />
+<Item id="cobblemon:lure_ball" />
+<Item id="cobblemon:heavy_ball" />
+<Item id="cobblemon:moon_ball" />
+<Item id="cobblemon:sport_ball" />
+<Item id="cobblemon:park_ball" />
+<Item id="cobblemon:safari_ball" />
+<Item id="cobblemon:dream_ball" />
+<Item id="cobblemon:beast_ball" />
+</div>
+
 ## Poké Bait et baies
 
 Le **Poké Bait attire les Pokémon**. Il se cuisine dans la **marmite** (*Campfire Pot*, améliorée par *Cobblemon: Better Campfire Pot*) avec des ingrédients du monde (miel, champignon, blé : voir la recette dans JEI).
