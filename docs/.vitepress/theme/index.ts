@@ -9,14 +9,12 @@ import RecipeTabs from './RecipeTabs.vue'
 import Feature from './Feature.vue'
 import NotFound from './NotFound.vue'
 import { installTransition } from './transition'
-import { installFx } from './fx'
 
 export default {
   extends: DefaultTheme,
   Layout: () => h(DefaultTheme.Layout, null, { 'not-found': () => h(NotFound) }),
   enhanceApp({ app, router }) {
     installTransition(router)
-    installFx(router)
     app.component('Icon', Icon)
     app.component('Item', Item)
     app.component('Recipe', Recipe)
