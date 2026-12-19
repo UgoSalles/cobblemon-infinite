@@ -15,6 +15,9 @@ hero:
     - theme: alt
       text: Où trouver chaque Pokémon
       link: /Pokemon
+    - theme: alt
+      text: Installer le modpack
+      link: /Installation
 ---
 
 <div class="home-body">

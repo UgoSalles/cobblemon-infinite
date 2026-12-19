@@ -6,6 +6,7 @@ const { page } = useData()
 const route = useRoute()
 const C = 'IqCPvv9e/images/', M = 'MdwFAVRL/images/'
 const IMG: Record<string, [string, string?]> = {
+  'Installation': [C + '4169daede90ebd05c4b39e98cefaef8136fdfd39.png'],
   'Premiers-pas': [C + '18a97b6e2c452db295667d2d31f5f10cc9c8b483.png'],
   'Regles': [C + '39348af47d234f6409bd7780cfec423cddceb2a9.png'],
   'Kanto-et-Arenes': [C + '998e2db4829c6ef0307187bf09b5d816d7886513.png', '50% 45%'],

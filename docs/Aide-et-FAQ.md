@@ -1,5 +1,9 @@
 # Aide et FAQ
 
+::: tip Le jeu ne s'installe pas ou ne se lance pas ?
+Tout est dans la page [Installation](Installation.md).
+:::
+
 ## Pokémon
 
 <div class="qas">

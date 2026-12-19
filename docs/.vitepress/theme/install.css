@@ -1,0 +1,54 @@
+/* ===== Page Installation : étapes, schémas Windows, arborescences ===== */
+.vp-doc ol.ins { list-style: none; counter-reset: ins var(--from, 0); padding: 0; margin: 18px 0; display: grid; gap: 10px }
+.vp-doc ol.ins > li { counter-increment: ins; position: relative; margin: 0; padding: 14px 16px 14px 58px; min-height: 56px; border: 1px solid var(--ci-line); border-radius: 16px; background: var(--ci-card); box-shadow: var(--ci-shadow); line-height: 1.55 }
+.vp-doc ol.ins > li::before { content: counter(ins); position: absolute; left: 14px; top: 13px; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: var(--vp-c-brand-soft); color: var(--vp-c-brand-1); font-weight: 900 }
+.vp-doc ol.ins kbd, .qa kbd, .vp-doc p kbd { display: inline-block; padding: 1px 8px; border-radius: 7px; font: 700 13px/1.6 system-ui, sans-serif; background: linear-gradient(#fff, #e8eaf0); color: #1b1d24; border: 1px solid #b9bdc9; box-shadow: 0 2px 0 #a7acba }
+.vp-doc .ins-dl { display: flex; flex-direction: column; align-items: center; gap: 2px; margin: 20px 0; padding: 18px 22px; border-radius: 18px; text-align: center; text-decoration: none; font-size: 19px; font-weight: 800; color: #fff; background: linear-gradient(135deg, #c92a19, #b4540a); box-shadow: var(--ci-shadow) }
+.vp-doc a.ins-dl:hover { color: #fff; filter: brightness(1.08) }
+.vp-doc .ins-dl small { font-size: 13px; font-weight: 600 }
+.vp-doc .ins-dl.off { color: var(--vp-c-text-2); background: var(--vp-c-bg-soft); border: 2px dashed var(--ci-line); box-shadow: none }
+/* Schémas : fenêtres Windows simplifiées */
+.win { max-width: 520px; margin: 20px auto; border-radius: 12px; border: 1px solid var(--ci-line); background: var(--ci-card); box-shadow: var(--ci-shadow); font-size: 14px; overflow: hidden }
+.win-top { display: flex; align-items: center; gap: 9px; padding: 9px 14px; background: var(--vp-c-bg-soft); font-weight: 650 }
+.win-top i { width: 18px; height: 13px; border-radius: 3px; background: #f5b82e }
+.win-body { padding: 14px }
+.win .row { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 10px; padding: 9px 12px; border-radius: 8px; overflow-wrap: anywhere }
+.win .row.sel { background: color-mix(in srgb, var(--ci-blue) 18%, transparent) }
+.win .row small { margin-left: auto; color: var(--vp-c-text-2) }
+.win .zip { width: 20px; height: 24px; border-radius: 3px; background: repeating-linear-gradient(#8a6410 0 3px, transparent 3px 6px) center / 4px 100% no-repeat, #f5b82e }
+.win .menu { display: inline-flex; flex-direction: column; min-width: 190px; padding: 6px; border-radius: 10px; border: 1px solid var(--ci-line); background: var(--vp-c-bg); box-shadow: 0 8px 22px rgba(0, 0, 0, .2) }
+.win .row + .menu { margin: 6px 0 0 60px }
+.win .menu > * { padding: 6px 12px }
+.win .hot { border-radius: 7px; background: #c92a19; color: #fff; font-weight: 750 }
+.win .field { line-height: 2 }
+.win .field code { display: inline-block; padding: 2px 9px; border: 1px solid var(--ci-line); border-radius: 6px; overflow-wrap: anywhere }
+.win .btns { display: flex; justify-content: flex-end; gap: 10px; margin-top: 14px }
+.win .btns > * { padding: 5px 20px; border-radius: 7px; border: 1px solid var(--ci-line) }
+.win.tray { max-width: 340px; overflow: visible }
+.tray-pop { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 16px }
+.win.tray .menu { min-width: 110px }
+.tray-pop .cf { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 10px; background: #a8391a; color: #fff; font-weight: 900 }
+.tray-bar { display: flex; justify-content: flex-end; align-items: center; gap: 16px; padding: 8px 14px; border-radius: 0 0 12px 12px; background: var(--vp-c-bg-soft) }
+.tray-bar .hot { padding: 2px 11px }
+/* Bon / mauvais dossier */
+.cmp { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin: 18px 0 }
+.cmp > div { padding: 14px 18px; border-radius: 16px; border: 2px solid; background: var(--ci-card) }
+.cmp .ok { border-color: #1ea64b }
+.cmp .ko { border-color: #e5232e }
+.vp-doc .cmp h4 { margin: 0 0 8px }
+.vp-doc .cmp .ok h4::before { content: "✓ "; color: #1ea64b }
+.vp-doc .cmp .ko h4::before { content: "✗ "; color: #e5232e }
+.vp-doc .tree, .vp-doc .tree ul { list-style: none; margin: 0; padding: 0 }
+.vp-doc .tree ul { padding-left: 16px; margin-left: 8px; border-left: 2px solid var(--ci-line) }
+.vp-doc .tree li { margin: 5px 0; overflow-wrap: anywhere }
+.vp-doc .tree li::before { content: ""; display: inline-block; width: 17px; height: 13px; margin-right: 8px; border-radius: 3px; background: #f5b82e; vertical-align: -1px }
+.vp-doc .tree li.f::before { width: 12px; height: 15px; background: #9aa3b5 }
+.vp-doc .tree li.bad::before { background: #e5232e }
+.vp-doc .ins-ok { margin: 18px 0; padding: 14px 18px; border-radius: 16px; border: 2px solid #1ea64b; background: color-mix(in srgb, #1ea64b 9%, var(--ci-card)) }
+.vp-doc .ins-ok p { margin: 0 }
+.vp-doc .ins-ok p::before { content: "✓"; margin-right: 8px; font-weight: 900; color: #1ea64b }
+/* Barre du haut : un onglet de plus, donc plus serrée sur les écrans moyens */
+@media (min-width: 960px) and (max-width: 1439px) {
+  .VPNavBarMenu .VPNavBarMenuLink[href$="/cobblemon-infinite/"] { display: none }
+  .VPNavBarMenu .VPNavBarMenuLink, .VPNavBarMenu .VPFlyout .button { padding: 0 8px !important; font-size: 13px }
+}

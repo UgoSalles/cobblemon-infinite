@@ -17,6 +17,10 @@ export default defineConfig({
     "link": "/"
   },
   {
+    "text": "Installation",
+    "link": "/Installation"
+  },
+  {
     "text": "Aventure",
     "items": [
       {
@@ -146,6 +150,10 @@ export default defineConfig({
   {
     "text": "Accueil",
     "link": "/"
+  },
+  {
+    "text": "<img class=\"sb-ic\" src=\"/cobblemon-infinite/img/tex/cobblemon_smartphone/item/red_smartphone.png\" alt=\"\" />Installation",
+    "link": "/Installation"
   },
   {
     "text": "Aventure",

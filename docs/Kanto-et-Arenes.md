@@ -62,7 +62,7 @@ Vos Pokémon ne gagnent plus d'expérience tant que le prochain champion n'est p
 
 ## Aventures annexes
 
-Facultatives, avec du butin. La Team Rocket se fait quand vous voulez, dans l'ordre de votre choix. Les rivaux se débloquent au fil des champions.
+Facultatives, avec du butin. Toutes se font quand vous voulez, dans l'ordre de votre choix.
 
 ### Team Rocket
 
