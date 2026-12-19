@@ -5,7 +5,7 @@
 <div class="flow small">
 <Tile i="/ic/diamond_sword.png"><b>Battez</b> Dresseurs et Pokémon sauvages</Tile>
 <Tile i="cobblemon:relic_coin"><b>Gagnez</b> Des PokéDollars</Tile>
-<Tile i="cobblemon:poke_ball"><b>Dépensez</b> Pokémarts et marchands</Tile>
+<Tile i="cobblemon:poke_ball"><b>Dépensez</b> Pokémarts, marchands et villageois</Tile>
 </div>
 
 <div class="shots">
@@ -38,6 +38,7 @@
 
 <div class="tiles">
 <Tile i="cobblemon:master_ball" h="Combat-Formes-Raids#la-tour-de-combat"><b>Master Ball</b> Tour de combat, quêtes de fin</Tile>
+<Tile i="cobblemon:relic_coin"><b>Villageois</b> Échanges payés en PokéDollars ; une émeraude se revend 300 à un marchand</Tile>
 <Tile i="/ic/shinycard.png" h="Combat-Formes-Raids#la-tour-de-combat"><b>Shiny Card</b> Fin de 5 chapitres, Tour</Tile>
 <Tile i="/ic/mega_bracelet.png" h="Combat-Formes-Raids"><b>Méga</b> Quêtes, coffres, Tour</Tile>
 <Tile i="/ic/red_orb.png" h="Legendaires"><b>Objets de légendaires</b> Monuments, Tour</Tile>
