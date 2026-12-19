@@ -17,6 +17,8 @@ Trois minerais, un par dimension, bien plus forts que la nétherite.
 <Tile i="immersiveores:enderium_chestplate" s="72" tag="End"><b>Enderium</b> Pièce en Vulpus + lingots</Tile>
 </div>
 
+<p class="note">Les débris antiques (pour la nétherite) sont plus fréquents que dans Minecraft normal. Cherchez-les surtout autour de Y 15 dans le Nether.</p>
+
 <ArmorBars />
 
 ## Ce que l'armure vous donne
