@@ -22,6 +22,10 @@
 
 ## Niveau maximum
 
+::: warning Bloqué à un niveau ?
+Vos Pokémon ne gagnent plus d'expérience tant que le prochain champion n'est pas battu. Ouvrez le livre de quêtes, en haut à gauche de l'inventaire : il indique la prochaine arène.
+:::
+
 <LevelCap />
 
 <div class="tiles">

@@ -1,5 +1,18 @@
 # Premiers pas
 
+## À lire avant de partir
+
+::: warning Vos Pokémon sont bloqués au niveau 15 au départ
+Seuls les badges d'arène font monter cette limite. Lisez cette page, puis suivez les quêtes du début et des arènes, dans l'ordre.
+:::
+
+<div class="flow small">
+<Tile i="/ic/compass_00.png"><b>Lire le wiki</b> Cette page, puis Kanto et arènes</Tile>
+<Tile i="/ic/writable_book.png"><b>Suivre les quêtes</b> Elles vous mènent d'une arène à l'autre</Tile>
+<Tile i="cobblemonpokemonbadges:boulder_badge" h="Kanto-et-Arenes#la-route-des-arenes"><b>Battre le champion</b> Dans l'ordre, en commençant par Pierre</Tile>
+<Tile i="/ic/rare_candy.png" h="Kanto-et-Arenes#niveau-maximum"><b>Limite relevée</b> De 15 à 25 avec le premier badge</Tile>
+</div>
+
 ## Le départ
 
 <div class="flow">

@@ -19,6 +19,10 @@ hero:
 
 <div class="home-body">
 
+<div class="tiles" style="grid-template-columns:1fr">
+<Tile i="/ic/writable_book.png" h="Premiers-pas#a-lire-avant-de-partir"><b>À lire avant de partir</b> Lisez les Premiers pas et suivez les quêtes du début : sans badges, vos Pokémon restent bloqués au niveau 15</Tile>
+</div>
+
 <h2>Où voulez-vous aller ?</h2>
 
 <div class="tiles bento">

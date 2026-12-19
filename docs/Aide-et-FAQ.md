@@ -3,6 +3,7 @@
 ## Pokémon
 
 <div class="qas">
+<details class="qa"><summary><Icon id="/ic/rare_candy.png" :size="34" /> Mes Pokémon ne montent plus de niveau</summary><div>Vous êtes à votre <a href="Kanto-et-Arenes#niveau-maximum">niveau maximum</a>. Suivez les quêtes d'arène et battez le prochain champion pour continuer.</div></details>
 <details class="qa"><summary><Icon id="cobblemon:pc" :size="34" /> Mon Pokémon ne peut pas combattre</summary><div>Il dépasse votre <a href="Kanto-et-Arenes#niveau-maximum">niveau maximum</a>. Il attend dans le PC.</div></details>
 <details class="qa"><summary><Icon id="cobblemonpokemonbadges:boulder_badge" :size="34" /> Un champion m'a renvoyé</summary><div>Les champions se battent <b>dans l'ordre</b>. Suivez <a href="Kanto-et-Arenes#la-route-des-arenes">la route</a>.</div></details>
 <details class="qa"><summary><Icon id="cobblemon:ultra_ball" :size="34" /> Je cherche un Pokémon précis</summary><div>Ouvrez <a href="Pokemon">sa génération</a> et filtrez. Sur place, le PokéNav donne les chances.</div></details>
