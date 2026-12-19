@@ -31,7 +31,7 @@ Gardez la carte de Jadielle : on y revient pour le huitième badge.
 </div>
 
 ::: tip Équipes des 4 premiers champions
-L'équipe de **Pierre, Ondine, Major Bob et Erika** est tirée au hasard au tout premier combat sur le serveur, puis elle ne change plus : c'est la même pour tout le monde. Perdu ? Vous retrouverez les mêmes Pokémon. Racontez aux autres ce que vous avez affronté.
+L'équipe de **Pierre, Ondine, Major Bob et Erika** est tirée au hasard à votre premier combat contre chacun, puis elle ne change plus pour vous, dans toutes les villes. Perdu ? Vous retrouverez les mêmes Pokémon. Chaque joueur a son propre tirage.
 :::
 
 ## Niveau maximum
