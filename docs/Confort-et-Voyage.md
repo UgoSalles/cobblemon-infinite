@@ -42,6 +42,18 @@ Parchemins et pierres en boutique, onglet « Déplacement ».
 <Tile i="minecraft:redstone"><b>Tri automatique</b> Un bouton dans l'inventaire</Tile>
 </div>
 
+## Récupérer un enchantement
+
+À la **meule**, avec un livre vide : l'enchantement passe sur le livre et vous gardez l'objet.
+
+<div class="flow small">
+<Tile i="/ic/diamond_sword.png"><b>L'objet enchanté</b> Dans la meule</Tile>
+<Tile i="minecraft:book"><b>Un livre vide</b> Dans l'autre case</Tile>
+<Tile i="/ic/enchanted_book.png"><b>Le livre enchanté</b> Tous les enchantements d'un coup</Tile>
+</div>
+
+Le prix en niveaux s'affiche dans la meule : environ **22 niveaux** pour Tranchant V. Les malédictions restent sur l'objet.
+
 ## Cartes
 
 <div class="tiles">

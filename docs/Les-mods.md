@@ -68,6 +68,7 @@ Environ **190 mods**. Voici ceux qui comptent pour vous : **cliquez sur une cart
 ## Armes et armures
 
 <div class="mods">
+<div class="modc"><img src="https://cdn.modrinth.com/data/WC4UgDcZ/7cde0e287f7eb17517d645fdc5904acb708779b8_96.webp" alt="" loading="lazy" /><div><b>Grind Enchantments</b><span>Récupérez les enchantements d'un objet sur un livre, à la meule. Voir <a href="Confort-et-Voyage#recuperer-un-enchantement">Confort</a>.</span></div></div>
 <div class="modc"><img src="https://cdn.modrinth.com/data/F9Vuwq3S/3dacf122ac1200499ee04c396b1d603e4e8b8de6.png" alt="" loading="lazy" /><div><b>Immersive Ores</b><span><strong>Vibranium, Vulpus, Enderium</strong> et toute leur gamme d'armes, d'outils et d'armures. Voir <a href="Minerais-et-Armures">Minerais et armures</a>.</span></div></div>
 <div class="modc"><img src="https://cdn.modrinth.com/data/5sy6g3kz/4d59a2a1ddd25f977b39c89e391edc4cdc7c71ba_96.webp" alt="" loading="lazy" /><div><b>Better Combat</b><span>Un combat à l'arme plus riche : balayages et animations.</span></div></div>
 <div class="modc"><img src="https://cdn.modrinth.com/data/ENZmbSFZ/04dca592c0e4217f456bf32a00e4f7658bf39433_96.webp" alt="" loading="lazy" /><div><b>Dungeon Difficulty</b><span>Des <strong>paliers de difficulté</strong> pour les structures, avec un butin à la hauteur. Voir <a href="Donjons-et-Difficulte">Donjons</a>.</span></div></div>
