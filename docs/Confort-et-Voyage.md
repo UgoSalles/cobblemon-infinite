@@ -52,7 +52,7 @@ Parchemins et pierres en boutique, onglet « Déplacement ».
 <Tile i="/ic/enchanted_book.png"><b>Le livre enchanté</b> Tous les enchantements d'un coup</Tile>
 </div>
 
-Le prix en niveaux s'affiche dans la meule : environ **22 niveaux** pour Tranchant V. Les malédictions restent sur l'objet.
+**C'est gratuit.** Remettre le livre sur un objet, à l'enclume, coûte des niveaux comme d'habitude. Les malédictions restent sur l'objet.
 
 ## Cartes
 
