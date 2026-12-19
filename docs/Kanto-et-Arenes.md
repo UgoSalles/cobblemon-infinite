@@ -30,10 +30,6 @@ Gardez la carte de Jadielle : on y revient pour le huitième badge.
 <Gym n="8" face="clair" img="IqCPvv9e/images/13007b9f929629b5968dc89dae114c24768b9368_350.webp" type="dragon" weak="ice,dragon,fairy" badge="earth_badge" lv="85"><b>Clair</b> Jadielle</Gym>
 </div>
 
-::: tip Équipes des 4 premiers champions
-L'équipe de **Pierre, Ondine, Major Bob et Erika** est tirée au hasard à votre premier combat contre chacun, puis elle ne change plus pour vous, dans toutes les villes. Perdu ? Vous retrouverez les mêmes Pokémon. Chaque joueur a son propre tirage.
-:::
-
 ## Niveau maximum
 
 ::: warning Bloqué à un niveau ?
