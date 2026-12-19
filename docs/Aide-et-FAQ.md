@@ -15,7 +15,7 @@
 
 <div class="qas">
 <details class="qa"><summary><Icon id="cobblemon:beast_ball" :size="34" /> Je cherche un légendaire</summary><div>La <a href="Legendaires">liste complète</a> : monuments et nature.</div></details>
-<details class="qa"><summary><Icon id="minecraft:obsidian" :size="34" /> Je ne peux pas casser de bloc</summary><div>Les monuments sont protégés, pour que chacun puisse faire les énigmes.</div></details>
+<details class="qa"><summary><Icon id="minecraft:obsidian" :size="34" /> Je ne peux pas casser de bloc</summary><div>Les monuments, les Centres Pokémon, les boutiques, le grand magasin de Céladopole et le Bourg Palette du départ sont protégés.</div></details>
 <details class="qa"><summary><Icon id="/ic/medallion_of_renewal.png" :size="34" /> Mon rituel a échoué</summary><div>Le <b>Médaillon du renouveau</b> permet de recommencer. Il faut 4 fragments, dans les coffres des monuments.</div></details>
 </div>
 

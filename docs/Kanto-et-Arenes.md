@@ -7,6 +7,16 @@
 <Tile i="cobblemon:master_ball"><b>La Ligue</b> Après les 8 badges</Tile>
 </div>
 
+## Trouver la ville suivante
+
+::: danger Parlez au Guide de chaque Centre Pokémon
+Il vous donne **la carte de la ville suivante**. La toute première carte, celle de Jadielle, vient de Daisy, à Bourg Palette.
+:::
+
+<div class="path"><span>Bourg Palette</span><span>Jadielle</span><span>Argenta</span><span>Azuria</span><span>Carmin sur Mer</span><span>Céladopole</span><span>Parmanie</span><span>Safrania</span><span>Cramois'Île</span><span>Jadielle (8e badge)</span></div>
+
+Gardez la carte de Jadielle : on y revient pour le huitième badge.
+
 ## La route des arènes
 
 <div class="gyms">
@@ -52,11 +62,16 @@ Vos Pokémon ne gagnent plus d'expérience tant que le prochain champion n'est p
 
 ## Aventures annexes
 
-Facultatives, avec du butin. Chacune se débloque après le champion de la ville.
+Facultatives, avec du butin. La Team Rocket se fait quand vous voulez, dans l'ordre de votre choix. Les rivaux se débloquent au fil des champions.
 
 ### Team Rocket
 
-<div class="path"><span>Argenta</span><span>Grotte d'Azuria</span><span>Giovanni</span><span>Casino de Céladopole</span><span>Sylphe SARL</span></div>
+| Lieu | Niveau conseillé |
+|---|---|
+| Argenta | 20 |
+| Casino de Céladopole | 45 |
+| Sylphe SARL | 50 |
+| Grotte d'Azuria, puis Giovanni | 70 |
 
 ### Rivaux
 

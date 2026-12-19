@@ -13,6 +13,16 @@ Seuls les badges d'arène font monter cette limite. Lisez cette page, puis suive
 <Tile i="/ic/rare_candy.png" h="Kanto-et-Arenes#niveau-maximum"><b>Limite relevée</b> De 15 à 25 avec le premier badge</Tile>
 </div>
 
+## Allez parler à Daisy
+
+::: tip Votre première étape
+À Bourg Palette, prenez votre kit auprès du Professeur Chen, puis **allez parler à Daisy**, la sœur de Régis. Elle vous donne la carte de Jadielle : sans elle, vous ne pouvez pas quitter le village.
+:::
+
+::: danger Ensuite : dans chaque ville, passez au Centre Pokémon
+Un PNJ, **le Guide**, vous y donne **la carte de la ville suivante**. Avancez ainsi de ville en ville jusqu'à débloquer tous les niveaux maximum.
+:::
+
 ## Le départ
 
 <div class="flow">
@@ -51,7 +61,7 @@ Seuls les badges d'arène font monter cette limite. Lisez cette page, puis suive
 <Tile i="cobblemon:shiny_stone" h="Capture-Appats-Shiny#chasser-un-shiny"><b>Shiny</b> 1 chance sur 4096</Tile>
 <Tile i="cobblemon:beast_ball" h="Legendaires"><b>Légendaires</b> Monuments ou ultra-rares</Tile>
 <Tile i="cobblemon:relic_coin" h="Objets-CT-Boutiques"><b>Monnaie</b> PokéDollars, jamais d'émeraudes</Tile>
-<Tile i="cobblemon:premier_ball" h="Regles"><b>Règles</b> Ne pas voler, ne rien casser en ville</Tile>
+<Tile i="cobblemon:premier_ball" h="Regles"><b>Règles</b> Ne pas voler, respecter les villes</Tile>
 </div>
 
 ## Touches utiles

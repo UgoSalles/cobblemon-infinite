@@ -3,15 +3,15 @@ layout: home
 title: Accueil
 hero:
   name: Cobblemon Infinite
-  text: Le guide complet du pack
-  tagline: "Kanto, donjons, armures, légendaires et 1025 Pokémon."
+  text: La quête de Kanto vous attend
+  tagline: "C'est la quête principale du serveur : chaque badge relève le niveau maximum de vos Pokémon, de 15 jusqu'à 100."
   image:
     src: https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png
     alt: Bulbizarre
   actions:
     - theme: brand
-      text: Commencer l'aventure
-      link: /Premiers-pas
+      text: Commencer la quête de Kanto
+      link: /Premiers-pas#allez-parler-a-daisy
     - theme: alt
       text: Où trouver chaque Pokémon
       link: /Pokemon
@@ -19,8 +19,19 @@ hero:
 
 <div class="home-body">
 
-<div class="tiles" style="grid-template-columns:1fr">
-<Tile i="/ic/writable_book.png" h="Premiers-pas#a-lire-avant-de-partir"><b>À lire avant de partir</b> Lisez les Premiers pas et suivez les quêtes du début : sans badges, vos Pokémon restent bloqués au niveau 15</Tile>
+<h2>La quête principale : Kanto</h2>
+
+::: danger À retenir : la carte de la ville suivante est au Centre Pokémon
+Dans le Centre Pokémon de chaque ville, un PNJ, **le Guide**, vous donne **la carte de la ville suivante**. Parlez-lui avant de repartir.
+
+Avancez ainsi de ville en ville, badge après badge, jusqu'à débloquer tous les niveaux maximum. Sans badge, vos Pokémon restent **bloqués au niveau 15**.
+:::
+
+<div class="flow small">
+<Tile img="IqCPvv9e/images/c4a1fdc77a77e2c7b33b4cc9375d246e150809f0_350.webp" face="daisy" h="Premiers-pas#allez-parler-a-daisy"><b>1. Parler à Daisy</b> À Bourg Palette : elle donne la première carte</Tile>
+<Tile i="/ic/filled_map.png" h="Kanto-et-Arenes#trouver-la-ville-suivante"><b>2. Voir le Guide</b> Au Centre Pokémon : la carte suivante</Tile>
+<Tile i="cobblemonpokemonbadges:boulder_badge" h="Kanto-et-Arenes#la-route-des-arenes"><b>3. Battre le champion</b> Dans l'ordre, en commençant par Pierre</Tile>
+<Tile i="/ic/rare_candy.png" h="Kanto-et-Arenes#niveau-maximum"><b>4. Limite relevée</b> Et on recommence, jusqu'au niveau 100</Tile>
 </div>
 
 <h2>Où voulez-vous aller ?</h2>

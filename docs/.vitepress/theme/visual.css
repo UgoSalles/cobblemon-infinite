@@ -384,3 +384,7 @@
 /* ---- Barre du haut : l'interrupteur clair/sombre ne doit pas être coupé ---- */
 @media (min-width: 960px) { .VPNavBar.has-sidebar .content { padding-right: max(28px, calc((100vw - var(--vp-layout-max-width)) / 2)) !important } }
 .doc-dex .dxf { margin-top: 0 }
+
+/* Accueil : rappel « la carte est au Centre Pokémon », bien visible */
+.home-body .custom-block.danger { border: 2px solid var(--vp-c-danger-1); padding: 20px 24px; font-size: 1.1rem; }
+.home-body .custom-block.danger .custom-block-title { font-size: 1.5rem; line-height: 1.3; }

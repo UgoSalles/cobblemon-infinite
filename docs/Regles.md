@@ -8,8 +8,8 @@
 </section>
 <section class="rule">
 <div class="rule-ic"><Icon id="/ic/netherite_pickaxe.png" :size="104" /></div>
-<h2>2. On ne casse rien à Kanto</h2>
-<p>Ni dehors, ni dedans. Et dans <b>chaque exemplaire</b> d'une même ville.</p>
+<h2>2. On respecte les villes de Kanto</h2>
+<p>Creuser un passage dans une rue ou une montagne, oui. Abîmer les bâtiments, non.</p>
 </section>
 </div>
 
@@ -22,8 +22,8 @@
 <Tile img="IqCPvv9e/images/228c493ef9e5ef6fc6cd1d13f849fd88cfb8d037_350.webp"><b>Tous les bâtiments</b></Tile>
 </div>
 
-::: warning Les villes ne sont pas protégées
-C'est voulu, pour que vous puissiez interagir avec tout. On compte sur vous.
+::: tip Certains lieux sont protégés
+Centres Pokémon, boutiques, grand magasin de Céladopole et Bourg Palette du départ : impossible d'y casser ou poser un bloc. Ailleurs en ville, vous pouvez dégager un passage.
 :::
 
 ## Bienvenus
