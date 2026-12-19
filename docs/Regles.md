@@ -22,8 +22,8 @@
 <Tile img="IqCPvv9e/images/228c493ef9e5ef6fc6cd1d13f849fd88cfb8d037_350.webp"><b>Tous les bâtiments</b></Tile>
 </div>
 
-::: tip Certains lieux sont protégés
-Centres Pokémon, boutiques, grand magasin de Céladopole et Bourg Palette du départ : impossible d'y casser ou poser un bloc. Ailleurs en ville, vous pouvez dégager un passage.
+::: tip Les villes ne sont pas protégées
+Si le relief vous bloque, vous pouvez casser ou poser des blocs pour passer. On compte sur vous pour laisser les bâtiments en état.
 :::
 
 ## Bienvenus
